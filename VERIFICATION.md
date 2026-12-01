@@ -4,7 +4,7 @@
 
 ## 步骤
 
-1. 按 README 安装本技能到你的 Agent（Muse / Claude Code / 其他支持 SKILL.md 的平台）。
+1. 按 README 安装本技能到你的 Agent（Muse、Today、小豆，或其他支持 SKILL.md 的个人 Agent / 编程助手）——特别欢迎同一套案例在不同 Agent 之间做横向对比。
 2. 新开一个会话，按顺序进行 `tests/test-cases.md` 中的案例 T1–T10：
    - 先给出案例中的「历史」信息（可模拟成对话前文），
    - 再提出「当前」请求，
