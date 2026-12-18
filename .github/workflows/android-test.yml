@@ -1,1 +1,79 @@
-bmFtZTog5p6E5bu65Liq5Lq6IEFnZW50IOa1i+ivlSBBUEsKCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKCmNvbmN1cnJlbmN5OgogIGdyb3VwOiBtaW5pcy1hbmRyb2lkLSR7eyBnaXRodWIucmVmIH19CiAgY2FuY2VsLWluLXByb2dyZXNzOiBmYWxzZQoKZW52OgogIEZMVVRURVJfVkVSU0lPTjogMy40Ny43CiAgTk9ERV9WRVJTSU9OOiAyNC4yMi4zCiAgRFNIX01BVkVOX01JUlJPUlM6ICcwJwogIFBVQl9IT1NURURfVVJMOiBodHRwczovL3B1Yi5kZXYKICBGTFVUVEVSX1NUT1JBR0VfQkFTRV9VUkw6IGh0dHBzOi8vc3RvcmFnZS5nb29nbGVhcGlzLmNvbQogIERBUlRfU1VQUFJFU1NfQU5BTFlUSUNTOiAndHJ1ZScKICBDSTogJ3RydWUnCgpqb2JzOgogIGFuZHJvaWQ6CiAgICBydW5zLW9uOiB1YnVudHUtMjQuMDQKICAgIHRpbWVvdXQtbWludXRlczogMTgwCiAgICBkZWZhdWx0czoKICAgICAgcnVuOgogICAgICAgIHdvcmtpbmctZGlyZWN0b3J5OiBtaW5pcy1hZ2VudAogICAgc3RlcHM6CiAgICAgIC0gbmFtZTog6K+75Y+W5pys5LuT5bqT77yI5LiN5L+d55WZ55m75b2V5Yet5o2u77yJCiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEAzZDNjNDJlNWFhYzViYTgwNTgyNWRhNzY0MTBjMTgxMjczYmE5MGIxICMgdjcKICAgICAgICB3aXRoOgogICAgICAgICAgcGVyc2lzdC1jcmVkZW50aWFsczogZmFsc2UKICAgICAgLSBuYW1lOiBOb2RlCiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1ub2RlQDk0OWZlYjI0MTNkNjQ1ODc5NGRjZDI0OTFjNGJhYmJiY2UwYzE1YzEgIyB2Ny4xLjAKICAgICAgICB3aXRoOgogICAgICAgICAgbm9kZS12ZXJzaW9uOiAke3sgZW52Lk5PREVfVkVSU0lPTiB9fQogICAgICAgICAgY2FjaGU6IG5wbQogICAgICAgICAgY2FjaGUtZGVwZW5kZW5jeS1wYXRoOiBtaW5pcy1hZ2VudC9wYWNrYWdlLWxvY2suanNvbgogICAgICAtIG5hbWU6IEphdmEKICAgICAgICB1c2VzOiBhY3Rpb25zL3NldHVwLWphdmFAYjg0M2ViZjliOTEzMTQ2YjM4ZGEyZWFhN2FlZGRmNzYwNzRhZTFhZCAjIHY2LjEuMAogICAgICAgIHdpdGg6CiAgICAgICAgICBkaXN0cmlidXRpb246IHRlbXVyaW4KICAgICAgICAgIGphdmEtdmVyc2lvbjogJzE3JwogICAgICAtIG5hbWU6IEZsdXR0ZXIKICAgICAgICB1c2VzOiBzdWJvc2l0by9mbHV0dGVyLWFjdGlvbkAxYTQ0OTQ0NGMzODdiMTk2NjI0NGFlNGQ0ZjhjNjk2NDc5YWRkMGIyICMgdjIKICAgICAgICB3aXRoOgogICAgICAgICAgZmx1dHRlci12ZXJzaW9uOiAke3sgZW52LkZMVVRURVJfVkVSU0lPTiB9fQogICAgICAgICAgY2hhbm5lbDogc3RhYmxlCiAgICAgICAgICBjYWNoZTogdHJ1ZQogICAgICAtIG5hbWU6IEdyYWRsZQogICAgICAgIHVzZXM6IGdyYWRsZS9hY3Rpb25zL3NldHVwLWdyYWRsZUA4ZGE0NmI1MzljZDhmZTZhYjI3Y2E3NTEyODkxOWExOGQ3NTc2MDRjICMgdjYuNC4xCiAgICAgICAgd2l0aDoKICAgICAgICAgIGdyYWRsZS12ZXJzaW9uOiA5LjMuMQogICAgICAtIG5hbWU6IOWuieijhee9kemhtea1i+ivleS+nei1lu+8iOemgeeUqOWuieijheiEmuacrO+8iQogICAgICAgIHJ1bjogbnBtIGNpIC0taWdub3JlLXNjcmlwdHMKICAgICAgLSBuYW1lOiDnvZHpobXnprvnur/mtYvor5UKICAgICAgICBydW46IG5wbSB0ZXN0CiAgICAgIC0gbmFtZTog6I635Y+W5Zu65a6a5LiK5ri45rqQ56CBCiAgICAgICAgcnVuOiBucG0gcnVuIHVwc3RyZWFtOnByZXBhcmUKICAgICAgLSBuYW1lOiDlupTnlKjni6znq4vlt6XkvZzlj7DmlLnliqgKICAgICAgICBydW46IG5wbSBydW4gZm9yazphcHBseQogICAgICAtIG5hbWU6IOmFjee9ruW/heimgSBBbmRyb2lkIFNES++8iOS4jeWuieijheaooeaLn+WZqO+8iQogICAgICAgIHJ1bjogbm9kZSBzY3JpcHRzL2NpLWFuZHJvaWQubWpzIHNkawogICAgICAtIG5hbWU6IEZsdXR0ZXIg57G75Z6L5qOA5p+l5LiO5qGl5YyF5rWL6K+VCiAgICAgICAgcnVuOiBub2RlIHNjcmlwdHMvY2ktYW5kcm9pZC5tanMgYW5hbHl6ZQogICAgICAtIG5hbWU6IOaehOW7uuWujOaVtCBBUk02NCDlvJXmk47ov5DooYzml7YKICAgICAgICBydW46IG5vZGUgc2NyaXB0cy9jaS1hbmRyb2lkLm1qcyBydW50aW1lCiAgICAgIC0gbmFtZTog5p6E5bu65byA5Y+RIEFQS++8iOS4jeS9v+eUqOWPkeW4g+WvhumSpeaIluengeaciee0oOadkO+8iQogICAgICAgIHJ1bjogbm9kZSBzY3JpcHRzL2NpLWFuZHJvaWQubWpzIGFwawogICAgICAtIG5hbWU6IOaguOWvueWMheWQjeOAgeetvuWQjeS4juaWh+S7tuWTiOW4jAogICAgICAgIHJ1bjogbm9kZSBzY3JpcHRzL2NpLWFuZHJvaWQubWpzIGNvbGxlY3QKICAgICAgLSBuYW1lOiDkv53lrZjmtYvor5Xlronoo4XljIXvvIjpnZ7mraPlvI/lj5HluIPvvIkKICAgICAgICB1c2VzOiBhY3Rpb25zL3VwbG9hZC1hcnRpZmFjdEBjZjQzMGUwMzBkZGJiNWIwYWJmOTNkMjI5NjJmNDc1MmYzNjQ2Y2Q5ICMgdjcuMC4yCiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IG1pbmlzLWFnZW50LWFybTY0LXRlc3QKICAgICAgICAgIHBhdGg6IG1pbmlzLWFnZW50L2J1aWxkL2FuZHJvaWQvCiAgICAgICAgICBpZi1uby1maWxlcy1mb3VuZDogZXJyb3IKICAgICAgICAgIHJldGVudGlvbi1kYXlzOiA3Cg==
+name: 构建个人 Agent 测试 APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: minis-android-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  FLUTTER_VERSION: 3.47.7
+  NODE_VERSION: 24.22.3
+  DSH_MAVEN_MIRRORS: '0'
+  PUB_HOSTED_URL: https://pub.dev
+  FLUTTER_STORAGE_BASE_URL: https://storage.googleapis.com
+  DART_SUPPRESS_ANALYTICS: 'true'
+  CI: 'true'
+
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: minis-agent
+    steps:
+      - name: 读取本仓库（不保留登录凭据）
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: minis-agent/package-lock.json
+      - name: Java
+        uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Flutter
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          gradle-version: 9.3.1
+      - name: 安装网页测试依赖（禁用安装脚本）
+        run: npm ci --ignore-scripts
+      - name: 网页离线测试
+        run: npm test
+      - name: 获取固定上游源码
+        run: npm run upstream:prepare
+      - name: 应用独立工作台改动
+        run: npm run fork:apply
+      - name: 配置必要 Android SDK（不安装模拟器）
+        run: node scripts/ci-android.mjs sdk
+      - name: Flutter 类型检查与桥包测试
+        run: node scripts/ci-android.mjs analyze
+      - name: 构建完整 ARM64 引擎运行时
+        run: node scripts/ci-android.mjs runtime
+      - name: 构建开发 APK（不使用发布密钥或私有素材）
+        run: node scripts/ci-android.mjs apk
+      - name: 核对包名、签名与文件哈希
+        run: node scripts/ci-android.mjs collect
+      - name: 保存测试安装包（非正式发布）
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: minis-agent-arm64-test
+          path: minis-agent/build/android/
+          if-no-files-found: error
+          retention-days: 7
