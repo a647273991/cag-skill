@@ -1,1 +1,21 @@
-ewogICJuYW1lIjogIm1pbmlzLWFnZW50LXdvcmtzcGFjZSIsCiAgInZlcnNpb24iOiAiMC4wLjEiLAogICJwcml2YXRlIjogdHJ1ZSwKICAidHlwZSI6ICJtb2R1bGUiLAogICJzY3JpcHRzIjogewogICAgInRlc3QiOiAibm9kZSAtLXRlc3QgdGVzdHMvKi50ZXN0Lm1qcyIsCiAgICAiYnVpbGQ6d2ViIjogIm5vZGUgc2NyaXB0cy9idWlsZC13ZWIubWpzIiwKICAgICJmb3JrOmNoZWNrIjogIm5vZGUgc2NyaXB0cy9wcmVwYXJlLWZvcmsubWpzIiwKICAgICJ1cHN0cmVhbTpwcmVwYXJlIjogIm5vZGUgc2NyaXB0cy9ib290c3RyYXAtdXBzdHJlYW0ubWpzIiwKICAgICJmb3JrOmFwcGx5IjogIm5vZGUgc2NyaXB0cy9wcmVwYXJlLWZvcmsubWpzIC0tYXBwbHkiLAogICAgInB1Ymxpc2g6Y2hlY2siOiAibm9kZSBzY3JpcHRzL2NoZWNrLXB1Ymxpc2gubWpzIiwKICAgICJzb3VyY2U6ZXhwb3J0IjogIm5vZGUgc2NyaXB0cy9leHBvcnQtc291cmNlLm1qcyIsCiAgICAic291cmNlOnZlcmlmeSI6ICJub2RlIHNjcmlwdHMvdmVyaWZ5LWV4cG9ydC5tanMiCiAgfSwKICAiZGV2RGVwZW5kZW5jaWVzIjogewogICAgImVzYnVpbGQiOiAiXjAuMjUuMTIiLAogICAgImpzZG9tIjogIl4yNi4xLjAiLAogICAgInlhbWwiOiAiXjIuOC4xIgogIH0KfQo=
+{
+  "name": "minis-agent-workspace",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "fork:check": "node scripts/prepare-fork.mjs",
+    "upstream:prepare": "node scripts/bootstrap-upstream.mjs",
+    "fork:apply": "node scripts/prepare-fork.mjs --apply",
+    "publish:check": "node scripts/check-publish.mjs",
+    "source:export": "node scripts/export-source.mjs",
+    "source:verify": "node scripts/verify-export.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "jsdom": "^26.1.0",
+    "yaml": "^2.8.1"
+  }
+}

@@ -1,1 +1,125 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyBBZ2VudFNlc3Npb25zIH0gZnJvbSAnLi4vd2ViL2FnZW50LXNlc3Npb24uanMnOwppbXBvcnQgeyBIb3N0RXJyb3IgfSBmcm9tICcuLi93ZWIvaG9zdC1jbGllbnQuanMnOwoKZnVuY3Rpb24gZml4dHVyZShvdmVycmlkZSA9IHt9KSB7CiAgY29uc3QgY2FsbHMgPSBbXSwgc25hcHNob3RzID0gW10sIGRiID0geyBjaGF0czogW3sgbjogJ25ldycsIGE6IC0xLCBwOiAwLCBtc2c6IFtdIH1dIH07CiAgbGV0IGxpc3RlbmVyLCBzZXEgPSAwOwogIGNvbnN0IGVtaXQgPSB2YWx1ZSA9PiBsaXN0ZW5lcih2YWx1ZSk7CiAgY29uc3QgaG9zdCA9IHsKICAgIG9uU2Vzc2lvbihmbikgeyBsaXN0ZW5lciA9IGZuOyByZXR1cm4gKCkgPT4ge307IH0sCiAgICBhc3luYyBjYWxsKG1ldGhvZCwgcGFyYW1zKSB7CiAgICAgIGNhbGxzLnB1c2goeyBtZXRob2QsIHBhcmFtcyB9KTsKICAgICAgaWYgKG92ZXJyaWRlW21ldGhvZF0pIHJldHVybiBvdmVycmlkZVttZXRob2RdKHBhcmFtcywgZW1pdCk7CiAgICAgIGlmIChtZXRob2QgPT09ICdzZXNzaW9uLmNyZWF0ZScpIHJldHVybiB7IHNlc3Npb25JZDogcGFyYW1zLnNlc3Npb25JZCB9OwogICAgICBpZiAobWV0aG9kID09PSAnc2Vzc2lvbi53YXRjaCcpIGVtaXQoeyBzZXNzaW9uSWQ6IHBhcmFtcy5zZXNzaW9uSWQsIHJlYWR5OiB0cnVlLCBydW5uaW5nOiBmYWxzZSwgaXRlbXM6IFtdIH0pOwogICAgICByZXR1cm4ge307CiAgICB9LAogIH07CiAgY29uc3Qgc2Vzc2lvbnMgPSBuZXcgQWdlbnRTZXNzaW9ucyh7IGhvc3QsIGRiLCBwZXJzaXN0OiAoKSA9PiBzbmFwc2hvdHMucHVzaChzdHJ1Y3R1cmVkQ2xvbmUoZGIpKSwgdXVpZDogKCkgPT4gYGlkLSR7KytzZXF9YCB9KTsKICByZXR1cm4geyBzZXNzaW9ucywgZGIsIGNhbGxzLCBzbmFwc2hvdHMsIGVtaXQgfTsKfQoKdGVzdCgnY3JlYXRlcyBvbmNlLCBzdWJzY3JpYmVzLCBhbmQgam91cm5hbHMgdGhlIHJlcXVlc3QgYmVmb3JlIHNlbmRpbmcnLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgZiA9IGZpeHR1cmUoKTsKICBhd2FpdCBmLnNlc3Npb25zLnNlbmQoMCwgJ2NvbnRpbnVlJywgJ3Byb2plY3QgcmVmZXJlbmNlJyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChmLmNhbGxzLm1hcCh4ID0+IHgubWV0aG9kKSwgWydzZXNzaW9uLmNyZWF0ZScsICdzZXNzaW9uLndhdGNoJywgJ3Nlc3Npb24ucHJvbXB0J10pOwogIGNvbnN0IHByb21wdCA9IGYuY2FsbHMuYXQoLTEpLnBhcmFtczsKICBhc3NlcnQuZXF1YWwocHJvbXB0LnJlcXVlc3RJZCwgJ2lkLTInKTsKICBhc3NlcnQuZXF1YWwoZi5kYi5jaGF0c1swXS5lbmdpbmUucmVxdWVzdHNbJ2lkLTInXS5zdGF0dXMsICdhY2NlcHRlZCcpOwogIGFzc2VydC5vayhmLnNuYXBzaG90cy5zb21lKHggPT4geC5jaGF0c1swXS5lbmdpbmU/LnJlcXVlc3RzWydpZC0yJ10/LnN0YXR1cyA9PT0gJ3NlbmRpbmcnKSk7CiAgYXNzZXJ0Lm1hdGNoKHByb21wdC50ZXh0LCAvcHJvamVjdCByZWZlcmVuY2UvKTsKICBhc3NlcnQuZXF1YWwoZi5kYi5jaGF0c1swXS5zZW5kaW5nLCB1bmRlZmluZWQpOwp9KTsKCnRlc3QoJ2xvc3QgcHJvbXB0IHJlY2VpcHQgYmxvY2tzIHJlc3VibWlzc2lvbiB1bnRpbCBhIGR1cmFibGUgZWNobyBjb25maXJtcyBhZG1pc3Npb24nLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgZiA9IGZpeHR1cmUoeyAnc2Vzc2lvbi5wcm9tcHQnOiAoKSA9PiB7IHRocm93IG5ldyBIb3N0RXJyb3IoJ3RpbWVvdXQnLCAndW5rbm93bicsICd1bmtub3duJyk7IH0gfSk7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoZi5zZXNzaW9ucy5zZW5kKDAsICdkbyB0aGlzJyksIHsgb3V0Y29tZTogJ3Vua25vd24nIH0pOwogIGF3YWl0IGFzc2VydC5yZWplY3RzKGYuc2Vzc2lvbnMuc2VuZCgwLCAnZG8gdGhpcycpLCB7IGNvZGU6ICd1bmNvbmZpcm1lZC1wcm9tcHQnIH0pOwogIGFzc2VydC5lcXVhbChmLmNhbGxzLmZpbHRlcih4ID0+IHgubWV0aG9kID09PSAnc2Vzc2lvbi5wcm9tcHQnKS5sZW5ndGgsIDEpOwogIGYuZW1pdCh7IHNlc3Npb25JZDogJ2lkLTEnLCByZWFkeTogdHJ1ZSwgaXRlbXM6IFt7IGtleTogJ3UxJywga2luZDogJ3VzZXInLCB0ZXh0OiAnZG8gdGhpcycsIHJlcXVlc3RJZDogJ2lkLTInIH1dIH0pOwogIGFzc2VydC5lcXVhbChmLmRiLmNoYXRzWzBdLmVuZ2luZS5yZXF1ZXN0c1snaWQtMiddLnN0YXR1cywgJ2FjY2VwdGVkJyk7Cn0pOwoKdGVzdCgnc25hcHNob3QgZWNobyB3aW5zIG92ZXIgYSBsYXRlIHRyYW5zcG9ydCBmYWlsdXJlJywgYXN5bmMgKCkgPT4gewogIGNvbnN0IGYgPSBmaXh0dXJlKHsgJ3Nlc3Npb24ucHJvbXB0JzogKHAsIGVtaXQpID0+IHsKICAgIGVtaXQoeyBzZXNzaW9uSWQ6IHAuc2Vzc2lvbklkLCByZWFkeTogdHJ1ZSwgaXRlbXM6IFt7IGtleTogJ3UxJywga2luZDogJ3VzZXInLCB0ZXh0OiBwLnRleHQsIHJlcXVlc3RJZDogcC5yZXF1ZXN0SWQgfV0gfSk7CiAgICB0aHJvdyBuZXcgSG9zdEVycm9yKCd0aW1lb3V0JywgJ3Vua25vd24nLCAndW5rbm93bicpOwogIH0gfSk7CiAgYXdhaXQgZi5zZXNzaW9ucy5zZW5kKDAsICdoZWxsbycpOwogIGFzc2VydC5lcXVhbChmLmRiLmNoYXRzWzBdLmVuZ2luZS5yZXF1ZXN0c1snaWQtMiddLnN0YXR1cywgJ2FjY2VwdGVkJyk7Cn0pOwoKdGVzdCgndW5rbm93biBjcmVhdGlvbiBpcyBub3QgcmVwZWF0ZWQsIGFuZCByZWFkLW9ubHkgcmVjb25jaWxpYXRpb24gY2FuIHJlY292ZXIgaXQnLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgZiA9IGZpeHR1cmUoeyAnc2Vzc2lvbi5jcmVhdGUnOiAoKSA9PiB7IHRocm93IG5ldyBIb3N0RXJyb3IoJ3RpbWVvdXQnLCAndW5rbm93bicsICd1bmtub3duJyk7IH0gfSk7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoZi5zZXNzaW9ucy5zZW5kKDAsICdoZWxsbycpKTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhmLnNlc3Npb25zLnNlbmQoMCwgJ2hlbGxvJyksIHsgY29kZTogJ2NyZWF0ZS11bmNvbmZpcm1lZCcgfSk7CiAgYXNzZXJ0LmVxdWFsKGYuY2FsbHMubGVuZ3RoLCAxKTsKICBhd2FpdCBmLnNlc3Npb25zLndhdGNoKDApOwogIGFzc2VydC5lcXVhbChmLmRiLmNoYXRzWzBdLmVuZ2luZS5jcmVhdGlvbiwgJ2NvbmZpcm1lZCcpOwp9KTsKCnRlc3QoJ2NoYW5naW5nIHByb2plY3Qgb3IgYWdlbnQgY2Fubm90IHNpbGVudGx5IGluaGVyaXQgdGhlIG9sZCBlbmdpbmUgY29udGV4dCcsIGFzeW5jICgpID0+IHsKICBjb25zdCBmID0gZml4dHVyZSgpOwogIGF3YWl0IGYuc2Vzc2lvbnMuc2VuZCgwLCAnZmlyc3QnKTsKICBmLmRiLmNoYXRzWzBdLmEgPSA1OwogIGF3YWl0IGFzc2VydC5yZWplY3RzKGYuc2Vzc2lvbnMuc2VuZCgwLCAnc2Vjb25kJyksIHsgY29kZTogJ3Njb3BlLWNoYW5nZWQnIH0pOwogIGFzc2VydC5lcXVhbChmLmNhbGxzLmZpbHRlcih4ID0+IHgubWV0aG9kID09PSAnc2Vzc2lvbi5wcm9tcHQnKS5sZW5ndGgsIDEpOwp9KTsKCnRlc3QoJ2Egc21hbGxlciByZWFkIHdpbmRvdyBuZXZlciBlcmFzZXMgcHJldmlvdXNseSBvYnNlcnZlZCBvcmlnaW5hbCBtZXNzYWdlcycsIGFzeW5jICgpID0+IHsKICBjb25zdCBmID0gZml4dHVyZSgpOwogIGF3YWl0IGYuc2Vzc2lvbnMuZW5zdXJlKDApOwogIGYuZW1pdCh7IHNlc3Npb25JZDogJ2lkLTEnLCByZWFkeTogdHJ1ZSwgaXRlbXM6IFt7IGtleTogJ3UxJywgc2VxOiAxLCBraW5kOiAndXNlcicsIHRleHQ6ICdvbGQgb3JpZ2luYWwnIH0sIHsga2V5OiAnYTInLCBzZXE6IDIsIGtpbmQ6ICdhc3Npc3RhbnQnLCB0ZXh0OiAnYW5zd2VyJyB9XSB9KTsKICBmLmVtaXQoeyBzZXNzaW9uSWQ6ICdpZC0xJywgcmVhZHk6IHRydWUsIGhhc01vcmVIaXN0b3J5OiB0cnVlLCBpdGVtczogW3sga2V5OiAndTMnLCBzZXE6IDMsIGtpbmQ6ICd1c2VyJywgdGV4dDogJ25ldyBvcmlnaW5hbCcgfV0gfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChmLmRiLmNoYXRzWzBdLm1zZywgWydvbGQgb3JpZ2luYWwnLCAnYW5zd2VyJywgJ25ldyBvcmlnaW5hbCddKTsKICBhc3NlcnQuZXF1YWwoZi5kYi5jaGF0c1swXS5lbmdpbmUuaGFzTW9yZUhpc3RvcnksIHRydWUpOwp9KTsKCnRlc3QoJ2NhbmNlbCBkb2VzIG5vdCBtYW51ZmFjdHVyZSBhIHN0b3BwZWQgc3RhdGUnLCBhc3luYyAoKSA9PiB7CiAgY29uc3QgZiA9IGZpeHR1cmUoKTsKICBhd2FpdCBmLnNlc3Npb25zLmVuc3VyZSgwKTsKICBmLmVtaXQoeyBzZXNzaW9uSWQ6ICdpZC0xJywgcmVhZHk6IHRydWUsIHJ1bm5pbmc6IHRydWUsIGl0ZW1zOiBbXSB9KTsKICBhd2FpdCBmLnNlc3Npb25zLmNhbmNlbCgwKTsKICBhc3NlcnQuZXF1YWwoZi5zZXNzaW9ucy52aWV3cy5nZXQoJ2lkLTEnKS5ydW5uaW5nLCB0cnVlKTsKfSk7Cgp0ZXN0KCdhZG1pc3Npb24gYW5kIGEgc3RvcHBlZCBmbGFnIGFyZSBub3QgY29uZnVzZWQgd2l0aCBhIGNvbXBsZXRlZCB0YXNrJywgYXN5bmMgKCkgPT4gewogIGNvbnN0IGYgPSBmaXh0dXJlKCk7CiAgYXdhaXQgZi5zZXNzaW9ucy5zZW5kKDAsICdxdWV1ZWQgdGFzaycpOwogIGNvbnN0IHJlY2VpcHQgPSBmLmRiLmNoYXRzWzBdLmVuZ2luZS5yZXF1ZXN0c1snaWQtMiddOwogIGYuZW1pdCh7IHNlc3Npb25JZDogJ2lkLTEnLCByZWFkeTogdHJ1ZSwgcnVubmluZzogZmFsc2UsIHF1ZXVlZElucHV0czogMSwKICAgIHF1ZXVlZFJlcXVlc3RJZHM6IFsnaWQtMiddLCBsYXN0Q29tcGxldGVkU2VxOiA1LCBpdGVtczogW10gfSk7CiAgYXNzZXJ0LmVxdWFsKHJlY2VpcHQuc3RhdHVzLCAnYWNjZXB0ZWQnKTsKICBhc3NlcnQubm90RXF1YWwocmVjZWlwdC5zZXR0bGVkLCB0cnVlKTsKICBmLmVtaXQoeyBzZXNzaW9uSWQ6ICdpZC0xJywgcmVhZHk6IHRydWUsIHJ1bm5pbmc6IHRydWUsIHF1ZXVlZElucHV0czogMCwKICAgIGxhc3RDb21wbGV0ZWRTZXE6IDUsIGl0ZW1zOiBbeyBrZXk6ICd1MTAnLCBraW5kOiAndXNlcicsIHNlcTogMTAsIHRleHQ6ICdxdWV1ZWQgdGFzaycsIHJlcXVlc3RJZDogJ2lkLTInIH1dIH0pOwogIGFzc2VydC5ub3RFcXVhbChyZWNlaXB0LnNldHRsZWQsIHRydWUpOwogIGYuZW1pdCh7IHNlc3Npb25JZDogJ2lkLTEnLCByZWFkeTogdHJ1ZSwgcnVubmluZzogZmFsc2UsIHF1ZXVlZElucHV0czogMCwgbGFzdENvbXBsZXRlZFNlcTogMjAsIGl0ZW1zOiBbXSB9KTsKICBhc3NlcnQuZXF1YWwocmVjZWlwdC5zZXR0bGVkLCB0cnVlKTsKfSk7Cgp0ZXN0KCdhbiBlbmRlZCBidXQgdW5jb21taXR0ZWQgc3RyZWFtaW5nIGRyYWZ0IG5ldmVyIGNvbnRhbWluYXRlcyBwZXJtYW5lbnQgaGFuZG9mZiBoaXN0b3J5JywgYXN5bmMgKCkgPT4gewogIGNvbnN0IGYgPSBmaXh0dXJlKCk7CiAgYXdhaXQgZi5zZXNzaW9ucy5lbnN1cmUoMCk7CiAgZi5lbWl0KHsgc2Vzc2lvbklkOiAnaWQtMScsIHJlYWR5OiB0cnVlLCBpdGVtczogW3sga2V5OiAnZHJhZnQtMScsIGtpbmQ6ICdhc3Npc3RhbnQnLCBzZXE6IG51bGwsIHN0cmVhbWluZzogZmFsc2UsIHRleHQ6ICdhYmFuZG9uZWQgZHJhZnQnIH1dIH0pOwogIGFzc2VydC5kZWVwRXF1YWwoZi5kYi5jaGF0c1swXS5tc2csIFtdKTsKICBhc3NlcnQuZGVlcEVxdWFsKGYuZGIuY2hhdHNbMF0uZW5naW5lLmNhY2hlZEl0ZW1zLCBbXSk7CiAgZi5lbWl0KHsgc2Vzc2lvbklkOiAnaWQtMScsIHJlYWR5OiB0cnVlLCBpdGVtczogW10gfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChmLmRiLmNoYXRzWzBdLm1zZywgW10pOwp9KTsKCnRlc3QoJ29sZGVyIGhpc3RvcnkgcmVzdG9yZXMgY2hyb25vbG9neSBhbmQgY2FuIHNldHRsZSBhIHJlY2VpcHQgbWlzc2luZyBmcm9tIHRoZSB0YWlsIHdpbmRvdycsIGFzeW5jICgpID0+IHsKICBjb25zdCBmID0gZml4dHVyZSgpOwogIGF3YWl0IGYuc2Vzc2lvbnMuc2VuZCgwLCAnb2xkIG9yaWdpbmFsJyk7CiAgZi5lbWl0KHsgc2Vzc2lvbklkOiAnaWQtMScsIHJlYWR5OiB0cnVlLCBsYXN0Q29tcGxldGVkU2VxOiAyMDAsIGhhc01vcmVIaXN0b3J5OiB0cnVlLAogICAgaXRlbXM6IFt7IGtleTogJ2ExOTAnLCBraW5kOiAnYXNzaXN0YW50Jywgc2VxOiAxOTAsIHRleHQ6ICdsYXRlc3QgYW5zd2VyJyB9XSB9KTsKICBjb25zdCByZWNlaXB0ID0gZi5kYi5jaGF0c1swXS5lbmdpbmUucmVxdWVzdHNbJ2lkLTInXTsKICBhc3NlcnQubm90RXF1YWwocmVjZWlwdC5zZXR0bGVkLCB0cnVlKTsKICBmLmVtaXQoeyBzZXNzaW9uSWQ6ICdpZC0xJywgcmVhZHk6IHRydWUsIGxhc3RDb21wbGV0ZWRTZXE6IDIwMCwgaGFzTW9yZUhpc3Rvcnk6IGZhbHNlLAogICAgaXRlbXM6IFt7IGtleTogJ3UxMCcsIGtpbmQ6ICd1c2VyJywgc2VxOiAxMCwgdGV4dDogJ3JlZmVyZW5jZSArIG9sZCBvcmlnaW5hbCcsIHJlcXVlc3RJZDogJ2lkLTInIH0sCiAgICAgIHsga2V5OiAnYTE5MCcsIGtpbmQ6ICdhc3Npc3RhbnQnLCBzZXE6IDE5MCwgdGV4dDogJ2xhdGVzdCBhbnN3ZXInIH1dIH0pOwogIGFzc2VydC5lcXVhbChyZWNlaXB0LnNldHRsZWQsIHRydWUpOwogIGFzc2VydC5kZWVwRXF1YWwoZi5kYi5jaGF0c1swXS5tc2csIFsnb2xkIG9yaWdpbmFsJywgJ2xhdGVzdCBhbnN3ZXInXSk7Cn0pOwo=
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { AgentSessions } from '../web/agent-session.js';
+import { HostError } from '../web/host-client.js';
+
+function fixture(override = {}) {
+  const calls = [], snapshots = [], db = { chats: [{ n: 'new', a: -1, p: 0, msg: [] }] };
+  let listener, seq = 0;
+  const emit = value => listener(value);
+  const host = {
+    onSession(fn) { listener = fn; return () => {}; },
+    async call(method, params) {
+      calls.push({ method, params });
+      if (override[method]) return override[method](params, emit);
+      if (method === 'session.create') return { sessionId: params.sessionId };
+      if (method === 'session.watch') emit({ sessionId: params.sessionId, ready: true, running: false, items: [] });
+      return {};
+    },
+  };
+  const sessions = new AgentSessions({ host, db, persist: () => snapshots.push(structuredClone(db)), uuid: () => `id-${++seq}` });
+  return { sessions, db, calls, snapshots, emit };
+}
+
+test('creates once, subscribes, and journals the request before sending', async () => {
+  const f = fixture();
+  await f.sessions.send(0, 'continue', 'project reference');
+  assert.deepEqual(f.calls.map(x => x.method), ['session.create', 'session.watch', 'session.prompt']);
+  const prompt = f.calls.at(-1).params;
+  assert.equal(prompt.requestId, 'id-2');
+  assert.equal(f.db.chats[0].engine.requests['id-2'].status, 'accepted');
+  assert.ok(f.snapshots.some(x => x.chats[0].engine?.requests['id-2']?.status === 'sending'));
+  assert.match(prompt.text, /project reference/);
+  assert.equal(f.db.chats[0].sending, undefined);
+});
+
+test('lost prompt receipt blocks resubmission until a durable echo confirms admission', async () => {
+  const f = fixture({ 'session.prompt': () => { throw new HostError('timeout', 'unknown', 'unknown'); } });
+  await assert.rejects(f.sessions.send(0, 'do this'), { outcome: 'unknown' });
+  await assert.rejects(f.sessions.send(0, 'do this'), { code: 'unconfirmed-prompt' });
+  assert.equal(f.calls.filter(x => x.method === 'session.prompt').length, 1);
+  f.emit({ sessionId: 'id-1', ready: true, items: [{ key: 'u1', kind: 'user', text: 'do this', requestId: 'id-2' }] });
+  assert.equal(f.db.chats[0].engine.requests['id-2'].status, 'accepted');
+});
+
+test('snapshot echo wins over a late transport failure', async () => {
+  const f = fixture({ 'session.prompt': (p, emit) => {
+    emit({ sessionId: p.sessionId, ready: true, items: [{ key: 'u1', kind: 'user', text: p.text, requestId: p.requestId }] });
+    throw new HostError('timeout', 'unknown', 'unknown');
+  } });
+  await f.sessions.send(0, 'hello');
+  assert.equal(f.db.chats[0].engine.requests['id-2'].status, 'accepted');
+});
+
+test('unknown creation is not repeated, and read-only reconciliation can recover it', async () => {
+  const f = fixture({ 'session.create': () => { throw new HostError('timeout', 'unknown', 'unknown'); } });
+  await assert.rejects(f.sessions.send(0, 'hello'));
+  await assert.rejects(f.sessions.send(0, 'hello'), { code: 'create-unconfirmed' });
+  assert.equal(f.calls.length, 1);
+  await f.sessions.watch(0);
+  assert.equal(f.db.chats[0].engine.creation, 'confirmed');
+});
+
+test('changing project or agent cannot silently inherit the old engine context', async () => {
+  const f = fixture();
+  await f.sessions.send(0, 'first');
+  f.db.chats[0].a = 5;
+  await assert.rejects(f.sessions.send(0, 'second'), { code: 'scope-changed' });
+  assert.equal(f.calls.filter(x => x.method === 'session.prompt').length, 1);
+});
+
+test('a smaller read window never erases previously observed original messages', async () => {
+  const f = fixture();
+  await f.sessions.ensure(0);
+  f.emit({ sessionId: 'id-1', ready: true, items: [{ key: 'u1', seq: 1, kind: 'user', text: 'old original' }, { key: 'a2', seq: 2, kind: 'assistant', text: 'answer' }] });
+  f.emit({ sessionId: 'id-1', ready: true, hasMoreHistory: true, items: [{ key: 'u3', seq: 3, kind: 'user', text: 'new original' }] });
+  assert.deepEqual(f.db.chats[0].msg, ['old original', 'answer', 'new original']);
+  assert.equal(f.db.chats[0].engine.hasMoreHistory, true);
+});
+
+test('cancel does not manufacture a stopped state', async () => {
+  const f = fixture();
+  await f.sessions.ensure(0);
+  f.emit({ sessionId: 'id-1', ready: true, running: true, items: [] });
+  await f.sessions.cancel(0);
+  assert.equal(f.sessions.views.get('id-1').running, true);
+});
+
+test('admission and a stopped flag are not confused with a completed task', async () => {
+  const f = fixture();
+  await f.sessions.send(0, 'queued task');
+  const receipt = f.db.chats[0].engine.requests['id-2'];
+  f.emit({ sessionId: 'id-1', ready: true, running: false, queuedInputs: 1,
+    queuedRequestIds: ['id-2'], lastCompletedSeq: 5, items: [] });
+  assert.equal(receipt.status, 'accepted');
+  assert.notEqual(receipt.settled, true);
+  f.emit({ sessionId: 'id-1', ready: true, running: true, queuedInputs: 0,
+    lastCompletedSeq: 5, items: [{ key: 'u10', kind: 'user', seq: 10, text: 'queued task', requestId: 'id-2' }] });
+  assert.notEqual(receipt.settled, true);
+  f.emit({ sessionId: 'id-1', ready: true, running: false, queuedInputs: 0, lastCompletedSeq: 20, items: [] });
+  assert.equal(receipt.settled, true);
+});
+
+test('an ended but uncommitted streaming draft never contaminates permanent handoff history', async () => {
+  const f = fixture();
+  await f.sessions.ensure(0);
+  f.emit({ sessionId: 'id-1', ready: true, items: [{ key: 'draft-1', kind: 'assistant', seq: null, streaming: false, text: 'abandoned draft' }] });
+  assert.deepEqual(f.db.chats[0].msg, []);
+  assert.deepEqual(f.db.chats[0].engine.cachedItems, []);
+  f.emit({ sessionId: 'id-1', ready: true, items: [] });
+  assert.deepEqual(f.db.chats[0].msg, []);
+});
+
+test('older history restores chronology and can settle a receipt missing from the tail window', async () => {
+  const f = fixture();
+  await f.sessions.send(0, 'old original');
+  f.emit({ sessionId: 'id-1', ready: true, lastCompletedSeq: 200, hasMoreHistory: true,
+    items: [{ key: 'a190', kind: 'assistant', seq: 190, text: 'latest answer' }] });
+  const receipt = f.db.chats[0].engine.requests['id-2'];
+  assert.notEqual(receipt.settled, true);
+  f.emit({ sessionId: 'id-1', ready: true, lastCompletedSeq: 200, hasMoreHistory: false,
+    items: [{ key: 'u10', kind: 'user', seq: 10, text: 'reference + old original', requestId: 'id-2' },
+      { key: 'a190', kind: 'assistant', seq: 190, text: 'latest answer' }] });
+  assert.equal(receipt.settled, true);
+  assert.deepEqual(f.db.chats[0].msg, ['old original', 'latest answer']);
+});

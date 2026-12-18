@@ -1,1 +1,227 @@
-aW1wb3J0ICdkYXJ0OmFzeW5jJzsKCmltcG9ydCAncGFja2FnZTpkc2hfY2xpZW50L2RzaF9jbGllbnQuZGFydCc7CmltcG9ydCAncGFja2FnZTptaW5pc19ob3N0L21pbmlzX2hvc3QuZGFydCc7CmltcG9ydCAncGFja2FnZTp0ZXN0L3Rlc3QuZGFydCc7CgpjbGFzcyBGYWtlQ2xpZW50IGV4dGVuZHMgRHNoQ2xpZW50IHsKICBGYWtlQ2xpZW50KCkgOiBzdXBlci53aXRoQ2FycmllcihfVW51c2VkQ2FycmllcigpKTsKICB2YXIgZXZlbnRzID0gU3RyZWFtQ29udHJvbGxlcjxEc2hFdmVudD4oKTsKICBpbnQgd2F0Y2hDb3VudCA9IDA7CiAgZmluYWwgY2FsbHMgPSA8U3RyaW5nPltdOwogIFN0cmluZz8gY3JlYXRlZElkOwogIFN0cmluZz8gcHJvbXB0SWQ7CiAgYm9vbCBmYWlsUHJvbXB0ID0gZmFsc2U7CiAgYm9vbCBjbG9zZWQgPSBmYWxzZTsKICBIaXN0b3J5UGFnZSBoaXN0b3J5UGFnZSA9IEhpc3RvcnlQYWdlKGNvbnN0IFtdLCBmYWxzZSk7CiAgaW50IGhpc3RvcnlDb3VudCA9IDA7CiAgQXBwcm92YWxSZXF1ZXN0PyBhcHByb3ZhbDsKICBMaXN0PFF1ZXN0aW9uQW5zd2VyPj8gYW5zd2VyczsKCiAgQG92ZXJyaWRlCiAgU3RyZWFtPERzaEV2ZW50PiB3YXRjaChTdHJpbmcgc2Vzc2lvbklkLCB7V2F0Y2hPcHRpb25zIG9wdGlvbnMgPSBjb25zdCBXYXRjaE9wdGlvbnMoKX0pIHsKICAgIGV4cGVjdChvcHRpb25zLmluY2x1ZGVTeW5jRXZlbnRzLCBpc1RydWUpOwogICAgd2F0Y2hDb3VudCsrOwogICAgcmV0dXJuIGV2ZW50cy5zdHJlYW07CiAgfQoKICBAb3ZlcnJpZGUKICBGdXR1cmU8U2Vzc2lvbkNyZWF0ZWQ+IGNyZWF0ZVNlc3Npb24oe1N0cmluZz8gY3dkLCBTdHJpbmc/IHdvcmtzcGFjZUlkLAogICAgICBTdHJpbmc/IGFnZW50UHJlc2V0LCBTdHJpbmc/IHNlc3Npb25JZH0pIGFzeW5jIHsKICAgIGNhbGxzLmFkZCgnY3JlYXRlJyk7CiAgICBjcmVhdGVkSWQgPSBzZXNzaW9uSWQ7CiAgICByZXR1cm4gU2Vzc2lvbkNyZWF0ZWQoc2Vzc2lvbklkISwgbnVsbCk7CiAgfQoKICBAb3ZlcnJpZGUKICBGdXR1cmU8U3RyaW5nPiBwcm9tcHQoU3RyaW5nIHNlc3Npb25JZCwgU3RyaW5nIHRleHQsIHsKICAgIExpc3Q8UHJvbXB0SW1hZ2U+IGltYWdlcyA9IGNvbnN0IFtdLCBMaXN0PFN0cmluZz4gZmlsZVJlY2VpcHRJZHMgPSBjb25zdCBbXSwKICAgIFN0cmluZz8gcmVxdWVzdElkLCBQcm9tcHRNb2RlIG1vZGUgPSBQcm9tcHRNb2RlLnF1ZXVlLCBTdHJpbmc/IHRpbWVab25lLAogIH0pIGFzeW5jIHsKICAgIGNhbGxzLmFkZCgncHJvbXB0Jyk7CiAgICBwcm9tcHRJZCA9IHJlcXVlc3RJZDsKICAgIGlmIChmYWlsUHJvbXB0KSB0aHJvdyBTdGF0ZUVycm9yKCdzZWNyZXQtdG9rZW4tZG8tbm90LWxlYWsnKTsKICAgIHJldHVybiByZXF1ZXN0SWQhOwogIH0KCiAgQG92ZXJyaWRlCiAgRnV0dXJlPHZvaWQ+IHJlc3BvbmRBcHByb3ZhbChBcHByb3ZhbFJlcXVlc3QgcmVxdWVzdCwgQXBwcm92YWxEZWNpc2lvbiBkZWNpc2lvbikgYXN5bmMgewogICAgY2FsbHMuYWRkKCdhcHByb3ZhbCcpOwogICAgYXBwcm92YWwgPSByZXF1ZXN0OwogIH0KCiAgQG92ZXJyaWRlCiAgRnV0dXJlPHZvaWQ+IGFuc3dlclF1ZXN0aW9uKFVzZXJRdWVzdGlvblJlcXVlc3QgcmVxdWVzdCwgTGlzdDxRdWVzdGlvbkFuc3dlcj4gYW5zd2VycykgYXN5bmMgewogICAgY2FsbHMuYWRkKCdxdWVzdGlvbicpOwogICAgdGhpcy5hbnN3ZXJzID0gYW5zd2VyczsKICB9CgogIEBvdmVycmlkZQogIEZ1dHVyZTxIaXN0b3J5UGFnZT4gaGlzdG9yeShTdHJpbmcgc2Vzc2lvbklkLCB7cmVxdWlyZWQgaW50IHRocm91Z2hTZXEsCiAgICAgIGludD8gYmVmb3JlU2VxLCBpbnQ/IG1heE1lc3NhZ2VzLCBUdXJuV2luZG93PyB0dXJuV2luZG93fSkgYXN5bmMgewogICAgaGlzdG9yeUNvdW50Kys7CiAgICByZXR1cm4gaGlzdG9yeVBhZ2U7CiAgfQoKICBAb3ZlcnJpZGUKICBGdXR1cmU8dm9pZD4gY2xvc2UoKSBhc3luYyB7IGNsb3NlZCA9IHRydWU7IH0KfQoKY2xhc3MgX1VudXNlZENhcnJpZXIgZXh0ZW5kcyBEc2hDYXJyaWVyIHsKICBAb3ZlcnJpZGUKICBTdHJpbmcgZ2V0IGtpbmQgPT4gJ3VudXNlZCc7CiAgQG92ZXJyaWRlCiAgRHNoVHJhY2VyPyBnZXQgdHJhY2VyID0+IG51bGw7CiAgQG92ZXJyaWRlCiAgRnV0dXJlPFJwY1Jlc3VsdD4gY2FsbChTdHJpbmcgZW5kcG9pbnQsIE1hcDxTdHJpbmcsIE9iamVjdD8+IGFyZ3MsIHtEdXJhdGlvbj8gdGltZW91dH0pID0+CiAgICAgIHRocm93IFVuc3VwcG9ydGVkRXJyb3IoJ05vIG5ldHdvcmsgaW4gdGVzdHMnKTsKICBAb3ZlcnJpZGUKICBGdXR1cmU8RHNoTXV4TGluaz4gb3BlbkxpbmsoTXV4T3B0aW9ucyBvcHRpb25zKSA9PiB0aHJvdyBVbnN1cHBvcnRlZEVycm9yKCdObyBuZXR3b3JrIGluIHRlc3RzJyk7CiAgQG92ZXJyaWRlCiAgRnV0dXJlPHZvaWQ+IGNsb3NlKCkgYXN5bmMge30KfQoKdm9pZCBtYWluKCkgewogIGxhdGUgRmFrZUNsaWVudCBjbGllbnQ7CiAgbGF0ZSBNaW5pc0hvc3QgaG9zdDsKICBsYXRlIExpc3Q8TWFwPFN0cmluZywgT2JqZWN0Pz4+IG91dHB1dDsKICBGdXR1cmU8dm9pZD4gY2FsbChTdHJpbmcgbWV0aG9kLCBbTWFwPFN0cmluZywgT2JqZWN0Pz4gcGFyYW1zID0gY29uc3Qge31dKSA9PgogICAgICBob3N0LmhhbmRsZSh7J3YnOiAxLCAnaWQnOiAnY2FsbCcsICdtZXRob2QnOiBtZXRob2QsICdwYXJhbXMnOiBwYXJhbXN9KTsKICBGdXR1cmU8dm9pZD4gZmx1c2goKSA9PiBGdXR1cmU8dm9pZD4uZGVsYXllZChEdXJhdGlvbi56ZXJvKTsKICBGdXR1cmU8U2Vzc2lvbkZvbGxvd0Vwb2NoPiByZWFkeSh7Ym9vbCBoYXNNb3JlID0gZmFsc2V9KSBhc3luYyB7CiAgICBhd2FpdCBjYWxsKCdzZXNzaW9uLndhdGNoJywgeydzZXNzaW9uSWQnOiAncyd9KTsKICAgIGZpbmFsIGVwb2NoID0gU2Vzc2lvbkZvbGxvd0Vwb2NoKCk7CiAgICBjbGllbnQuZXZlbnRzLmFkZChTZXNzaW9uU3luY0V2ZW50KGVwb2NoKSk7CiAgICBjbGllbnQuZXZlbnRzLmFkZChTZXNzaW9uU25hcHNob3RFdmVudCgKICAgICAgc2Vzc2lvbklkOiAncycsIGhlYWRlcjogU2Vzc2lvbkhlYWRlcihpZDogJ3MnLCB2ZXJzaW9uOiA0LAogICAgICAgIGNyZWF0ZWRBdDogRGF0ZVRpbWUuZnJvbU1pbGxpc2Vjb25kc1NpbmNlRXBvY2goMCksIGlzU2VlZGVkOiBmYWxzZSksCiAgICAgIGN1cnNvcjogLTEsIGV2ZW50czogY29uc3QgW10sIGhhc01vcmU6IGhhc01vcmUsCiAgICAgIHByb2plY3Rpb25zOiBTZXNzaW9uUHJvamVjdGlvbnMuZW1wdHksIGFzc2lzdGFudFJldmlzaW9uOiAwLCBmb2xsb3dFcG9jaDogZXBvY2gsCiAgICApKTsKICAgIGF3YWl0IGZsdXNoKCk7CiAgICByZXR1cm4gZXBvY2g7CiAgfQoKICBzZXRVcCgoKSB7IGNsaWVudCA9IEZha2VDbGllbnQoKTsgb3V0cHV0ID0gW107IGhvc3QgPSBNaW5pc0hvc3QoY2xpZW50LCBvdXRwdXQuYWRkKTsgfSk7CiAgdGVhckRvd24oKCkgYXN5bmMgewogICAgYXdhaXQgaG9zdC5kaXNwb3NlKCk7CiAgICAvLyBBIHNpbmdsZS1zdWJzY3JpcHRpb24gY29udHJvbGxlcidzIGNsb3NlIHdhaXRzIHVudGlsIHNvbWVvbmUgY29uc3VtZXMgZG9uZS4KICAgIGZpbmFsIHVudXNlZCA9IGNsaWVudC53YXRjaENvdW50ID09IDAgPyBjbGllbnQuZXZlbnRzLnN0cmVhbS5saXN0ZW4oKF8pIHt9KSA6IG51bGw7CiAgICBhd2FpdCBjbGllbnQuZXZlbnRzLmNsb3NlKCk7CiAgICBhd2FpdCB1bnVzZWQ/LmNhbmNlbCgpOwogIH0pOwoKICB0ZXN0KCdjcmVhdGUgcmVxdWlyZXMgYW5kIHByZXNlcnZlcyBleHBsaWNpdCBVVUlEJywgKCkgYXN5bmMgewogICAgYXdhaXQgY2FsbCgnc2Vzc2lvbi5jcmVhdGUnKTsKICAgIGV4cGVjdChjbGllbnQuY2FsbHMsIGlzRW1wdHkpOwogICAgZXhwZWN0KChvdXRwdXQubGFzdFsnZXJyb3InXSBhcyBNYXApWydvdXRjb21lJ10sICdyZWplY3RlZCcpOwogICAgY29uc3QgaWQgPSAnMTIzNDU2NzgtMTIzNC00MjM0LTgyMzQtMTIzNDU2Nzg5YWJjJzsKICAgIGF3YWl0IGNhbGwoJ3Nlc3Npb24uY3JlYXRlJywgeydzZXNzaW9uSWQnOiBpZH0pOwogICAgZXhwZWN0KGNsaWVudC5jcmVhdGVkSWQsIGlkKTsKICAgIGV4cGVjdChvdXRwdXQubGFzdFsnb2snXSwgaXNUcnVlKTsKICB9KTsKCiAgdGVzdCgndW53YXRjaGVkIGFuZCB1bnN5bmNocm9uaXplZCBhY3Rpb25zIGFyZSByZWplY3RlZCB3aXRob3V0IGV4ZWN1dGlvbicsICgpIGFzeW5jIHsKICAgIGF3YWl0IGNhbGwoJ3Nlc3Npb24ucHJvbXB0JywgeydzZXNzaW9uSWQnOiAncycsICd0ZXh0JzogJ2hlbGxvJywgJ3JlcXVlc3RJZCc6ICdyJ30pOwogICAgZXhwZWN0KGNsaWVudC5jYWxscywgaXNFbXB0eSk7CiAgICBmaW5hbCBlcG9jaCA9IGF3YWl0IHJlYWR5KCk7CiAgICBlcG9jaC5yZXRpcmUoKTsKICAgIGF3YWl0IGNhbGwoJ3Nlc3Npb24uY2FuY2VsJywgeydzZXNzaW9uSWQnOiAncyd9KTsKICAgIGV4cGVjdCgob3V0cHV0Lmxhc3RbJ2Vycm9yJ10gYXMgTWFwKVsnY29kZSddLCAnbm90X3JlYWR5Jyk7CiAgICBleHBlY3QoY2xpZW50LmNhbGxzLCBpc0VtcHR5KTsKICB9KTsKCiAgdGVzdCgncHJvbXB0IGtlZXBzIHJlcXVlc3RJZDsgdW5rbm93biBleGVjdXRpb24gZG9lcyBub3QgcmV0cnkgb3IgbGVhaycsICgpIGFzeW5jIHsKICAgIGF3YWl0IHJlYWR5KCk7CiAgICBjbGllbnQuZmFpbFByb21wdCA9IHRydWU7CiAgICBhd2FpdCBjYWxsKCdzZXNzaW9uLnByb21wdCcsIHsnc2Vzc2lvbklkJzogJ3MnLCAndGV4dCc6ICdoZWxsbycsICdyZXF1ZXN0SWQnOiAncid9KTsKICAgIGV4cGVjdChjbGllbnQucHJvbXB0SWQsICdyJyk7CiAgICBleHBlY3QoY2xpZW50LmNhbGxzLCBbJ3Byb21wdCddKTsKICAgIGV4cGVjdCgob3V0cHV0Lmxhc3RbJ2Vycm9yJ10gYXMgTWFwKVsnb3V0Y29tZSddLCAndW5rbm93bicpOwogICAgZXhwZWN0KG91dHB1dC5sYXN0LnRvU3RyaW5nKCksIGlzTm90KGNvbnRhaW5zKCdzZWNyZXQtdG9rZW4nKSkpOwogIH0pOwoKICB0ZXN0KCdhcHByb3ZhbCB1c2VzIHBlbmRpbmcgaWRlbnRpdHkgYW5kIHJlZnVzZXMgb3RoZXIgc2Vzc2lvbnMnLCAoKSBhc3luYyB7CiAgICBhd2FpdCByZWFkeSgpOwogICAgZmluYWwgYmVmb3JlID0gb3V0cHV0Lmxlbmd0aDsKICAgIGNsaWVudC5ldmVudHMuYWRkKGNvbnN0IEFwcHJvdmFsUmVxdWVzdGVkRXZlbnQoQXBwcm92YWxSZXF1ZXN0KAogICAgICBldmVudElkOiAnZm9yZWlnbicsIHNlc3Npb25JZDogJ290aGVyJywgdG9vbE5hbWU6ICdiYXNoJykpKTsKICAgIGF3YWl0IGZsdXNoKCk7CiAgICBleHBlY3Qob3V0cHV0Lmxlbmd0aCwgYmVmb3JlKTsKICAgIGNvbnN0IHJlcXVlc3QgPSBBcHByb3ZhbFJlcXVlc3QoZXZlbnRJZDogJ2FwcHJvdmFsJywgc2Vzc2lvbklkOiAncycsIHRvb2xOYW1lOiAnYmFzaCcpOwogICAgY2xpZW50LmV2ZW50cy5hZGQoY29uc3QgQXBwcm92YWxSZXF1ZXN0ZWRFdmVudChyZXF1ZXN0KSk7CiAgICBhd2FpdCBmbHVzaCgpOwogICAgYXdhaXQgY2FsbCgnYXBwcm92YWwucmVzcG9uZCcsIHsnc2Vzc2lvbklkJzogJ290aGVyJywgJ2V2ZW50SWQnOiAnYXBwcm92YWwnLCAnZGVjaXNpb24nOiAnYXBwcm92ZS1vbmNlJ30pOwogICAgZXhwZWN0KGNsaWVudC5hcHByb3ZhbCwgaXNOdWxsKTsKICAgIGF3YWl0IGNhbGwoJ2FwcHJvdmFsLnJlc3BvbmQnLCB7J3Nlc3Npb25JZCc6ICdzJywgJ2V2ZW50SWQnOiAnYXBwcm92YWwnLCAnZGVjaXNpb24nOiAnYXBwcm92ZS1vbmNlJ30pOwogICAgZXhwZWN0KGlkZW50aWNhbChjbGllbnQuYXBwcm92YWwsIHJlcXVlc3QpLCBpc1RydWUpOwogICAgY2xpZW50LmV2ZW50cy5hZGQoY29uc3QgSG9zdFJlcXVlc3RDYW5jZWxsZWRFdmVudCgnYXBwcm92YWwnKSk7CiAgICBhd2FpdCBmbHVzaCgpOwogICAgYXdhaXQgY2FsbCgnYXBwcm92YWwucmVzcG9uZCcsIHsnc2Vzc2lvbklkJzogJ3MnLCAnZXZlbnRJZCc6ICdhcHByb3ZhbCcsICdkZWNpc2lvbic6ICdkZW55J30pOwogICAgZXhwZWN0KChvdXRwdXQubGFzdFsnZXJyb3InXSBhcyBNYXApWydjb2RlJ10sICdub3RfcGVuZGluZycpOwogIH0pOwoKICB0ZXN0KCdxdWVzdGlvbnMgbWFwIGV4YWN0IGxhYmVscyBhbmQgcmVqZWN0IHVua25vd24gbGFiZWxzJywgKCkgYXN5bmMgewogICAgYXdhaXQgcmVhZHkoKTsKICAgIGNsaWVudC5ldmVudHMuYWRkKGNvbnN0IFVzZXJRdWVzdGlvblJlcXVlc3RlZEV2ZW50KFVzZXJRdWVzdGlvblJlcXVlc3QoCiAgICAgIGV2ZW50SWQ6ICdxJywgc2Vzc2lvbklkOiAncycsIHF1ZXN0aW9uczogW1VzZXJRdWVzdGlvbigKICAgICAgICBpZDogJ2Nob2ljZScsIHF1ZXN0aW9uOiAnQ2hvb3NlJywgb3B0aW9uczogW1F1ZXN0aW9uT3B0aW9uKCdBJywgbnVsbCldLAogICAgICApXSwKICAgICkpKTsKICAgIGF3YWl0IGZsdXNoKCk7CiAgICBhd2FpdCBjYWxsKCdxdWVzdGlvbi5yZXNwb25kJywgeydzZXNzaW9uSWQnOiAncycsICdldmVudElkJzogJ3EnLAogICAgICAnYW5zd2Vycyc6IFt7J2lkJzogJ2Nob2ljZScsICdzZWxlY3RlZCc6IFsnYmFkJ119XX0pOwogICAgZXhwZWN0KGNsaWVudC5hbnN3ZXJzLCBpc051bGwpOwogICAgYXdhaXQgY2FsbCgncXVlc3Rpb24ucmVzcG9uZCcsIHsnc2Vzc2lvbklkJzogJ3MnLCAnZXZlbnRJZCc6ICdxJywKICAgICAgJ2Fuc3dlcnMnOiBbeydpZCc6ICdjaG9pY2UnLCAnc2VsZWN0ZWQnOiBbJ0EnXX1dfSk7CiAgICBleHBlY3QoY2xpZW50LmFuc3dlcnMhLnNpbmdsZS50b0pzb24oKSwgeydpZCc6ICdjaG9pY2UnLCAnc2VsZWN0ZWQnOiBbJ0EnXX0pOwogIH0pOwoKICB0ZXN0KCdEVE8gY2FycmllcyBwcm9tcHQgZWNobzsgdW53YXRjaCBzdG9wcyBldmVudHM7IGRpc3Bvc2UgYm9ycm93cyBjbGllbnQnLCAoKSBhc3luYyB7CiAgICBhd2FpdCByZWFkeSgpOwogICAgY2xpZW50LmV2ZW50cy5hZGQoU2Vzc2lvbkxvZ0V2ZW50LmZyb21Kc29uKHsnc2VxJzogMCwgJ3RpbWUnOiAwLAogICAgICAndHlwZSc6ICd1c2VyL21lc3NhZ2UnLCAnZGF0YSc6IHsnaWQnOiAnbScsICdyb2xlJzogJ3VzZXInLAogICAgICAgICdjb250ZW50JzogW3sndHlwZSc6ICd0ZXh0JywgJ3RleHQnOiAnaGVsbG8nfV0sCiAgICAgICAgJ3NvdXJjZSc6IHsna2luZCc6ICd1c2VyJywgJ3JwY0lkJzogJ3JlcXVlc3QtMSd9fX0pKTsKICAgIGF3YWl0IGZsdXNoKCk7CiAgICBmaW5hbCB2aWV3ID0gb3V0cHV0Lmxhc3RbJ3ZhbHVlJ10gYXMgTWFwOwogICAgZXhwZWN0KCh2aWV3WydpdGVtcyddIGFzIExpc3QpLnNpbmdsZVsncmVxdWVzdElkJ10sICdyZXF1ZXN0LTEnKTsKICAgIGV4cGVjdCh2aWV3WydyZWFkeSddLCBpc1RydWUpOwogICAgYXdhaXQgY2FsbCgnc2Vzc2lvbi51bndhdGNoJywgeydzZXNzaW9uSWQnOiAncyd9KTsKICAgIGZpbmFsIGNvdW50ID0gb3V0cHV0Lmxlbmd0aDsKICAgIGNsaWVudC5ldmVudHMuYWRkKGNvbnN0IFNlc3Npb25TdGF0dXNFdmVudCgncycsIHRydWUpKTsKICAgIGF3YWl0IGZsdXNoKCk7CiAgICBleHBlY3Qob3V0cHV0Lmxlbmd0aCwgY291bnQpOwogICAgYXdhaXQgaG9zdC5kaXNwb3NlKCk7CiAgICBleHBlY3QoY2xpZW50LmNsb3NlZCwgaXNGYWxzZSk7CiAgfSk7CgogIHRlc3QoJ21hbnVhbCB3YXRjaCByZW9wZW5zIGEgc3RyZWFtIHRoYXQgaGFzIGRlZmluaXRpdmVseSBlbmRlZCcsICgpIGFzeW5jIHsKICAgIGF3YWl0IHJlYWR5KCk7CiAgICBhd2FpdCBjbGllbnQuZXZlbnRzLmNsb3NlKCk7CiAgICBhd2FpdCBmbHVzaCgpOwogICAgZXhwZWN0KChvdXRwdXQubGFzdFsndmFsdWUnXSBhcyBNYXApWydyZWFkeSddLCBpc0ZhbHNlKTsKICAgIGNsaWVudC5ldmVudHMgPSBTdHJlYW1Db250cm9sbGVyPERzaEV2ZW50PigpOwogICAgYXdhaXQgcmVhZHkoKTsKICAgIGV4cGVjdChjbGllbnQud2F0Y2hDb3VudCwgMik7CiAgICBleHBlY3QoKG91dHB1dC5sYXN0Wyd2YWx1ZSddIGFzIE1hcClbJ3JlYWR5J10sIGlzVHJ1ZSk7CiAgfSk7CgogIHRlc3QoJ2hpc3RvcnkgdXNlcyB0aGUgZXhpc3RpbmcgcmVhZC1vbmx5IEFQSSBhbmQgcHJlcGVuZHMgZHVyYWJsZSByZWNvcmRzJywgKCkgYXN5bmMgewogICAgYXdhaXQgcmVhZHkoaGFzTW9yZTogdHJ1ZSk7CiAgICBTZXNzaW9uTG9nRXZlbnQgbWVzc2FnZShpbnQgc2VxLCBTdHJpbmcgdGV4dCkgPT4gU2Vzc2lvbkxvZ0V2ZW50LmZyb21Kc29uKHsKICAgICAgJ3NlcSc6IHNlcSwgJ3RpbWUnOiBzZXEsICd0eXBlJzogJ3VzZXIvbWVzc2FnZScsICdkYXRhJzogewogICAgICAgICdpZCc6ICdtJHNlcScsICdyb2xlJzogJ3VzZXInLCAnY29udGVudCc6IFt7J3R5cGUnOiAndGV4dCcsICd0ZXh0JzogdGV4dH1dLAogICAgICAgICdzb3VyY2UnOiB7J2tpbmQnOiAndXNlcicsICdycGNJZCc6ICdyJHNlcSd9LAogICAgICB9LAogICAgfSk7CiAgICBjbGllbnQuZXZlbnRzLmFkZChtZXNzYWdlKDEwMCwgJ25ld2VyJykpOwogICAgYXdhaXQgZmx1c2goKTsKICAgIGNsaWVudC5oaXN0b3J5UGFnZSA9IEhpc3RvcnlQYWdlKFttZXNzYWdlKDEsICdvbGRlcicpXSwgZmFsc2UpOwogICAgYXdhaXQgY2FsbCgnc2Vzc2lvbi5oaXN0b3J5JywgeydzZXNzaW9uSWQnOiAncyd9KTsKICAgIGV4cGVjdChjbGllbnQuaGlzdG9yeUNvdW50LCAxKTsKICAgIGZpbmFsIHZpZXcgPSBvdXRwdXQud2hlcmUoKGZyYW1lKSA9PiBmcmFtZVsnZXZlbnQnXSA9PSAnc2Vzc2lvbicpLmxhc3RbJ3ZhbHVlJ10gYXMgTWFwOwogICAgZXhwZWN0KCh2aWV3WydpdGVtcyddIGFzIExpc3QpLm1hcCgoaXRlbSkgPT4gaXRlbVsndGV4dCddKSwgWydvbGRlcicsICduZXdlciddKTsKICAgIGV4cGVjdCh2aWV3WydoYXNNb3JlSGlzdG9yeSddLCBpc0ZhbHNlKTsKICB9KTsKfQo=
+import 'dart:async';
+
+import 'package:dsh_client/dsh_client.dart';
+import 'package:minis_host/minis_host.dart';
+import 'package:test/test.dart';
+
+class FakeClient extends DshClient {
+  FakeClient() : super.withCarrier(_UnusedCarrier());
+  var events = StreamController<DshEvent>();
+  int watchCount = 0;
+  final calls = <String>[];
+  String? createdId;
+  String? promptId;
+  bool failPrompt = false;
+  bool closed = false;
+  HistoryPage historyPage = HistoryPage(const [], false);
+  int historyCount = 0;
+  ApprovalRequest? approval;
+  List<QuestionAnswer>? answers;
+
+  @override
+  Stream<DshEvent> watch(String sessionId, {WatchOptions options = const WatchOptions()}) {
+    expect(options.includeSyncEvents, isTrue);
+    watchCount++;
+    return events.stream;
+  }
+
+  @override
+  Future<SessionCreated> createSession({String? cwd, String? workspaceId,
+      String? agentPreset, String? sessionId}) async {
+    calls.add('create');
+    createdId = sessionId;
+    return SessionCreated(sessionId!, null);
+  }
+
+  @override
+  Future<String> prompt(String sessionId, String text, {
+    List<PromptImage> images = const [], List<String> fileReceiptIds = const [],
+    String? requestId, PromptMode mode = PromptMode.queue, String? timeZone,
+  }) async {
+    calls.add('prompt');
+    promptId = requestId;
+    if (failPrompt) throw StateError('secret-token-do-not-leak');
+    return requestId!;
+  }
+
+  @override
+  Future<void> respondApproval(ApprovalRequest request, ApprovalDecision decision) async {
+    calls.add('approval');
+    approval = request;
+  }
+
+  @override
+  Future<void> answerQuestion(UserQuestionRequest request, List<QuestionAnswer> answers) async {
+    calls.add('question');
+    this.answers = answers;
+  }
+
+  @override
+  Future<HistoryPage> history(String sessionId, {required int throughSeq,
+      int? beforeSeq, int? maxMessages, TurnWindow? turnWindow}) async {
+    historyCount++;
+    return historyPage;
+  }
+
+  @override
+  Future<void> close() async { closed = true; }
+}
+
+class _UnusedCarrier extends DshCarrier {
+  @override
+  String get kind => 'unused';
+  @override
+  DshTracer? get tracer => null;
+  @override
+  Future<RpcResult> call(String endpoint, Map<String, Object?> args, {Duration? timeout}) =>
+      throw UnsupportedError('No network in tests');
+  @override
+  Future<DshMuxLink> openLink(MuxOptions options) => throw UnsupportedError('No network in tests');
+  @override
+  Future<void> close() async {}
+}
+
+void main() {
+  late FakeClient client;
+  late MinisHost host;
+  late List<Map<String, Object?>> output;
+  Future<void> call(String method, [Map<String, Object?> params = const {}]) =>
+      host.handle({'v': 1, 'id': 'call', 'method': method, 'params': params});
+  Future<void> flush() => Future<void>.delayed(Duration.zero);
+  Future<SessionFollowEpoch> ready({bool hasMore = false}) async {
+    await call('session.watch', {'sessionId': 's'});
+    final epoch = SessionFollowEpoch();
+    client.events.add(SessionSyncEvent(epoch));
+    client.events.add(SessionSnapshotEvent(
+      sessionId: 's', header: SessionHeader(id: 's', version: 4,
+        createdAt: DateTime.fromMillisecondsSinceEpoch(0), isSeeded: false),
+      cursor: -1, events: const [], hasMore: hasMore,
+      projections: SessionProjections.empty, assistantRevision: 0, followEpoch: epoch,
+    ));
+    await flush();
+    return epoch;
+  }
+
+  setUp(() { client = FakeClient(); output = []; host = MinisHost(client, output.add); });
+  tearDown(() async {
+    await host.dispose();
+    // A single-subscription controller's close waits until someone consumes done.
+    final unused = client.watchCount == 0 ? client.events.stream.listen((_) {}) : null;
+    await client.events.close();
+    await unused?.cancel();
+  });
+
+  test('create requires and preserves explicit UUID', () async {
+    await call('session.create');
+    expect(client.calls, isEmpty);
+    expect((output.last['error'] as Map)['outcome'], 'rejected');
+    const id = '12345678-1234-4234-8234-123456789abc';
+    await call('session.create', {'sessionId': id});
+    expect(client.createdId, id);
+    expect(output.last['ok'], isTrue);
+  });
+
+  test('unwatched and unsynchronized actions are rejected without execution', () async {
+    await call('session.prompt', {'sessionId': 's', 'text': 'hello', 'requestId': 'r'});
+    expect(client.calls, isEmpty);
+    final epoch = await ready();
+    epoch.retire();
+    await call('session.cancel', {'sessionId': 's'});
+    expect((output.last['error'] as Map)['code'], 'not_ready');
+    expect(client.calls, isEmpty);
+  });
+
+  test('prompt keeps requestId; unknown execution does not retry or leak', () async {
+    await ready();
+    client.failPrompt = true;
+    await call('session.prompt', {'sessionId': 's', 'text': 'hello', 'requestId': 'r'});
+    expect(client.promptId, 'r');
+    expect(client.calls, ['prompt']);
+    expect((output.last['error'] as Map)['outcome'], 'unknown');
+    expect(output.last.toString(), isNot(contains('secret-token')));
+  });
+
+  test('approval uses pending identity and refuses other sessions', () async {
+    await ready();
+    final before = output.length;
+    client.events.add(const ApprovalRequestedEvent(ApprovalRequest(
+      eventId: 'foreign', sessionId: 'other', toolName: 'bash')));
+    await flush();
+    expect(output.length, before);
+    const request = ApprovalRequest(eventId: 'approval', sessionId: 's', toolName: 'bash');
+    client.events.add(const ApprovalRequestedEvent(request));
+    await flush();
+    await call('approval.respond', {'sessionId': 'other', 'eventId': 'approval', 'decision': 'approve-once'});
+    expect(client.approval, isNull);
+    await call('approval.respond', {'sessionId': 's', 'eventId': 'approval', 'decision': 'approve-once'});
+    expect(identical(client.approval, request), isTrue);
+    client.events.add(const HostRequestCancelledEvent('approval'));
+    await flush();
+    await call('approval.respond', {'sessionId': 's', 'eventId': 'approval', 'decision': 'deny'});
+    expect((output.last['error'] as Map)['code'], 'not_pending');
+  });
+
+  test('questions map exact labels and reject unknown labels', () async {
+    await ready();
+    client.events.add(const UserQuestionRequestedEvent(UserQuestionRequest(
+      eventId: 'q', sessionId: 's', questions: [UserQuestion(
+        id: 'choice', question: 'Choose', options: [QuestionOption('A', null)],
+      )],
+    )));
+    await flush();
+    await call('question.respond', {'sessionId': 's', 'eventId': 'q',
+      'answers': [{'id': 'choice', 'selected': ['bad']}]});
+    expect(client.answers, isNull);
+    await call('question.respond', {'sessionId': 's', 'eventId': 'q',
+      'answers': [{'id': 'choice', 'selected': ['A']}]});
+    expect(client.answers!.single.toJson(), {'id': 'choice', 'selected': ['A']});
+  });
+
+  test('DTO carries prompt echo; unwatch stops events; dispose borrows client', () async {
+    await ready();
+    client.events.add(SessionLogEvent.fromJson({'seq': 0, 'time': 0,
+      'type': 'user/message', 'data': {'id': 'm', 'role': 'user',
+        'content': [{'type': 'text', 'text': 'hello'}],
+        'source': {'kind': 'user', 'rpcId': 'request-1'}}}));
+    await flush();
+    final view = output.last['value'] as Map;
+    expect((view['items'] as List).single['requestId'], 'request-1');
+    expect(view['ready'], isTrue);
+    await call('session.unwatch', {'sessionId': 's'});
+    final count = output.length;
+    client.events.add(const SessionStatusEvent('s', true));
+    await flush();
+    expect(output.length, count);
+    await host.dispose();
+    expect(client.closed, isFalse);
+  });
+
+  test('manual watch reopens a stream that has definitively ended', () async {
+    await ready();
+    await client.events.close();
+    await flush();
+    expect((output.last['value'] as Map)['ready'], isFalse);
+    client.events = StreamController<DshEvent>();
+    await ready();
+    expect(client.watchCount, 2);
+    expect((output.last['value'] as Map)['ready'], isTrue);
+  });
+
+  test('history uses the existing read-only API and prepends durable records', () async {
+    await ready(hasMore: true);
+    SessionLogEvent message(int seq, String text) => SessionLogEvent.fromJson({
+      'seq': seq, 'time': seq, 'type': 'user/message', 'data': {
+        'id': 'm$seq', 'role': 'user', 'content': [{'type': 'text', 'text': text}],
+        'source': {'kind': 'user', 'rpcId': 'r$seq'},
+      },
+    });
+    client.events.add(message(100, 'newer'));
+    await flush();
+    client.historyPage = HistoryPage([message(1, 'older')], false);
+    await call('session.history', {'sessionId': 's'});
+    expect(client.historyCount, 1);
+    final view = output.where((frame) => frame['event'] == 'session').last['value'] as Map;
+    expect((view['items'] as List).map((item) => item['text']), ['older', 'newer']);
+    expect(view['hasMoreHistory'], isFalse);
+  });
+}

@@ -1,1 +1,42 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyBIb3N0Q2xpZW50LCBIb3N0RXJyb3IgfSBmcm9tICcuLi93ZWIvaG9zdC1jbGllbnQuanMnOwoKdGVzdCgndHJhbnNwb3J0IGNhcnJpZXMgYW4gYWxsb3dsaXN0ZWQgY2FsbCwgbm90IGFyYml0cmFyeSBSUEMgb3Igc2VjcmV0cycsIGFzeW5jICgpID0+IHsKICBjb25zdCBzZW50ID0gW107CiAgY29uc3QgaG9zdCA9IG5ldyBIb3N0Q2xpZW50KHsgdHJhbnNwb3J0OiB7IHBvc3RNZXNzYWdlOiB4ID0+IHNlbnQucHVzaChKU09OLnBhcnNlKHgpKSB9LCB1dWlkOiAoKSA9PiAncjEnIH0pOwogIGNvbnN0IHBlbmRpbmcgPSBob3N0LmNhbGwoJ3Nlc3Npb24ucHJvbXB0JywgeyBzZXNzaW9uSWQ6ICdzMScsIHRleHQ6ICdoZWxsbycsIHJlcXVlc3RJZDogJ3AxJyB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKHNlbnRbMF0sIHsgdjogMSwgaWQ6ICdyMScsIG1ldGhvZDogJ3Nlc3Npb24ucHJvbXB0JywgcGFyYW1zOiB7IHNlc3Npb25JZDogJ3MxJywgdGV4dDogJ2hlbGxvJywgcmVxdWVzdElkOiAncDEnIH0gfSk7CiAgaG9zdC5yZWNlaXZlKHsgdjogMSwgaWQ6ICd3cm9uZycsIG9rOiB0cnVlLCB2YWx1ZTogJ2lnbm9yZWQnIH0pOwogIGhvc3QucmVjZWl2ZSh7IHY6IDEsIGlkOiAncjEnLCBvazogdHJ1ZSwgdmFsdWU6IHsgcmVxdWVzdElkOiAncDEnIH0gfSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChhd2FpdCBwZW5kaW5nLCB7IHJlcXVlc3RJZDogJ3AxJyB9KTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhob3N0LmNhbGwoJ3JwYycsIHsgZW5kcG9pbnQ6ICdzZXR0aW5ncy9tdXRhdGUnIH0pLCB7IGNvZGU6ICdtZXRob2Qtbm90LWFsbG93ZWQnIH0pOwogIGFzc2VydC5lcXVhbChzZW50Lmxlbmd0aCwgMSk7Cn0pOwoKdGVzdCgnYSB0aW1lZC1vdXQgbXV0YXRpb24gaXMgdW5rbm93biBhbmQgbmV2ZXIgcmV0cmllZCcsIGFzeW5jICgpID0+IHsKICBjb25zdCBzZW50ID0gW107CiAgY29uc3QgaG9zdCA9IG5ldyBIb3N0Q2xpZW50KHsgdHJhbnNwb3J0OiB7IHBvc3RNZXNzYWdlOiB4ID0+IHNlbnQucHVzaCh4KSB9LCB1dWlkOiAoKSA9PiAncjInLCB0aW1lb3V0TXM6IDUgfSk7CiAgYXdhaXQgYXNzZXJ0LnJlamVjdHMoaG9zdC5jYWxsKCdzZXNzaW9uLnByb21wdCcsIHt9KSwgeyBjb2RlOiAndGltZW91dCcsIG91dGNvbWU6ICd1bmtub3duJyB9KTsKICBhc3NlcnQuZXF1YWwoc2VudC5sZW5ndGgsIDEpOwogIGhvc3QucmVjZWl2ZSh7IHY6IDEsIGlkOiAncjInLCBvazogdHJ1ZSwgdmFsdWU6ICdsYXRlJyB9KTsKICBhc3NlcnQuZXF1YWwoaG9zdC5wZW5kaW5nLnNpemUsIDApOwp9KTsKCnRlc3QoJ3VuYXZhaWxhYmxlIGJyaWRnZSByZWZ1c2VzIGluc3RlYWQgb2YgbWFudWZhY3R1cmluZyBhbiBBSSByZXNwb25zZScsIGFzeW5jICgpID0+IHsKICBjb25zdCBob3N0ID0gbmV3IEhvc3RDbGllbnQoKTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhob3N0LmNhbGwoJ3Nlc3Npb24uY3JlYXRlJyksIHsgY29kZTogJ2hvc3QtdW5hdmFpbGFibGUnLCBvdXRjb21lOiAncmVqZWN0ZWQnIH0pOwp9KTsKCnRlc3QoJ21hbGZvcm1lZCBmcmFtZXMgYXJlIGlnbm9yZWQgYW5kIGhvc3QgcmVqZWN0aW9ucyBhcmUgcHJlc2VydmVkJywgYXN5bmMgKCkgPT4gewogIGNvbnN0IGhvc3QgPSBuZXcgSG9zdENsaWVudCh7IHRyYW5zcG9ydDogeyBwb3N0TWVzc2FnZSgpIHt9IH0sIHV1aWQ6ICgpID0+ICdyMycgfSk7CiAgY29uc3QgZXZlbnRzID0gW107CiAgaG9zdC5vblNlc3Npb24oeCA9PiBldmVudHMucHVzaCh4KSk7CiAgaG9zdC5yZWNlaXZlKCdub3QganNvbicpOwogIGhvc3QucmVjZWl2ZSh7IHY6IDIsIGV2ZW50OiAnc2Vzc2lvbicsIHZhbHVlOiB7IHNlc3Npb25JZDogJ3MnLCBpdGVtczogW10gfSB9KTsKICBob3N0LnJlY2VpdmUoeyB2OiAxLCBldmVudDogJ3Nlc3Npb24nLCB2YWx1ZTogeyBzZXNzaW9uSWQ6ICdzJywgaXRlbXM6IFtdIH0gfSk7CiAgYXNzZXJ0LmVxdWFsKGV2ZW50cy5sZW5ndGgsIDEpOwogIGNvbnN0IHBlbmRpbmcgPSBob3N0LmNhbGwoJ2FwcHJvdmFsLnJlc3BvbmQnLCB7fSk7CiAgaG9zdC5yZWNlaXZlKHsgdjogMSwgaWQ6ICdyMycsIG9rOiBmYWxzZSwgZXJyb3I6IHsgY29kZTogJ3N0YWxlLWFwcHJvdmFsJywgbWVzc2FnZTogJ+ivt+axguW3suaSpOWbnuOAgicsIG91dGNvbWU6ICdyZWplY3RlZCcgfSB9KTsKICBhd2FpdCBhc3NlcnQucmVqZWN0cyhwZW5kaW5nLCBlcnJvciA9PiBlcnJvciBpbnN0YW5jZW9mIEhvc3RFcnJvciAmJiBlcnJvci5jb2RlID09PSAnc3RhbGUtYXBwcm92YWwnICYmIGVycm9yLm91dGNvbWUgPT09ICdyZWplY3RlZCcpOwp9KTsK
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { HostClient, HostError } from '../web/host-client.js';
+
+test('transport carries an allowlisted call, not arbitrary RPC or secrets', async () => {
+  const sent = [];
+  const host = new HostClient({ transport: { postMessage: x => sent.push(JSON.parse(x)) }, uuid: () => 'r1' });
+  const pending = host.call('session.prompt', { sessionId: 's1', text: 'hello', requestId: 'p1' });
+  assert.deepEqual(sent[0], { v: 1, id: 'r1', method: 'session.prompt', params: { sessionId: 's1', text: 'hello', requestId: 'p1' } });
+  host.receive({ v: 1, id: 'wrong', ok: true, value: 'ignored' });
+  host.receive({ v: 1, id: 'r1', ok: true, value: { requestId: 'p1' } });
+  assert.deepEqual(await pending, { requestId: 'p1' });
+  await assert.rejects(host.call('rpc', { endpoint: 'settings/mutate' }), { code: 'method-not-allowed' });
+  assert.equal(sent.length, 1);
+});
+
+test('a timed-out mutation is unknown and never retried', async () => {
+  const sent = [];
+  const host = new HostClient({ transport: { postMessage: x => sent.push(x) }, uuid: () => 'r2', timeoutMs: 5 });
+  await assert.rejects(host.call('session.prompt', {}), { code: 'timeout', outcome: 'unknown' });
+  assert.equal(sent.length, 1);
+  host.receive({ v: 1, id: 'r2', ok: true, value: 'late' });
+  assert.equal(host.pending.size, 0);
+});
+
+test('unavailable bridge refuses instead of manufacturing an AI response', async () => {
+  const host = new HostClient();
+  await assert.rejects(host.call('session.create'), { code: 'host-unavailable', outcome: 'rejected' });
+});
+
+test('malformed frames are ignored and host rejections are preserved', async () => {
+  const host = new HostClient({ transport: { postMessage() {} }, uuid: () => 'r3' });
+  const events = [];
+  host.onSession(x => events.push(x));
+  host.receive('not json');
+  host.receive({ v: 2, event: 'session', value: { sessionId: 's', items: [] } });
+  host.receive({ v: 1, event: 'session', value: { sessionId: 's', items: [] } });
+  assert.equal(events.length, 1);
+  const pending = host.call('approval.respond', {});
+  host.receive({ v: 1, id: 'r3', ok: false, error: { code: 'stale-approval', message: '请求已撤回。', outcome: 'rejected' } });
+  await assert.rejects(pending, error => error instanceof HostError && error.code === 'stale-approval' && error.outcome === 'rejected');
+});

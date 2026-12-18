@@ -1,1 +1,23 @@
-aW1wb3J0IHsgcmVhZEZpbGUsIHdyaXRlRmlsZSwgbWtkaXIgfSBmcm9tICdub2RlOmZzL3Byb21pc2VzJzsKaW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gJ25vZGU6Y3J5cHRvJzsKCmNvbnN0IHJvb3QgPSBuZXcgVVJMKCcuLi8nLCBpbXBvcnQubWV0YS51cmwpOwpjb25zdCBzb3VyY2UgPSBhd2FpdCByZWFkRmlsZShuZXcgVVJMKCdyZWZlcmVuY2Uvb3JpZ2luYWwtdWkuaHRtbCcsIHJvb3QpLCAndXRmOCcpOwpjb25zdCBwcm92ZW5hbmNlID0gSlNPTi5wYXJzZShhd2FpdCByZWFkRmlsZShuZXcgVVJMKCdyZWZlcmVuY2UvcHJvdmVuYW5jZS5qc29uJywgcm9vdCksICd1dGY4JykpOwppZiAoY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKHNvdXJjZSkuZGlnZXN0KCdoZXgnKSAhPT0gcHJvdmVuYW5jZS51aVNoYTI1NikgewogIHRocm93IG5ldyBFcnJvcignT3JpZ2luYWwgVUkgY2hhbmdlZDogcmVzdG9yZSB0aGUgcmVmZXJlbmNlIGJlZm9yZSBwcmVwYXJpbmcgYSB3b3JraW5nIGNvcHkuJyk7Cn0KY29uc3Qgc2NyaXB0cyA9IFsuLi5zb3VyY2UubWF0Y2hBbGwoLzxzY3JpcHQ+KFtcc1xTXSo/KTxcL3NjcmlwdD4vZyldOwppZiAoc2NyaXB0cy5sZW5ndGggIT09IDEpIHRocm93IG5ldyBFcnJvcignRXhwZWN0ZWQgb25lIG9yaWdpbmFsIGFwcGxpY2F0aW9uIHNjcmlwdC4nKTsKY29uc3QgW2Jsb2NrLCBqYXZhc2NyaXB0XSA9IHNjcmlwdHNbMF07CmNvbnN0IHN0eWxlID0gc291cmNlLm1hdGNoKC88c3R5bGU+KFtcc1xTXSo/KTxcL3N0eWxlPi8pOwppZiAoIXN0eWxlKSB0aHJvdyBuZXcgRXJyb3IoJ09yaWdpbmFsIHN0eWxlc2hlZXQgbm90IGZvdW5kLicpOwpjb25zdCBodG1sID0gc291cmNlCiAgLnJlcGxhY2Uoc3R5bGVbMF0sICc8bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9InRoZW1lLmNzcyI+JykKICAucmVwbGFjZShibG9jaywgJzxzY3JpcHQgc3JjPSJhcHAuanMiPjwvc2NyaXB0PicpOwphd2FpdCBta2RpcihuZXcgVVJMKCd3ZWIvJywgcm9vdCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwovLyBFeGNsdXNpdmUgY3JlYXRpb246IG5ldmVyIG92ZXJ3cml0ZSBsYXRlciBVSSB3b3JrIGJ5IHJlLXJ1bm5pbmcgcHJlcGFyYXRpb24uCmF3YWl0IHdyaXRlRmlsZShuZXcgVVJMKCd3ZWIvdGhlbWUuY3NzJywgcm9vdCksIHN0eWxlWzFdLCB7IGZsYWc6ICd3eCcgfSk7CmF3YWl0IHdyaXRlRmlsZShuZXcgVVJMKCd3ZWIvYXBwLmpzJywgcm9vdCksIGphdmFzY3JpcHQsIHsgZmxhZzogJ3d4JyB9KTsKYXdhaXQgd3JpdGVGaWxlKG5ldyBVUkwoJ3dlYi9pbmRleC5odG1sJywgcm9vdCksIGh0bWwsIHsgZmxhZzogJ3d4JyB9KTsKY29uc29sZS5sb2coJ1ByZXBhcmVkIGVkaXRhYmxlIHdlYiBVSTsgbm8gZW5naW5lIGlzIGNvbm5lY3RlZCB5ZXQuJyk7Cg==
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+
+const root = new URL('../', import.meta.url);
+const source = await readFile(new URL('reference/original-ui.html', root), 'utf8');
+const provenance = JSON.parse(await readFile(new URL('reference/provenance.json', root), 'utf8'));
+if (createHash('sha256').update(source).digest('hex') !== provenance.uiSha256) {
+  throw new Error('Original UI changed: restore the reference before preparing a working copy.');
+}
+const scripts = [...source.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+if (scripts.length !== 1) throw new Error('Expected one original application script.');
+const [block, javascript] = scripts[0];
+const style = source.match(/<style>([\s\S]*?)<\/style>/);
+if (!style) throw new Error('Original stylesheet not found.');
+const html = source
+  .replace(style[0], '<link rel="stylesheet" href="theme.css">')
+  .replace(block, '<script src="app.js"></script>');
+await mkdir(new URL('web/', root), { recursive: true });
+// Exclusive creation: never overwrite later UI work by re-running preparation.
+await writeFile(new URL('web/theme.css', root), style[1], { flag: 'wx' });
+await writeFile(new URL('web/app.js', root), javascript, { flag: 'wx' });
+await writeFile(new URL('web/index.html', root), html, { flag: 'wx' });
+console.log('Prepared editable web UI; no engine is connected yet.');

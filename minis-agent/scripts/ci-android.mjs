@@ -1,1 +1,97 @@
-aW1wb3J0IHsgZXhlY0ZpbGVTeW5jLCBzcGF3blN5bmMgfSBmcm9tICdub2RlOmNoaWxkX3Byb2Nlc3MnOwppbXBvcnQgeyByZWFkRmlsZSwgd3JpdGVGaWxlLCBta2RpciwgY29weUZpbGUgfSBmcm9tICdub2RlOmZzL3Byb21pc2VzJzsKaW1wb3J0IHsgY3JlYXRlUmVhZFN0cmVhbSB9IGZyb20gJ25vZGU6ZnMnOwppbXBvcnQgeyBjcmVhdGVIYXNoIH0gZnJvbSAnbm9kZTpjcnlwdG8nOwppbXBvcnQgeyByZXNvbHZlLCBpc0Fic29sdXRlIH0gZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJzsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoJy4uLycsIGltcG9ydC5tZXRhLnVybCkpOwpjb25zdCBmb3JrID0gcmVzb2x2ZShyb290LCAndXBzdHJlYW0vZHNoLWdvJyk7CgpleHBvcnQgZnVuY3Rpb24gZmx1dHRlckRlZmF1bHRzKHNvdXJjZSkgewogIGNvbnN0IGNvbXBpbGVTZGsgPSBzb3VyY2UubWF0Y2goL2NvbXBpbGVTZGtWZXJzaW9uXHMqKD86OltePVxuXSspPz1ccyooXGQrKS8pPy5bMV07CiAgY29uc3QgbmRrID0gc291cmNlLm1hdGNoKC9uZGtWZXJzaW9uXHMqKD86OltePVxuXSspPz1ccypbIiddKFtcZC5dKylbIiddLyk/LlsxXTsKICBpZiAoIWNvbXBpbGVTZGsgfHwgIW5kaykgdGhyb3cgbmV3IEVycm9yKCdGbHV0dGVyIEFuZHJvaWQg6buY6K6k6YWN572u5bey5Y+Y5YyW77yM5YGc5q2i54yc5rWLIFNESyDniYjmnKzjgIInKTsKICByZXR1cm4geyBjb21waWxlU2RrLCBuZGsgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHNka1BhY2thZ2VzKGRlZmF1bHRzLCB0YXdjTmRrKSB7CiAgaWYgKCEvXlxkK1wuXGQrXC5cZCskLy50ZXN0KHRhd2NOZGspKSB0aHJvdyBuZXcgRXJyb3IoJ+WQr+WKqOW6kyBOREsg54mI5pys5peg5pWI44CCJyk7CiAgcmV0dXJuIFsuLi5uZXcgU2V0KFsncGxhdGZvcm0tdG9vbHMnLCBgcGxhdGZvcm1zO2FuZHJvaWQtJHtkZWZhdWx0cy5jb21waWxlU2RrfWAsCiAgICBgYnVpbGQtdG9vbHM7JHtkZWZhdWx0cy5jb21waWxlU2RrfS4wLjBgLCBgbmRrOyR7ZGVmYXVsdHMubmRrfWAsIGBuZGs7JHt0YXdjTmRrfWAsICdjbWFrZTszLjIyLjEnXSldOwp9CgpmdW5jdGlvbiBydW4oY29tbWFuZCwgYXJncywgeyBjd2QgPSBmb3JrLCBpbnB1dCwgZW52IH0gPSB7fSkgewogIGNvbnNvbGUubG9nKGDmiafooYzvvJoke2NvbW1hbmR9ICR7YXJncy5qb2luKCcgJyl9YCk7CiAgY29uc3QgcmVzdWx0ID0gc3Bhd25TeW5jKGNvbW1hbmQsIGFyZ3MsIHsgY3dkLCBpbnB1dCwKICAgIGVudjogeyAuLi5wcm9jZXNzLmVudiwgLi4uZW52IH0sIHN0ZGlvOiBpbnB1dCA9PT0gdW5kZWZpbmVkID8gJ2luaGVyaXQnIDogWydwaXBlJywgJ2luaGVyaXQnLCAnaW5oZXJpdCddIH0pOwogIGlmIChyZXN1bHQuZXJyb3IpIHRocm93IHJlc3VsdC5lcnJvcjsKICBpZiAocmVzdWx0LnN0YXR1cyAhPT0gMCkgdGhyb3cgbmV3IEVycm9yKGAke2NvbW1hbmR9IOWksei0pe+8jOmAgOWHuueggSAke3Jlc3VsdC5zdGF0dXMgPz8gcmVzdWx0LnNpZ25hbH3vvJvmnKroh6rliqjph43or5XjgIJgKTsKfQoKYXN5bmMgZnVuY3Rpb24gYW5kcm9pZENvbmZpZygpIHsKICBjb25zdCBzZGsgPSBwcm9jZXNzLmVudi5BTkRST0lEX0hPTUUgfHwgcHJvY2Vzcy5lbnYuQU5EUk9JRF9TREtfUk9PVDsKICBjb25zdCBmbHV0dGVyID0gcHJvY2Vzcy5lbnYuRkxVVFRFUl9ST09UOwogIGlmICghc2RrIHx8ICFmbHV0dGVyIHx8ICFpc0Fic29sdXRlKHNkaykgfHwgIWlzQWJzb2x1dGUoZmx1dHRlcikgfHwgL1tcclxuXS8udGVzdChzZGsgKyBmbHV0dGVyKSkgewogICAgdGhyb3cgbmV3IEVycm9yKCfpnIDopoHkupHmnoTlu7rmraXpqqTmj5Dkvpvnu53lr7kgQU5EUk9JRF9IT01FIOS4jiBGTFVUVEVSX1JPT1TjgIInKTsKICB9CiAgY29uc3QgZXh0ZW5zaW9uID0gYXdhaXQgcmVhZEZpbGUocmVzb2x2ZShmbHV0dGVyLCAncGFja2FnZXMvZmx1dHRlcl90b29scy9ncmFkbGUvc3JjL21haW4va290bGluL0ZsdXR0ZXJFeHRlbnNpb24ua3QnKSwgJ3V0ZjgnKTsKICBjb25zdCBkZWZhdWx0cyA9IGZsdXR0ZXJEZWZhdWx0cyhleHRlbnNpb24pOwogIGNvbnN0IHRhd2MgPSBKU09OLnBhcnNlKGF3YWl0IHJlYWRGaWxlKHJlc29sdmUoZm9yaywgJ3J1bnRpbWUvdGF3Y3Jvb3Qvc291cmNlLmpzb24nKSwgJ3V0ZjgnKSk7CiAgcmV0dXJuIHsgc2RrLCBmbHV0dGVyLCBkZWZhdWx0cywgdGF3Y05kazogdGF3Yy5uZGtWZXJzaW9uIH07Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBjaUFuZHJvaWQoc3RhZ2UpIHsKICBpZiAocHJvY2Vzcy5wbGF0Zm9ybSAhPT0gJ2xpbnV4JyB8fCBwcm9jZXNzLmFyY2ggIT09ICd4NjQnKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoJ+atpOa1geeoi+S4uiBMaW51eCB4ODZfNjQg5LqR56uv5YeG5aSH77yM5LiN5ZyoIEFSTTY0IOaJi+acuuS4iuivlei3keWkp+WeiyBBbmRyb2lkIOW3peWFt+mTvuOAgicpOwogIH0KICBjb25zdCBjb25maWcgPSBhd2FpdCBhbmRyb2lkQ29uZmlnKCk7CiAgaWYgKHN0YWdlID09PSAnc2RrJykgewogICAgY29uc3Qgc2RrbWFuYWdlciA9IHJlc29sdmUoY29uZmlnLnNkaywgJ2NtZGxpbmUtdG9vbHMvbGF0ZXN0L2Jpbi9zZGttYW5hZ2VyJyk7CiAgICAvLyBEaXNwYXRjaGluZyB0aGlzIHdvcmtmbG93IGFjY2VwdHMgdGhlIEFuZHJvaWQgU0RLIGxpY2Vuc2VzIG9uIGl0cyBkaXNwb3NhYmxlIHJ1bm5lci4KICAgIHJ1bihzZGttYW5hZ2VyLCBbJy0tbGljZW5zZXMnXSwgeyBpbnB1dDogJ3lcbicucmVwZWF0KDEwMCkgfSk7CiAgICBydW4oc2RrbWFuYWdlciwgW2AtLXNka19yb290PSR7Y29uZmlnLnNka31gLCAuLi5zZGtQYWNrYWdlcyhjb25maWcuZGVmYXVsdHMsIGNvbmZpZy50YXdjTmRrKV0pOwogICAgYXdhaXQgd3JpdGVGaWxlKHJlc29sdmUoZm9yaywgJ2FwcC9hbmRyb2lkL2xvY2FsLnByb3BlcnRpZXMnKSwKICAgICAgYHNkay5kaXI9JHtjb25maWcuc2RrfVxuZmx1dHRlci5zZGs9JHtjb25maWcuZmx1dHRlcn1cbmApOwogICAgcnVuKCdmbHV0dGVyJywgWydjb25maWcnLCAnLS1uby1hbmFseXRpY3MnLCAnLS1hbmRyb2lkLXNkaycsIGNvbmZpZy5zZGtdKTsKICAgIHJ1bignZmx1dHRlcicsIFsncHJlY2FjaGUnLCAnLS1hbmRyb2lkJ10pOwogIH0gZWxzZSBpZiAoc3RhZ2UgPT09ICdhbmFseXplJykgewogICAgcnVuKCdmbHV0dGVyJywgWydwdWInLCAnZ2V0J10sIHsgY3dkOiByZXNvbHZlKGZvcmssICdhcHAnKSB9KTsKICAgIC8vIE9sZCBob21lLW1vZGUgdGVzdHMgdGFyZ2V0IHRoZSB1cHN0cmVhbSBVSSBpbnRlbnRpb25hbGx5IHJlcGxhY2VkIGJ5IHRoaXMgZm9yay4KICAgIHJ1bignZmx1dHRlcicsIFsnYW5hbHl6ZScsICctLW5vLXB1YicsICdsaWIvdWkvbWluaXMnXSwgeyBjd2Q6IHJlc29sdmUoZm9yaywgJ2FwcCcpIH0pOwogICAgcnVuKCdmbHV0dGVyJywgWyd0ZXN0JywgJy0tbm8tcHViJywgJ3Rlc3QvbWluaXNfdXBkYXRlX3BvbGljeV90ZXN0LmRhcnQnXSwgeyBjd2Q6IHJlc29sdmUoZm9yaywgJ2FwcCcpIH0pOwogICAgY29uc3QgYnJpZGdlID0gcmVzb2x2ZShyb290LCAnaW50ZWdyYXRpb24vbWluaXNfaG9zdCcpOwogICAgcnVuKCdkYXJ0JywgWydwdWInLCAnZ2V0J10sIHsgY3dkOiBicmlkZ2UgfSk7CiAgICBydW4oJ2RhcnQnLCBbJ2FuYWx5emUnXSwgeyBjd2Q6IGJyaWRnZSB9KTsKICAgIHJ1bignZGFydCcsIFsndGVzdCddLCB7IGN3ZDogYnJpZGdlIH0pOwogIH0gZWxzZSBpZiAoc3RhZ2UgPT09ICdydW50aW1lJykgewogICAgcnVuKCdiYXNoJywgWydydW50aW1lL2J1aWxkLXJ1bnRpbWUuc2gnLCAnYXJtNjQtdjhhJ10pOwogIH0gZWxzZSBpZiAoc3RhZ2UgPT09ICdhcGsnKSB7CiAgICBydW4oJ2Jhc2gnLCBbJ3Rvb2xpbmcvYnVpbGQtYXBrLnNoJywgJy0tcmVsZWFzZScsICctLW5vLWNvbXBhbmlvbicsICctLW5vLXN0YXInLAogICAgICAnLS1idWlsZC1uYW1lJywgJzAuMS4wLWRldicsICctZicsICdhcm02NCddLCB7CiAgICAgIGVudjogeyBBTkRST0lEX05ES19IT01FOiByZXNvbHZlKGNvbmZpZy5zZGssICduZGsnLCBjb25maWcudGF3Y05kaykgfSwKICAgIH0pOwogIH0gZWxzZSBpZiAoc3RhZ2UgPT09ICdjb2xsZWN0JykgewogICAgY29uc3Qgc291cmNlID0gcmVzb2x2ZShmb3JrLCAnYXBwL2J1aWxkL2FwcC9vdXRwdXRzL2ZsdXR0ZXItYXBrL2FwcC1hcm02NC1yZWxlYXNlLmFwaycpOwogICAgY29uc3QgdG9vbHMgPSByZXNvbHZlKGNvbmZpZy5zZGssICdidWlsZC10b29scycsIGAke2NvbmZpZy5kZWZhdWx0cy5jb21waWxlU2RrfS4wLjBgKTsKICAgIGNvbnN0IGJhZGdlID0gZXhlY0ZpbGVTeW5jKHJlc29sdmUodG9vbHMsICdhYXB0MicpLCBbJ2R1bXAnLCAnYmFkZ2luZycsIHNvdXJjZV0sIHsgZW5jb2Rpbmc6ICd1dGY4JyB9KTsKICAgIGlmICghL15wYWNrYWdlOiBuYW1lPSdkZXZcLm1pbmlzXC5hZ2VudCcvbS50ZXN0KGJhZGdlKSkgdGhyb3cgbmV3IEVycm9yKCdBUEsg5YyF5ZCN5LiN56ym77yM5LiN5L2c5Li654us56uL5bqU55So5Lqk5LuY44CCJyk7CiAgICBydW4ocmVzb2x2ZSh0b29scywgJ2Fwa3NpZ25lcicpLCBbJ3ZlcmlmeScsICctLXZlcmJvc2UnLCBzb3VyY2VdKTsKICAgIGNvbnN0IGRlc3RpbmF0aW9uID0gcmVzb2x2ZShyb290LCAnYnVpbGQvYW5kcm9pZCcpOwogICAgYXdhaXQgbWtkaXIoZGVzdGluYXRpb24sIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogICAgY29uc3QgYXBrID0gcmVzb2x2ZShkZXN0aW5hdGlvbiwgJ21pbmlzLWFnZW50LWFybTY0LXRlc3QuYXBrJyk7CiAgICBhd2FpdCBjb3B5RmlsZShzb3VyY2UsIGFwayk7CiAgICBjb25zdCBkaWdlc3QgPSBjcmVhdGVIYXNoKCdzaGEyNTYnKTsKICAgIGZvciBhd2FpdCAoY29uc3QgY2h1bmsgb2YgY3JlYXRlUmVhZFN0cmVhbShhcGspKSBkaWdlc3QudXBkYXRlKGNodW5rKTsKICAgIGNvbnN0IHNoYTI1NiA9IGRpZ2VzdC5kaWdlc3QoJ2hleCcpOwogICAgYXdhaXQgd3JpdGVGaWxlKHJlc29sdmUoZGVzdGluYXRpb24sICdTSEEyNTZTVU1TJyksIGAke3NoYTI1Nn0gIG1pbmlzLWFnZW50LWFybTY0LXRlc3QuYXBrXG5gKTsKICAgIGNvbnN0IGxvY2sgPSBKU09OLnBhcnNlKGF3YWl0IHJlYWRGaWxlKHJlc29sdmUocm9vdCwgJ3Vwc3RyZWFtLmxvY2suanNvbicpLCAndXRmOCcpKTsKICAgIGF3YWl0IHdyaXRlRmlsZShyZXNvbHZlKGRlc3RpbmF0aW9uLCAnYnVpbGQtaW5mby5qc29uJyksIEpTT04uc3RyaW5naWZ5KHsKICAgICAgYXBwbGljYXRpb25JZDogJ2Rldi5taW5pcy5hZ2VudCcsIHNoYTI1NiwgdXBzdHJlYW1Db21taXQ6IGxvY2suZHNoR28uY29tbWl0LAogICAgICBzb3VyY2VDb21taXQ6IHByb2Nlc3MuZW52LkdJVEhVQl9TSEEgfHwgbnVsbCwgZGV2ZWxvcG1lbnRPbmx5OiB0cnVlLAogICAgICB3YXJuaW5nOiAn5pyq5YGa55yf5py66aqM5pS277yb5peg5Zu65a6a5Y+R5biD562+5ZCN77yM5LiN5L+d6K+B5ZCO57ut5LqR5p6E5bu65Y+v55u05o6l6KaG55uW5Y2H57qn44CCJywKICAgIH0sIG51bGwsIDIpICsgJ1xuJyk7CiAgfSBlbHNlIHRocm93IG5ldyBFcnJvcign5pyq55+l5LqR57yW6K+R6Zi25q6144CCJyk7Cn0KCmlmIChwcm9jZXNzLmFyZ3ZbMV0gPT09IGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSkgYXdhaXQgY2lBbmRyb2lkKHByb2Nlc3MuYXJndlsyXSk7Cg==
+import { execFileSync, spawnSync } from 'node:child_process';
+import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { resolve, isAbsolute } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const fork = resolve(root, 'upstream/dsh-go');
+
+export function flutterDefaults(source) {
+  const compileSdk = source.match(/compileSdkVersion\s*(?::[^=\n]+)?=\s*(\d+)/)?.[1];
+  const ndk = source.match(/ndkVersion\s*(?::[^=\n]+)?=\s*["']([\d.]+)["']/)?.[1];
+  if (!compileSdk || !ndk) throw new Error('Flutter Android 默认配置已变化，停止猜测 SDK 版本。');
+  return { compileSdk, ndk };
+}
+
+export function sdkPackages(defaults, tawcNdk) {
+  if (!/^\d+\.\d+\.\d+$/.test(tawcNdk)) throw new Error('启动库 NDK 版本无效。');
+  return [...new Set(['platform-tools', `platforms;android-${defaults.compileSdk}`,
+    `build-tools;${defaults.compileSdk}.0.0`, `ndk;${defaults.ndk}`, `ndk;${tawcNdk}`, 'cmake;3.22.1'])];
+}
+
+function run(command, args, { cwd = fork, input, env } = {}) {
+  console.log(`执行：${command} ${args.join(' ')}`);
+  const result = spawnSync(command, args, { cwd, input,
+    env: { ...process.env, ...env }, stdio: input === undefined ? 'inherit' : ['pipe', 'inherit', 'inherit'] });
+  if (result.error) throw result.error;
+  if (result.status !== 0) throw new Error(`${command} 失败，退出码 ${result.status ?? result.signal}；未自动重试。`);
+}
+
+async function androidConfig() {
+  const sdk = process.env.ANDROID_HOME || process.env.ANDROID_SDK_ROOT;
+  const flutter = process.env.FLUTTER_ROOT;
+  if (!sdk || !flutter || !isAbsolute(sdk) || !isAbsolute(flutter) || /[\r\n]/.test(sdk + flutter)) {
+    throw new Error('需要云构建步骤提供绝对 ANDROID_HOME 与 FLUTTER_ROOT。');
+  }
+  const extension = await readFile(resolve(flutter, 'packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt'), 'utf8');
+  const defaults = flutterDefaults(extension);
+  const tawc = JSON.parse(await readFile(resolve(fork, 'runtime/tawcroot/source.json'), 'utf8'));
+  return { sdk, flutter, defaults, tawcNdk: tawc.ndkVersion };
+}
+
+export async function ciAndroid(stage) {
+  if (process.platform !== 'linux' || process.arch !== 'x64') {
+    throw new Error('此流程为 Linux x86_64 云端准备，不在 ARM64 手机上试跑大型 Android 工具链。');
+  }
+  const config = await androidConfig();
+  if (stage === 'sdk') {
+    const sdkmanager = resolve(config.sdk, 'cmdline-tools/latest/bin/sdkmanager');
+    // Dispatching this workflow accepts the Android SDK licenses on its disposable runner.
+    run(sdkmanager, ['--licenses'], { input: 'y\n'.repeat(100) });
+    run(sdkmanager, [`--sdk_root=${config.sdk}`, ...sdkPackages(config.defaults, config.tawcNdk)]);
+    await writeFile(resolve(fork, 'app/android/local.properties'),
+      `sdk.dir=${config.sdk}\nflutter.sdk=${config.flutter}\n`);
+    run('flutter', ['config', '--no-analytics', '--android-sdk', config.sdk]);
+    run('flutter', ['precache', '--android']);
+  } else if (stage === 'analyze') {
+    run('flutter', ['pub', 'get'], { cwd: resolve(fork, 'app') });
+    // Old home-mode tests target the upstream UI intentionally replaced by this fork.
+    run('flutter', ['analyze', '--no-pub', 'lib/ui/minis'], { cwd: resolve(fork, 'app') });
+    run('flutter', ['test', '--no-pub', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });
+    const bridge = resolve(root, 'integration/minis_host');
+    run('dart', ['pub', 'get'], { cwd: bridge });
+    run('dart', ['analyze'], { cwd: bridge });
+    run('dart', ['test'], { cwd: bridge });
+  } else if (stage === 'runtime') {
+    run('bash', ['runtime/build-runtime.sh', 'arm64-v8a']);
+  } else if (stage === 'apk') {
+    run('bash', ['tooling/build-apk.sh', '--release', '--no-companion', '--no-star',
+      '--build-name', '0.1.0-dev', '-f', 'arm64'], {
+      env: { ANDROID_NDK_HOME: resolve(config.sdk, 'ndk', config.tawcNdk) },
+    });
+  } else if (stage === 'collect') {
+    const source = resolve(fork, 'app/build/app/outputs/flutter-apk/app-arm64-release.apk');
+    const tools = resolve(config.sdk, 'build-tools', `${config.defaults.compileSdk}.0.0`);
+    const badge = execFileSync(resolve(tools, 'aapt2'), ['dump', 'badging', source], { encoding: 'utf8' });
+    if (!/^package: name='dev\.minis\.agent'/m.test(badge)) throw new Error('APK 包名不符，不作为独立应用交付。');
+    run(resolve(tools, 'apksigner'), ['verify', '--verbose', source]);
+    const destination = resolve(root, 'build/android');
+    await mkdir(destination, { recursive: true });
+    const apk = resolve(destination, 'minis-agent-arm64-test.apk');
+    await copyFile(source, apk);
+    const digest = createHash('sha256');
+    for await (const chunk of createReadStream(apk)) digest.update(chunk);
+    const sha256 = digest.digest('hex');
+    await writeFile(resolve(destination, 'SHA256SUMS'), `${sha256}  minis-agent-arm64-test.apk\n`);
+    const lock = JSON.parse(await readFile(resolve(root, 'upstream.lock.json'), 'utf8'));
+    await writeFile(resolve(destination, 'build-info.json'), JSON.stringify({
+      applicationId: 'dev.minis.agent', sha256, upstreamCommit: lock.dshGo.commit,
+      sourceCommit: process.env.GITHUB_SHA || null, developmentOnly: true,
+      warning: '未做真机验收；无固定发布签名，不保证后续云构建可直接覆盖升级。',
+    }, null, 2) + '\n');
+  } else throw new Error('未知云编译阶段。');
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) await ciAndroid(process.argv[2]);

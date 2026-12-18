@@ -1,1 +1,35 @@
-aW1wb3J0IHsgY29weUZpbGUsIG1rZGlyLCBta2R0ZW1wLCByZWFkRmlsZSwgd3JpdGVGaWxlIH0gZnJvbSAnbm9kZTpmcy9wcm9taXNlcyc7CmltcG9ydCB7IGNvbnN0YW50cyB9IGZyb20gJ25vZGU6ZnMnOwppbXBvcnQgeyBjcmVhdGVIYXNoIH0gZnJvbSAnbm9kZTpjcnlwdG8nOwppbXBvcnQgeyByZXNvbHZlLCBkaXJuYW1lIH0gZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJzsKaW1wb3J0IHsgY2hlY2tQdWJsaXNoLCBjcmVkZW50aWFsRmluZGluZ3MgfSBmcm9tICcuL2NoZWNrLXB1Ymxpc2gubWpzJzsKCmNvbnN0IHJvb3QgPSBmaWxlVVJMVG9QYXRoKG5ldyBVUkwoJy4uLycsIGltcG9ydC5tZXRhLnVybCkpOwoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGV4cG9ydFNvdXJjZSgpIHsKICBjb25zdCBhdWRpdCA9IGF3YWl0IGNoZWNrUHVibGlzaCgpOwogIGlmIChhdWRpdC5maW5kaW5ncy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcign5rqQ56CB5riF5Y2V5pyJ5Yet5o2u5ZGK6K2m77yM5YGc5q2i5a+85Ye677yb5LiN5omT5Y2w5ZG95Lit5YaF5a6544CCJyk7CiAgY29uc3Qgb3V0cHV0ID0gcmVzb2x2ZShyb290LCAnYnVpbGQvc291cmNlLWV4cG9ydHMnKTsKICBhd2FpdCBta2RpcihvdXRwdXQsIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIGNvbnN0IGRpcmVjdG9yeSA9IGF3YWl0IG1rZHRlbXAocmVzb2x2ZShvdXRwdXQsICdzb3VyY2UtJykpOwogIGNvbnN0IHJlY29yZHMgPSBbXTsKICBmb3IgKGNvbnN0IHBhdGggb2YgYXVkaXQuZmlsZXMpIHsKICAgIGNvbnN0IHNvdXJjZSA9IHJlc29sdmUocm9vdCwgcGF0aCk7CiAgICBjb25zdCB0YXJnZXQgPSByZXNvbHZlKGRpcmVjdG9yeSwgcGF0aCk7CiAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVhZEZpbGUoc291cmNlKTsKICAgIGlmIChjcmVkZW50aWFsRmluZGluZ3MoZGF0YS50b1N0cmluZygndXRmOCcpKS5sZW5ndGgpIHRocm93IG5ldyBFcnJvcihg5paH5Lu25Zyo5qOA5p+l5ZCO5Y+R55Sf5Yet5o2u5Y+Y5YyW77yaJHtwYXRofWApOwogICAgYXdhaXQgbWtkaXIoZGlybmFtZSh0YXJnZXQpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICAgIGF3YWl0IGNvcHlGaWxlKHNvdXJjZSwgdGFyZ2V0LCBjb25zdGFudHMuQ09QWUZJTEVfRVhDTCk7CiAgICAvLyBWZXJpZnkgdGhlIGNvcGllZCBieXRlcywgbm90IGp1c3QgdGhlIHNvdXJjZSByZWFkIGJlZm9yZSBjb3B5aW5nLgogICAgY29uc3QgY29waWVkID0gYXdhaXQgcmVhZEZpbGUodGFyZ2V0KTsKICAgIGNvbnN0IHNoYTI1NiA9IGNyZWF0ZUhhc2goJ3NoYTI1NicpLnVwZGF0ZShjb3BpZWQpLmRpZ2VzdCgnaGV4Jyk7CiAgICBpZiAoIWNvcGllZC5lcXVhbHMoZGF0YSkpIHRocm93IG5ldyBFcnJvcihg5aSN5Yi25pyf6Ze05YaF5a655Y+R55Sf5Y+Y5YyW77yaJHtwYXRofWApOwogICAgcmVjb3Jkcy5wdXNoKHsgcGF0aCwgYnl0ZXM6IGNvcGllZC5sZW5ndGgsIHNoYTI1NiB9KTsKICB9CiAgY29uc3QgbWFuaWZlc3QgPSBgJHtkaXJlY3Rvcnl9Lm1hbmlmZXN0Lmpzb25gOwogIGF3YWl0IHdyaXRlRmlsZShtYW5pZmVzdCwgSlNPTi5zdHJpbmdpZnkoeyBmb3JtYXQ6IDEsIGRldmVsb3BtZW50U291cmNlT25seTogdHJ1ZSwgZmlsZXM6IHJlY29yZHMgfSwgbnVsbCwgMikgKyAnXG4nLCB7IGZsYWc6ICd3eCcgfSk7CiAgcmV0dXJuIHsgZGlyZWN0b3J5LCBtYW5pZmVzdCwgZmlsZUNvdW50OiByZWNvcmRzLmxlbmd0aCB9Owp9CgppZiAocHJvY2Vzcy5hcmd2WzFdID09PSBmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpIGNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KGF3YWl0IGV4cG9ydFNvdXJjZSgpLCBudWxsLCAyKSk7Cg==
+import { copyFile, mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { constants } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { checkPublish, credentialFindings } from './check-publish.mjs';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+
+export async function exportSource() {
+  const audit = await checkPublish();
+  if (audit.findings.length) throw new Error('源码清单有凭据告警，停止导出；不打印命中内容。');
+  const output = resolve(root, 'build/source-exports');
+  await mkdir(output, { recursive: true });
+  const directory = await mkdtemp(resolve(output, 'source-'));
+  const records = [];
+  for (const path of audit.files) {
+    const source = resolve(root, path);
+    const target = resolve(directory, path);
+    const data = await readFile(source);
+    if (credentialFindings(data.toString('utf8')).length) throw new Error(`文件在检查后发生凭据变化：${path}`);
+    await mkdir(dirname(target), { recursive: true });
+    await copyFile(source, target, constants.COPYFILE_EXCL);
+    // Verify the copied bytes, not just the source read before copying.
+    const copied = await readFile(target);
+    const sha256 = createHash('sha256').update(copied).digest('hex');
+    if (!copied.equals(data)) throw new Error(`复制期间内容发生变化：${path}`);
+    records.push({ path, bytes: copied.length, sha256 });
+  }
+  const manifest = `${directory}.manifest.json`;
+  await writeFile(manifest, JSON.stringify({ format: 1, developmentSourceOnly: true, files: records }, null, 2) + '\n', { flag: 'wx' });
+  return { directory, manifest, fileCount: records.length };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(JSON.stringify(await exportSource(), null, 2));

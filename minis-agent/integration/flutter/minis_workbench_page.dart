@@ -1,1 +1,395 @@
-aW1wb3J0ICdkYXJ0OmFzeW5jJzsKaW1wb3J0ICdkYXJ0OmNvbnZlcnQnOwoKaW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXIvZm91bmRhdGlvbi5kYXJ0JzsKaW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXIvbWF0ZXJpYWwuZGFydCc7CmltcG9ydCAncGFja2FnZTpmbHV0dGVyL3NlcnZpY2VzLmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6Zmx1dHRlcl9yaXZlcnBvZC9mbHV0dGVyX3JpdmVycG9kLmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6bWluaXNfaG9zdC9taW5pc19ob3N0LmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6d2Vidmlld19mbHV0dGVyL3dlYnZpZXdfZmx1dHRlci5kYXJ0JzsKCmltcG9ydCAnLi4vLi4vcnVudGltZS9ydW50aW1lX2JyaWRnZS5kYXJ0JzsKaW1wb3J0ICcuLi8uLi9ydW50aW1lL3J1bnRpbWVfc3RhdGUuZGFydCc7CmltcG9ydCAnLi4vLi4vc3RhdGUvY29ubmVjdGlvbl9zdGF0ZS5kYXJ0JzsKaW1wb3J0ICcuLi8uLi9zdGF0ZS9ob3N0c19zdGF0ZS5kYXJ0JzsKaW1wb3J0ICcuLi9lbmdpbmUvZW5naW5lX3NjcmVlbi5kYXJ0JzsKaW1wb3J0ICcuLi9wcm92aWRlcnMvcHJvdmlkZXJzX3BhZ2UuZGFydCc7CgovLy8gVGhlIGZvcmsncyBidW5kbGVkIHdvcmtiZW5jaDsgYXV0aGVudGljYXRpb24gc3RheXMgaW4gdGhlIG5hdGl2ZSBjbGllbnQuCmNsYXNzIE1pbmlzV29ya2JlbmNoUGFnZSBleHRlbmRzIENvbnN1bWVyU3RhdGVmdWxXaWRnZXQgewogIGNvbnN0IE1pbmlzV29ya2JlbmNoUGFnZSh7c3VwZXIua2V5fSk7CgogIEBvdmVycmlkZQogIENvbnN1bWVyU3RhdGU8TWluaXNXb3JrYmVuY2hQYWdlPiBjcmVhdGVTdGF0ZSgpID0+IF9NaW5pc1dvcmtiZW5jaFBhZ2VTdGF0ZSgpOwp9CgpjbGFzcyBfTWluaXNXb3JrYmVuY2hQYWdlU3RhdGUgZXh0ZW5kcyBDb25zdW1lclN0YXRlPE1pbmlzV29ya2JlbmNoUGFnZT4gewogIHN0YXRpYyBjb25zdCBfYXNzZXQgPSAnYXNzZXRzL21pbmlzL2luZGV4Lmh0bWwnOwogIHN0YXRpYyBjb25zdCBfdHJ1c3RlZFVybCA9CiAgICAgICdmaWxlOi8vL2FuZHJvaWRfYXNzZXQvZmx1dHRlcl9hc3NldHMvYXNzZXRzL21pbmlzL2luZGV4Lmh0bWwnOwogIHN0YXRpYyBjb25zdCBfYmFja2dyb3VuZCA9IENvbG9yKDB4RkYxMDE1MUYpOwoKICBXZWJWaWV3Q29udHJvbGxlcj8gX2NvbnRyb2xsZXI7CiAgTWluaXNIb3N0PyBfaG9zdDsKICBIb3N0Q29ubmVjdGlvbj8gX2Nvbm5lY3Rpb247CiAgUHJvdmlkZXJTdWJzY3JpcHRpb248QXN5bmNWYWx1ZTxIb3N0Q29ubmVjdGlvbj8+Pj8gX2Nvbm5lY3Rpb25TdWJzY3JpcHRpb247CiAgVGltZXI/IF9sb2FkVGltZXI7CiAgRnV0dXJlPHZvaWQ+IF9kZWxpdmVyeSA9IEZ1dHVyZTx2b2lkPi52YWx1ZSgpOwogIGludCBfZ2VuZXJhdGlvbiA9IDA7CiAgaW50IF92aWV3R2VuZXJhdGlvbiA9IDA7CiAgYm9vbCBfZG9jdW1lbnRUcnVzdGVkID0gZmFsc2U7CiAgYm9vbCBfcmVhZHkgPSBmYWxzZTsKICBib29sIF9sb2FkaW5nID0gdHJ1ZTsKICBib29sIF9iYWNrQnVzeSA9IGZhbHNlOwogIGJvb2wgX2NvbmZpZ3VyaW5nID0gZmFsc2U7CiAgU3RyaW5nPyBfZXJyb3I7CgogIGJvb2wgZ2V0IF9zdXBwb3J0ZWQgPT4KICAgICAgIWtJc1dlYiAmJiBkZWZhdWx0VGFyZ2V0UGxhdGZvcm0gPT0gVGFyZ2V0UGxhdGZvcm0uYW5kcm9pZDsKCiAgQG92ZXJyaWRlCiAgdm9pZCBpbml0U3RhdGUoKSB7CiAgICBzdXBlci5pbml0U3RhdGUoKTsKICAgIGlmICghX3N1cHBvcnRlZCkgcmV0dXJuOwogICAgX29wZW4oKTsKICAgIC8vIERlbGliZXJhdGVseSBuZXZlciB1c2UgYWN0aXZlQ29ubmVjdGlvblByb3ZpZGVyOiB0aGUgZm9yaydzIGxvY2FsCiAgICAvLyBydW50aW1lIGFuZCBjcmVkZW50aWFsIHN0b3JlIGFyZSBpbmRlcGVuZGVudCBvZiBhbm90aGVyIGluc3RhbGxlZCBhcHAuCiAgICBfY29ubmVjdGlvblN1YnNjcmlwdGlvbiA9IHJlZi5saXN0ZW5NYW51YWwoCiAgICAgIGxvY2FsQ29ubmVjdGlvblByb3ZpZGVyLAogICAgICAoXywgbmV4dCkgewogICAgICAgIGZpbmFsIGNvbm5lY3Rpb24gPSBuZXh0LmFzRGF0YT8udmFsdWU7CiAgICAgICAgaWYgKGlkZW50aWNhbChjb25uZWN0aW9uPy5jbGllbnQsIF9jb25uZWN0aW9uPy5jbGllbnQpKSByZXR1cm47CiAgICAgICAgX2Nvbm5lY3Rpb24gPSBjb25uZWN0aW9uOwogICAgICAgIF9yZXBsYWNlSG9zdCgpOwogICAgICAgIGlmIChtb3VudGVkKSBzZXRTdGF0ZSgoKSB7fSk7CiAgICAgIH0sCiAgICAgIGZpcmVJbW1lZGlhdGVseTogdHJ1ZSwKICAgICk7CiAgfQoKICB2b2lkIF9yZXRpcmVIb3N0KCkgewogICAgX2dlbmVyYXRpb24rKzsKICAgIGZpbmFsIGhvc3QgPSBfaG9zdDsKICAgIF9ob3N0ID0gbnVsbDsKICAgIC8vIFRoZSBwcm92aWRlciBvd25zIHRoZSBib3Jyb3dlZCBjbGllbnQuIERpc3Bvc2Ugb25seSBvdXIgc3Vic2NyaXB0aW9ucy4KICAgIGlmIChob3N0ICE9IG51bGwpIHVuYXdhaXRlZChob3N0LmRpc3Bvc2UoKSk7CiAgfQoKICB2b2lkIF9yZXBsYWNlSG9zdCgpIHsKICAgIF9yZXRpcmVIb3N0KCk7CiAgICBmaW5hbCBjb250cm9sbGVyID0gX2NvbnRyb2xsZXI7CiAgICBmaW5hbCBjb25uZWN0aW9uID0gX2Nvbm5lY3Rpb247CiAgICBpZiAoX2RvY3VtZW50VHJ1c3RlZCAmJiBfZXJyb3IgPT0gbnVsbCAmJiBjb250cm9sbGVyICE9IG51bGwpIHsKICAgICAgX2VtaXQoY29udHJvbGxlciwgX2dlbmVyYXRpb24sIHsndic6IDEsICdldmVudCc6ICdob3N0JywKICAgICAgICAndmFsdWUnOiB7J2Nvbm5lY3RlZCc6IGNvbm5lY3Rpb24gIT0gbnVsbCwgJ2dlbmVyYXRpb24nOiBfZ2VuZXJhdGlvbn19KTsKICAgIH0KICAgIGlmICghX2RvY3VtZW50VHJ1c3RlZCB8fCBfZXJyb3IgIT0gbnVsbCB8fAogICAgICAgIGNvbnRyb2xsZXIgPT0gbnVsbCB8fCBjb25uZWN0aW9uID09IG51bGwpIHJldHVybjsKICAgIGZpbmFsIGdlbmVyYXRpb24gPSBfZ2VuZXJhdGlvbjsKICAgIF9ob3N0ID0gTWluaXNIb3N0KGNvbm5lY3Rpb24uY2xpZW50LCAoZnJhbWUpIHsKICAgICAgX2VtaXQoY29udHJvbGxlciwgZ2VuZXJhdGlvbiwgZnJhbWUpOwogICAgfSk7CiAgfQoKICB2b2lkIF9vcGVuKCkgewogICAgX2xvYWRUaW1lcj8uY2FuY2VsKCk7CiAgICBfZG9jdW1lbnRUcnVzdGVkID0gZmFsc2U7CiAgICBfcmV0aXJlSG9zdCgpOwogICAgX3JlYWR5ID0gZmFsc2U7CiAgICBfbG9hZGluZyA9IHRydWU7CiAgICBfZXJyb3IgPSBudWxsOwogICAgX3ZpZXdHZW5lcmF0aW9uKys7CiAgICBmaW5hbCBjb250cm9sbGVyID0gX2NvbnRyb2xsZXIgPSBXZWJWaWV3Q29udHJvbGxlcigpOwogICAgX3N0YXJ0TG9hZFRpbWVyKGNvbnRyb2xsZXIpOwogICAgdW5hd2FpdGVkKF9zZXRVcChjb250cm9sbGVyKSk7CiAgfQoKICB2b2lkIF9zdGFydExvYWRUaW1lcihXZWJWaWV3Q29udHJvbGxlciBjb250cm9sbGVyKSB7CiAgICBfbG9hZFRpbWVyPy5jYW5jZWwoKTsKICAgIF9sb2FkVGltZXIgPSBUaW1lcihjb25zdCBEdXJhdGlvbihzZWNvbmRzOiAyMCksICgpIHsKICAgICAgaWYgKCFfcmVhZHkpIF9mYWlsKGNvbnRyb2xsZXIsICflt6XkvZzlj7DliJ3lp4vljJbotoXml7bvvIzor7fph43mlrDmiZPlvIDjgILmnKroh6rliqjph43lj5Hku7vkvZXmk43kvZzjgIInKTsKICAgIH0pOwogIH0KCiAgRnV0dXJlPHZvaWQ+IF9zZXRVcChXZWJWaWV3Q29udHJvbGxlciBjb250cm9sbGVyKSBhc3luYyB7CiAgICB0cnkgewogICAgICBhd2FpdCBjb250cm9sbGVyLnNldEJhY2tncm91bmRDb2xvcihfYmFja2dyb3VuZCk7CiAgICAgIGF3YWl0IGNvbnRyb2xsZXIuc2V0SmF2YVNjcmlwdE1vZGUoSmF2YVNjcmlwdE1vZGUudW5yZXN0cmljdGVkKTsKICAgICAgYXdhaXQgY29udHJvbGxlci5zZXROYXZpZ2F0aW9uRGVsZWdhdGUoTmF2aWdhdGlvbkRlbGVnYXRlKAogICAgICAgIG9uTmF2aWdhdGlvblJlcXVlc3Q6IChyZXF1ZXN0KSA9PgogICAgICAgICAgICByZXF1ZXN0LmlzTWFpbkZyYW1lICYmIHJlcXVlc3QudXJsID09IF90cnVzdGVkVXJsCiAgICAgICAgICAgICAgICA/IE5hdmlnYXRpb25EZWNpc2lvbi5uYXZpZ2F0ZQogICAgICAgICAgICAgICAgOiBOYXZpZ2F0aW9uRGVjaXNpb24ucHJldmVudCwKICAgICAgICBvblBhZ2VTdGFydGVkOiAodXJsKSB7CiAgICAgICAgICBpZiAoIW1vdW50ZWQgfHwgIWlkZW50aWNhbChjb250cm9sbGVyLCBfY29udHJvbGxlcikpIHJldHVybjsKICAgICAgICAgIGlmICh1cmwgIT0gX3RydXN0ZWRVcmwpIHsKICAgICAgICAgICAgX2ZhaWwoY29udHJvbGxlciwgJ+W3sumYu+atouS4jeWPl+S/oeS7u+eahOmhtemdou+8jOivt+mHjeaWsOaJk+W8gOW3peS9nOWPsOOAgicpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgICB9CiAgICAgICAgICBfZG9jdW1lbnRUcnVzdGVkID0gdHJ1ZTsKICAgICAgICAgIF9yZWFkeSA9IGZhbHNlOwogICAgICAgICAgX3N0YXJ0TG9hZFRpbWVyKGNvbnRyb2xsZXIpOwogICAgICAgICAgX3JlcGxhY2VIb3N0KCk7CiAgICAgICAgICBzZXRTdGF0ZSgoKSA9PiBfbG9hZGluZyA9IHRydWUpOwogICAgICAgIH0sCiAgICAgICAgb25QYWdlRmluaXNoZWQ6ICh1cmwpIHsKICAgICAgICAgIGlmICghbW91bnRlZCB8fCAhaWRlbnRpY2FsKGNvbnRyb2xsZXIsIF9jb250cm9sbGVyKSB8fAogICAgICAgICAgICAgIHVybCAhPSBfdHJ1c3RlZFVybCB8fCBfZXJyb3IgIT0gbnVsbCkgcmV0dXJuOwogICAgICAgICAgc2V0U3RhdGUoKCkgPT4gX2xvYWRpbmcgPSBmYWxzZSk7CiAgICAgICAgfSwKICAgICAgICBvbldlYlJlc291cmNlRXJyb3I6IChlcnJvcikgewogICAgICAgICAgaWYgKGVycm9yLmlzRm9yTWFpbkZyYW1lID8/IHRydWUpIHsKICAgICAgICAgICAgX2ZhaWwoY29udHJvbGxlciwgJ+W3peS9nOWPsOmhtemdouWKoOi9veWksei0pe+8jOivt+mHjeaWsOaJk+W8gOOAgicpOwogICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICkpOwogICAgICAvLyBJbnN0YWxsIGJlZm9yZSBsb2FkaW5nOiB0aGUgSUlGRSBjYWxscyBob3N0LnN0YXR1cyBkdXJpbmcgc3RhcnR1cCwKICAgICAgLy8gYmVmb3JlIG9uUGFnZUZpbmlzaGVkLCB3aXRoIG1pbmlzSG9zdFJlY2VpdmUgYWxyZWFkeSByZWdpc3RlcmVkLgogICAgICBhd2FpdCBjb250cm9sbGVyLmFkZEphdmFTY3JpcHRDaGFubmVsKCdNaW5pc0hvc3QnLAogICAgICAgICAgb25NZXNzYWdlUmVjZWl2ZWQ6IChtZXNzYWdlKSB7CiAgICAgICAgdW5hd2FpdGVkKF9yZWNlaXZlKGNvbnRyb2xsZXIsIG1lc3NhZ2UubWVzc2FnZSkpOwogICAgICB9KTsKICAgICAgaWYgKCFtb3VudGVkIHx8ICFpZGVudGljYWwoY29udHJvbGxlciwgX2NvbnRyb2xsZXIpKSByZXR1cm47CiAgICAgIGF3YWl0IGNvbnRyb2xsZXIubG9hZEZsdXR0ZXJBc3NldChfYXNzZXQpOwogICAgfSBvbiBPYmplY3QgewogICAgICBfZmFpbChjb250cm9sbGVyLCAn5peg5rOV5omT5byA5bel5L2c5Y+w77yM6K+36YeN5paw5omT5byA44CCJyk7CiAgICB9CiAgfQoKICB2b2lkIF9mYWlsKFdlYlZpZXdDb250cm9sbGVyIGNvbnRyb2xsZXIsIFN0cmluZyBtZXNzYWdlKSB7CiAgICBpZiAoIW1vdW50ZWQgfHwgIWlkZW50aWNhbChjb250cm9sbGVyLCBfY29udHJvbGxlcikpIHJldHVybjsKICAgIF9sb2FkVGltZXI/LmNhbmNlbCgpOwogICAgX2RvY3VtZW50VHJ1c3RlZCA9IGZhbHNlOwogICAgX3JldGlyZUhvc3QoKTsKICAgIHNldFN0YXRlKCgpIHsKICAgICAgX2xvYWRpbmcgPSBmYWxzZTsKICAgICAgX2Vycm9yID0gbWVzc2FnZTsKICAgIH0pOwogIH0KCiAgYm9vbCBfY3VycmVudChXZWJWaWV3Q29udHJvbGxlciBjb250cm9sbGVyLCBpbnQgZ2VuZXJhdGlvbikgPT4KICAgICAgbW91bnRlZCAmJiBpZGVudGljYWwoY29udHJvbGxlciwgX2NvbnRyb2xsZXIpICYmCiAgICAgIGdlbmVyYXRpb24gPT0gX2dlbmVyYXRpb24gJiYgX2RvY3VtZW50VHJ1c3RlZCAmJiBfZXJyb3IgPT0gbnVsbCAmJgogICAgICAoTW9kYWxSb3V0ZS5vZihjb250ZXh0KT8uaXNDdXJyZW50ID8/IHRydWUpOwoKICBGdXR1cmU8Ym9vbD4gX3RydXN0ZWQoV2ViVmlld0NvbnRyb2xsZXIgY29udHJvbGxlciwgaW50IGdlbmVyYXRpb24pIGFzeW5jIHsKICAgIGlmICghX2N1cnJlbnQoY29udHJvbGxlciwgZ2VuZXJhdGlvbikpIHJldHVybiBmYWxzZTsKICAgIHRyeSB7CiAgICAgIGZpbmFsIHVybCA9IGF3YWl0IGNvbnRyb2xsZXIuY3VycmVudFVybCgpCiAgICAgICAgICAudGltZW91dChjb25zdCBEdXJhdGlvbihzZWNvbmRzOiAyKSk7CiAgICAgIHJldHVybiBfY3VycmVudChjb250cm9sbGVyLCBnZW5lcmF0aW9uKSAmJiB1cmwgPT0gX3RydXN0ZWRVcmw7CiAgICB9IG9uIE9iamVjdCB7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICB9CgogIHZvaWQgX2VtaXQoV2ViVmlld0NvbnRyb2xsZXIgY29udHJvbGxlciwgaW50IGdlbmVyYXRpb24sCiAgICAgIE1hcDxTdHJpbmcsIE9iamVjdD8+IGZyYW1lKSB7CiAgICAvLyBQcmVzZXJ2ZSB0cmFuc2NyaXB0IGV2ZW50IG9yZGVyaW5nIGFjcm9zcyBhc3luY2hyb25vdXMgVVJMIGNoZWNrcy4KICAgIF9kZWxpdmVyeSA9IF9kZWxpdmVyeS50aGVuKChfKSBhc3luYyB7CiAgICAgIGlmICghYXdhaXQgX3RydXN0ZWQoY29udHJvbGxlciwgZ2VuZXJhdGlvbikpIHJldHVybjsKICAgICAgdHJ5IHsKICAgICAgICAvLyBQYXNzIGEgSlNPTiBvYmplY3QsIG5ldmVyIGEgcXVvdGVkIG5lc3RlZCBKU09OIHN0cmluZyBvciBjcmVkZW50aWFscy4KICAgICAgICBhd2FpdCBjb250cm9sbGVyLnJ1bkphdmFTY3JpcHQoCiAgICAgICAgICAnaWYgKHR5cGVvZiB3aW5kb3cubWluaXNIb3N0UmVjZWl2ZSA9PT0gImZ1bmN0aW9uIikgJwogICAgICAgICAgJ3dpbmRvdy5taW5pc0hvc3RSZWNlaXZlKCR7anNvbkVuY29kZShmcmFtZSl9KTsnLAogICAgICAgICkudGltZW91dChjb25zdCBEdXJhdGlvbihzZWNvbmRzOiAyKSk7CiAgICAgIH0gb24gT2JqZWN0IHsKICAgICAgICBpZiAoX2N1cnJlbnQoY29udHJvbGxlciwgZ2VuZXJhdGlvbikpIHsKICAgICAgICAgIF9mYWlsKGNvbnRyb2xsZXIsICflt6XkvZzlj7DpgJrkv6HlpLHotKXvvIzor7fph43mlrDmiZPlvIDlubbmoLjlr7nkvJror53jgILkuI3kvJroh6rliqjph43lj5Hmk43kvZzjgIInKTsKICAgICAgICB9CiAgICAgIH0KICAgIH0pOwogIH0KCiAgTWFwPFN0cmluZywgT2JqZWN0Pz4gX3JlcGx5KFN0cmluZyBpZCwgT2JqZWN0PyB2YWx1ZSkgPT4KICAgICAgeyd2JzogMSwgJ2lkJzogaWQsICdvayc6IHRydWUsICd2YWx1ZSc6IHZhbHVlfTsKCiAgTWFwPFN0cmluZywgT2JqZWN0Pz4gX3JlamVjdChPYmplY3Q/IGlkLCBTdHJpbmcgY29kZSwgU3RyaW5nIG1lc3NhZ2UpID0+IHsKICAgICd2JzogMSwgJ2lkJzogaWQgaXMgU3RyaW5nID8gaWQgOiBudWxsLCAnb2snOiBmYWxzZSwKICAgICdlcnJvcic6IHsnY29kZSc6IGNvZGUsICdtZXNzYWdlJzogbWVzc2FnZSwgJ291dGNvbWUnOiAncmVqZWN0ZWQnfSwKICB9OwoKICBGdXR1cmU8dm9pZD4gX3JlY2VpdmUoV2ViVmlld0NvbnRyb2xsZXIgY29udHJvbGxlciwgU3RyaW5nIG1lc3NhZ2UpIGFzeW5jIHsKICAgIGZpbmFsIGdlbmVyYXRpb24gPSBfZ2VuZXJhdGlvbjsKICAgIGlmICghYXdhaXQgX3RydXN0ZWQoY29udHJvbGxlciwgZ2VuZXJhdGlvbikpIHJldHVybjsKICAgIE9iamVjdD8gZGVjb2RlZDsKICAgIHRyeSB7CiAgICAgIGRlY29kZWQgPSBqc29uRGVjb2RlKG1lc3NhZ2UpOwogICAgfSBvbiBGb3JtYXRFeGNlcHRpb24gewogICAgICBfZW1pdChjb250cm9sbGVyLCBnZW5lcmF0aW9uLAogICAgICAgICAgX3JlamVjdChudWxsLCAnaW52YWxpZF9yZXF1ZXN0JywgJ+ivt+axguS4jeaYr+acieaViCBKU09O44CCJykpOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoZGVjb2RlZCBpcyEgTWFwPFN0cmluZywgT2JqZWN0Pz4pIHJldHVybjsKICAgIGZpbmFsIHJlcXVlc3QgPSBkZWNvZGVkOwogICAgZmluYWwgaWQgPSByZXF1ZXN0WydpZCddOwogICAgaWYgKHJlcXVlc3RbJ3YnXSAhPSAxIHx8IGlkIGlzISBTdHJpbmcgfHwgaWQuaXNFbXB0eSB8fAogICAgICAgIHJlcXVlc3RbJ21ldGhvZCddIGlzISBTdHJpbmcgfHwKICAgICAgICByZXF1ZXN0WydwYXJhbXMnXSBpcyEgTWFwPFN0cmluZywgT2JqZWN0Pz4pIHsKICAgICAgX2VtaXQoY29udHJvbGxlciwgZ2VuZXJhdGlvbiwKICAgICAgICAgIF9yZWplY3QoaWQsICdpbnZhbGlkX3JlcXVlc3QnLCAn6ZyA6KaBIHYxIOivt+axguS/oeWwgeOAgicpKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgLy8gQSBjb25uZWN0aW9uIG9yIGRvY3VtZW50IHJlcGxhY2VtZW50IGR1cmluZyBjdXJyZW50VXJsKCkgcmV0aXJlcyB0aGlzCiAgICAvLyBjYWxsIGJlZm9yZSBhbnkgbmF0aXZlIG5hdmlnYXRpb24gb3IgaG9zdCBvcGVyYXRpb24gY2FuIGJlIHN0YXJ0ZWQuCiAgICBpZiAoIV9jdXJyZW50KGNvbnRyb2xsZXIsIGdlbmVyYXRpb24pKSByZXR1cm47CiAgICBzd2l0Y2ggKHJlcXVlc3RbJ21ldGhvZCddKSB7CiAgICAgIGNhc2UgJ2hvc3Quc3RhdHVzJzoKICAgICAgICBfbG9hZFRpbWVyPy5jYW5jZWwoKTsKICAgICAgICBzZXRTdGF0ZSgoKSB7CiAgICAgICAgICBfcmVhZHkgPSB0cnVlOwogICAgICAgICAgX2xvYWRpbmcgPSBmYWxzZTsKICAgICAgICB9KTsKICAgICAgICBfZW1pdChjb250cm9sbGVyLCBnZW5lcmF0aW9uLAogICAgICAgICAgICBfcmVwbHkoaWQsIHsnY29ubmVjdGVkJzogX2hvc3QgIT0gbnVsbH0pKTsKICAgICAgY2FzZSAnaG9zdC5jb25maWd1cmUnOgogICAgICAgIGlmICghcmVmLnJlYWQoYWN0aXZlSG9zdFByb3ZpZGVyKS5pc0xvY2FsKSB7CiAgICAgICAgICBfZW1pdChjb250cm9sbGVyLCBnZW5lcmF0aW9uLCBfcmVqZWN0KGlkLCAnbG9jYWxfaG9zdF9yZXF1aXJlZCcsCiAgICAgICAgICAgICAgJ+W9k+WJjemAieS4rei/nOeoi+S4u+acuu+8jOivt+WFiOWcqOWOn+eUn+eVjOmdouWIh+WbnuacrOacuu+8m+S4jeS8muS/ruaUuei/nOeoi+mFjee9ruOAgicpKTsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgaWYgKF9jb25maWd1cmluZykgewogICAgICAgICAgX2VtaXQoY29udHJvbGxlciwgZ2VuZXJhdGlvbiwKICAgICAgICAgICAgICBfcmVqZWN0KGlkLCAnY29uZmlndXJhdGlvbl9vcGVuJywgJ+aooeWei+a4oOmBk+iuvue9ruW3sue7j+aJk+W8gOOAgicpKTsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgX2NvbmZpZ3VyaW5nID0gdHJ1ZTsKICAgICAgICBfZW1pdChjb250cm9sbGVyLCBnZW5lcmF0aW9uLCBfcmVwbHkoaWQsIHsnb3BlbmVkJzogdHJ1ZX0pKTsKICAgICAgICBhd2FpdCBfZGVsaXZlcnk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGF3YWl0IF9vcGVuTmF0aXZlKGNvbnN0IFByb3ZpZGVyc1BhZ2UoKSk7CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgIF9jb25maWd1cmluZyA9IGZhbHNlOwogICAgICAgIH0KICAgICAgZGVmYXVsdDoKICAgICAgICBmaW5hbCBob3N0ID0gX2hvc3Q7CiAgICAgICAgaWYgKGhvc3QgPT0gbnVsbCkgewogICAgICAgICAgX2VtaXQoY29udHJvbGxlciwgZ2VuZXJhdGlvbiwgX3JlamVjdChpZCwgJ2VuZ2luZV9kaXNjb25uZWN0ZWQnLAogICAgICAgICAgICAgICfmnKzmnLrlvJXmk47mnKrov57mjqXvvIzor7fmiZPlvIDigJzmnKzmnLrlvJXmk47igJ3mo4Dmn6XlubblkK/liqjvvIzlho3miYvliqjmoLjlr7nkvJror53jgIInKSk7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGF3YWl0IGhvc3QuaGFuZGxlKHJlcXVlc3QpOwogICAgfQogIH0KCiAgRnV0dXJlPHZvaWQ+IF9iYWNrKCkgYXN5bmMgewogICAgaWYgKF9iYWNrQnVzeSkgcmV0dXJuOwogICAgX2JhY2tCdXN5ID0gdHJ1ZTsKICAgIGZpbmFsIGNvbnRyb2xsZXIgPSBfY29udHJvbGxlcjsKICAgIGZpbmFsIGdlbmVyYXRpb24gPSBfZ2VuZXJhdGlvbjsKICAgIHRyeSB7CiAgICAgIGlmIChjb250cm9sbGVyICE9IG51bGwgJiYgYXdhaXQgX3RydXN0ZWQoY29udHJvbGxlciwgZ2VuZXJhdGlvbikpIHsKICAgICAgICB0cnkgewogICAgICAgICAgZmluYWwgaGFuZGxlZCA9IGF3YWl0IGNvbnRyb2xsZXIucnVuSmF2YVNjcmlwdFJldHVybmluZ1Jlc3VsdCgKICAgICAgICAgICAgICAnd2luZG93LmJhY2tQbHVzID8gd2luZG93LmJhY2tQbHVzKCkgOiBmYWxzZScpCiAgICAgICAgICAgICAgLnRpbWVvdXQoY29uc3QgRHVyYXRpb24oc2Vjb25kczogMikpOwogICAgICAgICAgaWYgKCFtb3VudGVkIHx8ICFpZGVudGljYWwoY29udHJvbGxlciwgX2NvbnRyb2xsZXIpIHx8CiAgICAgICAgICAgICAgZ2VuZXJhdGlvbiAhPSBfZ2VuZXJhdGlvbikgcmV0dXJuOwogICAgICAgICAgaWYgKGhhbmRsZWQgPT0gdHJ1ZSB8fCBoYW5kbGVkID09ICd0cnVlJykgcmV0dXJuOwogICAgICAgIH0gb24gT2JqZWN0IHsKICAgICAgICAgIC8vIEEgZmFpbGVkIGJhY2sgcXVlcnkgaXMgbm90IHJlcGxheWVkOyBuYXRpdmUgYmFjayByZW1haW5zIGF2YWlsYWJsZS4KICAgICAgICB9CiAgICAgIH0KICAgICAgaWYgKCFtb3VudGVkIHx8ICEoTW9kYWxSb3V0ZS5vZihjb250ZXh0KT8uaXNDdXJyZW50ID8/IHRydWUpKSByZXR1cm47CiAgICAgIGlmIChOYXZpZ2F0b3Iub2YoY29udGV4dCkuY2FuUG9wKCkpIHsKICAgICAgICBOYXZpZ2F0b3Iub2YoY29udGV4dCkucG9wKCk7CiAgICAgIH0gZWxzZSB7CiAgICAgICAgYXdhaXQgU3lzdGVtTmF2aWdhdG9yLnBvcCgpOwogICAgICB9CiAgICB9IGZpbmFsbHkgewogICAgICBfYmFja0J1c3kgPSBmYWxzZTsKICAgIH0KICB9CgogIEZ1dHVyZTx2b2lkPiBfb3Blbk5hdGl2ZShXaWRnZXQgcGFnZSkgYXN5bmMgewogICAgZmluYWwgY29udHJvbGxlciA9IF9jb250cm9sbGVyOwogICAgZmluYWwgdmlld0dlbmVyYXRpb24gPSBfdmlld0dlbmVyYXRpb247CiAgICBpZiAoY29udHJvbGxlciAhPSBudWxsKSB7CiAgICAgIF9lbWl0KGNvbnRyb2xsZXIsIF9nZW5lcmF0aW9uLCB7J3YnOiAxLCAnZXZlbnQnOiAnaG9zdCcsCiAgICAgICAgJ3ZhbHVlJzogeydjb25uZWN0ZWQnOiBmYWxzZSwgJ2dlbmVyYXRpb24nOiBfZ2VuZXJhdGlvbn19KTsKICAgICAgYXdhaXQgX2RlbGl2ZXJ5OwogICAgfQogICAgaWYgKCFtb3VudGVkKSByZXR1cm47CiAgICB0cnkgewogICAgICBhd2FpdCBOYXZpZ2F0b3Iub2YoY29udGV4dCkucHVzaDx2b2lkPihNYXRlcmlhbFBhZ2VSb3V0ZTx2b2lkPigKICAgICAgICAgIGJ1aWxkZXI6IChfKSA9PiBwYWdlKSk7CiAgICB9IGZpbmFsbHkgewogICAgICBpZiAobW91bnRlZCAmJiBjb250cm9sbGVyICE9IG51bGwgJiYgaWRlbnRpY2FsKGNvbnRyb2xsZXIsIF9jb250cm9sbGVyKSAmJgogICAgICAgICAgdmlld0dlbmVyYXRpb24gPT0gX3ZpZXdHZW5lcmF0aW9uICYmIF9kb2N1bWVudFRydXN0ZWQgJiYgX2Vycm9yID09IG51bGwpIHsKICAgICAgICBfZW1pdChjb250cm9sbGVyLCBfZ2VuZXJhdGlvbiwgeyd2JzogMSwgJ2V2ZW50JzogJ2hvc3QnLAogICAgICAgICAgJ3ZhbHVlJzogeydjb25uZWN0ZWQnOiBfaG9zdCAhPSBudWxsLCAnZ2VuZXJhdGlvbic6IF9nZW5lcmF0aW9ufX0pOwogICAgICAgIF9ob3N0Py5yZWZyZXNoVmlld3MoKTsKICAgICAgfQogICAgfQogIH0KCiAgdm9pZCBfb3BlbkVuZ2luZSgpIHsKICAgIHVuYXdhaXRlZChfb3Blbk5hdGl2ZShjb25zdCBFbmdpbmVTY3JlZW4oKSkpOwogIH0KCiAgQG92ZXJyaWRlCiAgdm9pZCBkaXNwb3NlKCkgewogICAgX2xvYWRUaW1lcj8uY2FuY2VsKCk7CiAgICBfY29ubmVjdGlvblN1YnNjcmlwdGlvbj8uY2xvc2UoKTsKICAgIF9kb2N1bWVudFRydXN0ZWQgPSBmYWxzZTsKICAgIF9yZXRpcmVIb3N0KCk7CiAgICBzdXBlci5kaXNwb3NlKCk7CiAgfQoKICBAb3ZlcnJpZGUKICBXaWRnZXQgYnVpbGQoQnVpbGRDb250ZXh0IGNvbnRleHQpIHsKICAgIGZpbmFsIHJ1bnRpbWUgPSByZWYud2F0Y2gobG9jYWxSdW50aW1lUHJvdmlkZXIpOwogICAgZmluYWwgYWN0aXZlTG9jYWwgPSByZWYud2F0Y2goYWN0aXZlSG9zdFByb3ZpZGVyLnNlbGVjdCgoaG9zdCkgPT4gaG9zdC5pc0xvY2FsKSk7CiAgICBmaW5hbCBjb250cm9sbGVyID0gX2NvbnRyb2xsZXI7CiAgICBmaW5hbCBTdHJpbmc/IGRpc2Nvbm5lY3RlZCA9IF9ob3N0ICE9IG51bGwgPyBudWxsCiAgICAgICAgOiAhcnVudGltZS5hdmFpbGFibGUgPyAn5q2k5p6E5bu65LiN5o+Q5L6b5pys5py65byV5pOO44CCJwogICAgICAgIDogcnVudGltZS5zdGF0dXMucGhhc2UgPT0gUnVudGltZVBoYXNlLnJ1bm5pbmcKICAgICAgICAgICAgPyAn5pys5py65byV5pOO5bCa5pyq6L+e5o6l44CC6K+35qOA5p+l5byV5pOO5ZCO5omL5Yqo5qC45a+55Lya6K+d77yM5LiN5Lya6Ieq5Yqo6YeN5Y+R44CCJwogICAgICAgICAgICA6ICfmnKzmnLrlvJXmk47mnKrov5DooYzjgILor7flhYjmiZPlvIDmnKzmnLrlvJXmk47lubblkK/liqjjgIInOwogICAgcmV0dXJuIFBvcFNjb3BlKAogICAgICBjYW5Qb3A6IGZhbHNlLAogICAgICBvblBvcEludm9rZWRXaXRoUmVzdWx0OiAoZGlkUG9wLCBfKSB7CiAgICAgICAgaWYgKCFkaWRQb3ApIHVuYXdhaXRlZChfYmFjaygpKTsKICAgICAgfSwKICAgICAgY2hpbGQ6IFNjYWZmb2xkKAogICAgICAgIGJhY2tncm91bmRDb2xvcjogX2JhY2tncm91bmQsCiAgICAgICAgYm9keTogU2FmZUFyZWEoCiAgICAgICAgICBjaGlsZDogIV9zdXBwb3J0ZWQKICAgICAgICAgICAgICA/IGNvbnN0IENlbnRlcihjaGlsZDogVGV4dCgn5bel5L2c5Y+w5b2T5YmN5LuF5pSv5oyBIEFuZHJvaWTjgIInKSkKICAgICAgICAgICAgICA6IENvbHVtbihjaGlsZHJlbjogWwogICAgICAgICAgICAgICAgICBpZiAoZGlzY29ubmVjdGVkICE9IG51bGwpCiAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxCYW5uZXIoCiAgICAgICAgICAgICAgICAgICAgICBjb250ZW50OiBUZXh0KGRpc2Nvbm5lY3RlZCksCiAgICAgICAgICAgICAgICAgICAgICBhY3Rpb25zOiBbVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICAgICAgICBvblByZXNzZWQ6IF9vcGVuRW5naW5lLCBjaGlsZDogY29uc3QgVGV4dCgn5pys5py65byV5pOOJykpXSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICBpZiAoIWFjdGl2ZUxvY2FsKQogICAgICAgICAgICAgICAgICAgIGNvbnN0IFBhZGRpbmcoCiAgICAgICAgICAgICAgICAgICAgICBwYWRkaW5nOiBFZGdlSW5zZXRzLmFsbCg4KSwKICAgICAgICAgICAgICAgICAgICAgIGNoaWxkOiBUZXh0KCflvZPliY3ljp/nlJ/kuLvmnLrkuLrov5znqIvvvJrlt6XkvZzlj7Dku43lj6rov57mjqXmnKzmnLrvvIzmqKHlnovmuKDpgZPorr7nva7mmoLkuI3lj6/nlKjjgIInKSwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICBpZiAoX2xvYWRpbmcpIGNvbnN0IExpbmVhclByb2dyZXNzSW5kaWNhdG9yKCksCiAgICAgICAgICAgICAgICAgIEV4cGFuZGVkKGNoaWxkOiBfZXJyb3IgIT0gbnVsbAogICAgICAgICAgICAgICAgICAgICAgPyBDZW50ZXIoY2hpbGQ6IFBhZGRpbmcoCiAgICAgICAgICAgICAgICAgICAgICAgICAgcGFkZGluZzogY29uc3QgRWRnZUluc2V0cy5hbGwoMjQpLAogICAgICAgICAgICAgICAgICAgICAgICAgIGNoaWxkOiBDb2x1bW4obWFpbkF4aXNTaXplOiBNYWluQXhpc1NpemUubWluLCBjaGlsZHJlbjogWwogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChfZXJyb3IhLCB0ZXh0QWxpZ246IFRleHRBbGlnbi5jZW50ZXIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgU2l6ZWRCb3goaGVpZ2h0OiAxNiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxsZWRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uUHJlc3NlZDogKCkgPT4gc2V0U3RhdGUoX29wZW4pLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGlsZDogY29uc3QgVGV4dCgn6YeN5paw5omT5byA5bel5L2c5Y+wJyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvblByZXNzZWQ6IF9vcGVuRW5naW5lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoaWxkOiBjb25zdCBUZXh0KCfmo4Dmn6XmnKzmnLrlvJXmk44nKSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgXSksCiAgICAgICAgICAgICAgICAgICAgICAgICkpCiAgICAgICAgICAgICAgICAgICAgICA6IGNvbnRyb2xsZXIgPT0gbnVsbCA/IGNvbnN0IFNpemVkQm94LnNocmluaygpCiAgICAgICAgICAgICAgICAgICAgICA6IFdlYlZpZXdXaWRnZXQoa2V5OiBWYWx1ZUtleShfdmlld0dlbmVyYXRpb24pLAogICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRyb2xsZXI6IGNvbnRyb2xsZXIpKSwKICAgICAgICAgICAgICAgIF0pLAogICAgICAgICksCiAgICAgICksCiAgICApOwogIH0KfQo=
+import 'dart:async';
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:minis_host/minis_host.dart';
+import 'package:webview_flutter/webview_flutter.dart';
+
+import '../../runtime/runtime_bridge.dart';
+import '../../runtime/runtime_state.dart';
+import '../../state/connection_state.dart';
+import '../../state/hosts_state.dart';
+import '../engine/engine_screen.dart';
+import '../providers/providers_page.dart';
+
+/// The fork's bundled workbench; authentication stays in the native client.
+class MinisWorkbenchPage extends ConsumerStatefulWidget {
+  const MinisWorkbenchPage({super.key});
+
+  @override
+  ConsumerState<MinisWorkbenchPage> createState() => _MinisWorkbenchPageState();
+}
+
+class _MinisWorkbenchPageState extends ConsumerState<MinisWorkbenchPage> {
+  static const _asset = 'assets/minis/index.html';
+  static const _trustedUrl =
+      'file:///android_asset/flutter_assets/assets/minis/index.html';
+  static const _background = Color(0xFF10151F);
+
+  WebViewController? _controller;
+  MinisHost? _host;
+  HostConnection? _connection;
+  ProviderSubscription<AsyncValue<HostConnection?>>? _connectionSubscription;
+  Timer? _loadTimer;
+  Future<void> _delivery = Future<void>.value();
+  int _generation = 0;
+  int _viewGeneration = 0;
+  bool _documentTrusted = false;
+  bool _ready = false;
+  bool _loading = true;
+  bool _backBusy = false;
+  bool _configuring = false;
+  String? _error;
+
+  bool get _supported =>
+      !kIsWeb && defaultTargetPlatform == TargetPlatform.android;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!_supported) return;
+    _open();
+    // Deliberately never use activeConnectionProvider: the fork's local
+    // runtime and credential store are independent of another installed app.
+    _connectionSubscription = ref.listenManual(
+      localConnectionProvider,
+      (_, next) {
+        final connection = next.asData?.value;
+        if (identical(connection?.client, _connection?.client)) return;
+        _connection = connection;
+        _replaceHost();
+        if (mounted) setState(() {});
+      },
+      fireImmediately: true,
+    );
+  }
+
+  void _retireHost() {
+    _generation++;
+    final host = _host;
+    _host = null;
+    // The provider owns the borrowed client. Dispose only our subscriptions.
+    if (host != null) unawaited(host.dispose());
+  }
+
+  void _replaceHost() {
+    _retireHost();
+    final controller = _controller;
+    final connection = _connection;
+    if (_documentTrusted && _error == null && controller != null) {
+      _emit(controller, _generation, {'v': 1, 'event': 'host',
+        'value': {'connected': connection != null, 'generation': _generation}});
+    }
+    if (!_documentTrusted || _error != null ||
+        controller == null || connection == null) return;
+    final generation = _generation;
+    _host = MinisHost(connection.client, (frame) {
+      _emit(controller, generation, frame);
+    });
+  }
+
+  void _open() {
+    _loadTimer?.cancel();
+    _documentTrusted = false;
+    _retireHost();
+    _ready = false;
+    _loading = true;
+    _error = null;
+    _viewGeneration++;
+    final controller = _controller = WebViewController();
+    _startLoadTimer(controller);
+    unawaited(_setUp(controller));
+  }
+
+  void _startLoadTimer(WebViewController controller) {
+    _loadTimer?.cancel();
+    _loadTimer = Timer(const Duration(seconds: 20), () {
+      if (!_ready) _fail(controller, '工作台初始化超时，请重新打开。未自动重发任何操作。');
+    });
+  }
+
+  Future<void> _setUp(WebViewController controller) async {
+    try {
+      await controller.setBackgroundColor(_background);
+      await controller.setJavaScriptMode(JavaScriptMode.unrestricted);
+      await controller.setNavigationDelegate(NavigationDelegate(
+        onNavigationRequest: (request) =>
+            request.isMainFrame && request.url == _trustedUrl
+                ? NavigationDecision.navigate
+                : NavigationDecision.prevent,
+        onPageStarted: (url) {
+          if (!mounted || !identical(controller, _controller)) return;
+          if (url != _trustedUrl) {
+            _fail(controller, '已阻止不受信任的页面，请重新打开工作台。');
+            return;
+          }
+          _documentTrusted = true;
+          _ready = false;
+          _startLoadTimer(controller);
+          _replaceHost();
+          setState(() => _loading = true);
+        },
+        onPageFinished: (url) {
+          if (!mounted || !identical(controller, _controller) ||
+              url != _trustedUrl || _error != null) return;
+          setState(() => _loading = false);
+        },
+        onWebResourceError: (error) {
+          if (error.isForMainFrame ?? true) {
+            _fail(controller, '工作台页面加载失败，请重新打开。');
+          }
+        },
+      ));
+      // Install before loading: the IIFE calls host.status during startup,
+      // before onPageFinished, with minisHostReceive already registered.
+      await controller.addJavaScriptChannel('MinisHost',
+          onMessageReceived: (message) {
+        unawaited(_receive(controller, message.message));
+      });
+      if (!mounted || !identical(controller, _controller)) return;
+      await controller.loadFlutterAsset(_asset);
+    } on Object {
+      _fail(controller, '无法打开工作台，请重新打开。');
+    }
+  }
+
+  void _fail(WebViewController controller, String message) {
+    if (!mounted || !identical(controller, _controller)) return;
+    _loadTimer?.cancel();
+    _documentTrusted = false;
+    _retireHost();
+    setState(() {
+      _loading = false;
+      _error = message;
+    });
+  }
+
+  bool _current(WebViewController controller, int generation) =>
+      mounted && identical(controller, _controller) &&
+      generation == _generation && _documentTrusted && _error == null &&
+      (ModalRoute.of(context)?.isCurrent ?? true);
+
+  Future<bool> _trusted(WebViewController controller, int generation) async {
+    if (!_current(controller, generation)) return false;
+    try {
+      final url = await controller.currentUrl()
+          .timeout(const Duration(seconds: 2));
+      return _current(controller, generation) && url == _trustedUrl;
+    } on Object {
+      return false;
+    }
+  }
+
+  void _emit(WebViewController controller, int generation,
+      Map<String, Object?> frame) {
+    // Preserve transcript event ordering across asynchronous URL checks.
+    _delivery = _delivery.then((_) async {
+      if (!await _trusted(controller, generation)) return;
+      try {
+        // Pass a JSON object, never a quoted nested JSON string or credentials.
+        await controller.runJavaScript(
+          'if (typeof window.minisHostReceive === "function") '
+          'window.minisHostReceive(${jsonEncode(frame)});',
+        ).timeout(const Duration(seconds: 2));
+      } on Object {
+        if (_current(controller, generation)) {
+          _fail(controller, '工作台通信失败，请重新打开并核对会话。不会自动重发操作。');
+        }
+      }
+    });
+  }
+
+  Map<String, Object?> _reply(String id, Object? value) =>
+      {'v': 1, 'id': id, 'ok': true, 'value': value};
+
+  Map<String, Object?> _reject(Object? id, String code, String message) => {
+    'v': 1, 'id': id is String ? id : null, 'ok': false,
+    'error': {'code': code, 'message': message, 'outcome': 'rejected'},
+  };
+
+  Future<void> _receive(WebViewController controller, String message) async {
+    final generation = _generation;
+    if (!await _trusted(controller, generation)) return;
+    Object? decoded;
+    try {
+      decoded = jsonDecode(message);
+    } on FormatException {
+      _emit(controller, generation,
+          _reject(null, 'invalid_request', '请求不是有效 JSON。'));
+      return;
+    }
+    if (decoded is! Map<String, Object?>) return;
+    final request = decoded;
+    final id = request['id'];
+    if (request['v'] != 1 || id is! String || id.isEmpty ||
+        request['method'] is! String ||
+        request['params'] is! Map<String, Object?>) {
+      _emit(controller, generation,
+          _reject(id, 'invalid_request', '需要 v1 请求信封。'));
+      return;
+    }
+    // A connection or document replacement during currentUrl() retires this
+    // call before any native navigation or host operation can be started.
+    if (!_current(controller, generation)) return;
+    switch (request['method']) {
+      case 'host.status':
+        _loadTimer?.cancel();
+        setState(() {
+          _ready = true;
+          _loading = false;
+        });
+        _emit(controller, generation,
+            _reply(id, {'connected': _host != null}));
+      case 'host.configure':
+        if (!ref.read(activeHostProvider).isLocal) {
+          _emit(controller, generation, _reject(id, 'local_host_required',
+              '当前选中远程主机，请先在原生界面切回本机；不会修改远程配置。'));
+          return;
+        }
+        if (_configuring) {
+          _emit(controller, generation,
+              _reject(id, 'configuration_open', '模型渠道设置已经打开。'));
+          return;
+        }
+        _configuring = true;
+        _emit(controller, generation, _reply(id, {'opened': true}));
+        await _delivery;
+        try {
+          await _openNative(const ProvidersPage());
+        } finally {
+          _configuring = false;
+        }
+      default:
+        final host = _host;
+        if (host == null) {
+          _emit(controller, generation, _reject(id, 'engine_disconnected',
+              '本机引擎未连接，请打开“本机引擎”检查并启动，再手动核对会话。'));
+          return;
+        }
+        await host.handle(request);
+    }
+  }
+
+  Future<void> _back() async {
+    if (_backBusy) return;
+    _backBusy = true;
+    final controller = _controller;
+    final generation = _generation;
+    try {
+      if (controller != null && await _trusted(controller, generation)) {
+        try {
+          final handled = await controller.runJavaScriptReturningResult(
+              'window.backPlus ? window.backPlus() : false')
+              .timeout(const Duration(seconds: 2));
+          if (!mounted || !identical(controller, _controller) ||
+              generation != _generation) return;
+          if (handled == true || handled == 'true') return;
+        } on Object {
+          // A failed back query is not replayed; native back remains available.
+        }
+      }
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? true)) return;
+      if (Navigator.of(context).canPop()) {
+        Navigator.of(context).pop();
+      } else {
+        await SystemNavigator.pop();
+      }
+    } finally {
+      _backBusy = false;
+    }
+  }
+
+  Future<void> _openNative(Widget page) async {
+    final controller = _controller;
+    final viewGeneration = _viewGeneration;
+    if (controller != null) {
+      _emit(controller, _generation, {'v': 1, 'event': 'host',
+        'value': {'connected': false, 'generation': _generation}});
+      await _delivery;
+    }
+    if (!mounted) return;
+    try {
+      await Navigator.of(context).push<void>(MaterialPageRoute<void>(
+          builder: (_) => page));
+    } finally {
+      if (mounted && controller != null && identical(controller, _controller) &&
+          viewGeneration == _viewGeneration && _documentTrusted && _error == null) {
+        _emit(controller, _generation, {'v': 1, 'event': 'host',
+          'value': {'connected': _host != null, 'generation': _generation}});
+        _host?.refreshViews();
+      }
+    }
+  }
+
+  void _openEngine() {
+    unawaited(_openNative(const EngineScreen()));
+  }
+
+  @override
+  void dispose() {
+    _loadTimer?.cancel();
+    _connectionSubscription?.close();
+    _documentTrusted = false;
+    _retireHost();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final runtime = ref.watch(localRuntimeProvider);
+    final activeLocal = ref.watch(activeHostProvider.select((host) => host.isLocal));
+    final controller = _controller;
+    final String? disconnected = _host != null ? null
+        : !runtime.available ? '此构建不提供本机引擎。'
+        : runtime.status.phase == RuntimePhase.running
+            ? '本机引擎尚未连接。请检查引擎后手动核对会话，不会自动重发。'
+            : '本机引擎未运行。请先打开本机引擎并启动。';
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) unawaited(_back());
+      },
+      child: Scaffold(
+        backgroundColor: _background,
+        body: SafeArea(
+          child: !_supported
+              ? const Center(child: Text('工作台当前仅支持 Android。'))
+              : Column(children: [
+                  if (disconnected != null)
+                    MaterialBanner(
+                      content: Text(disconnected),
+                      actions: [TextButton(
+                          onPressed: _openEngine, child: const Text('本机引擎'))],
+                    ),
+                  if (!activeLocal)
+                    const Padding(
+                      padding: EdgeInsets.all(8),
+                      child: Text('当前原生主机为远程：工作台仍只连接本机，模型渠道设置暂不可用。'),
+                    ),
+                  if (_loading) const LinearProgressIndicator(),
+                  Expanded(child: _error != null
+                      ? Center(child: Padding(
+                          padding: const EdgeInsets.all(24),
+                          child: Column(mainAxisSize: MainAxisSize.min, children: [
+                            Text(_error!, textAlign: TextAlign.center),
+                            const SizedBox(height: 16),
+                            FilledButton(
+                              onPressed: () => setState(_open),
+                              child: const Text('重新打开工作台'),
+                            ),
+                            TextButton(onPressed: _openEngine,
+                                child: const Text('检查本机引擎')),
+                          ]),
+                        ))
+                      : controller == null ? const SizedBox.shrink()
+                      : WebViewWidget(key: ValueKey(_viewGeneration),
+                          controller: controller)),
+                ]),
+        ),
+      ),
+    );
+  }
+}

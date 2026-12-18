@@ -1,1 +1,49 @@
-aW1wb3J0IHsgcmVhZGRpciwgcmVhZEZpbGUgfSBmcm9tICdub2RlOmZzL3Byb21pc2VzJzsKaW1wb3J0IHsgcmVzb2x2ZSwgcmVsYXRpdmUgfSBmcm9tICdub2RlOnBhdGgnOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnOwoKY29uc3Qgcm9vdCA9IGZpbGVVUkxUb1BhdGgobmV3IFVSTCgnLi4vJywgaW1wb3J0Lm1ldGEudXJsKSk7CmNvbnN0IHRvcEZpbGVzID0gWydSRUFETUUubWQnLCAnTElDRU5TRScsICdVUFNUUkVBTS1OT1RJQ0UubWQnLCAncGFja2FnZS5qc29uJywgJ3BhY2thZ2UtbG9jay5qc29uJywgJy5naXRpZ25vcmUnLCAndXBzdHJlYW0ubG9jay5qc29uJ107CmNvbnN0IHNvdXJjZURpcnMgPSBbJy5naXRodWInLCAnZG9jcycsICdzY3JpcHRzJywgJ3Rlc3RzJywgJ3dlYicsICdpbnRlZ3JhdGlvbiddOwpjb25zdCBza2lwcGVkID0gbmV3IFNldChbJy5naXQnLCAnLmRhcnRfdG9vbCcsICcudG9vbHMnLCAnbm9kZV9tb2R1bGVzJywgJ2J1aWxkJywgJ2Rpc3QnXSk7CmNvbnN0IHJ1bGVzID0gWwogIFsnZ2l0aHViLXRva2VuJywgL1xiKD86Z2hbcG91c3JdX1tBLVphLXowLTldezMwLH18Z2l0aHViX3BhdF9bQS1aYS16MC05X117NDAsfSlcYi9dLAogIFsncHJvdmlkZXIta2V5JywgL1xic2stKD86cHJvai0pP1tBLVphLXowLTlfLV17MjQsfVxiL10sCiAgWydwcml2YXRlLWtleScsIC8tLS0tLUJFR0lOICg/OlJTQSB8RUMgfE9QRU5TU0ggfERTQSApP1BSSVZBVEUgS0VZLS0tLS0vXSwKXTsKCmV4cG9ydCBmdW5jdGlvbiBjcmVkZW50aWFsRmluZGluZ3ModGV4dCkgewogIHJldHVybiBydWxlcy5maWx0ZXIoKFssIGV4cHJlc3Npb25dKSA9PiBleHByZXNzaW9uLnRlc3QodGV4dCkpLm1hcCgoW25hbWVdKSA9PiBuYW1lKTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHB1Ymxpc2hGaWxlcyhiYXNlID0gcm9vdCkgewogIGNvbnN0IGZpbGVzID0gWy4uLnRvcEZpbGVzLCAncmVmZXJlbmNlL3Byb3ZlbmFuY2UuanNvbicsICdyZWZlcmVuY2Uvb3JpZ2luYWwtdWkuaHRtbCddOwogIGFzeW5jIGZ1bmN0aW9uIHZpc2l0KGRpcmVjdG9yeSkgewogICAgZm9yIChjb25zdCBlbnRyeSBvZiBhd2FpdCByZWFkZGlyKGRpcmVjdG9yeSwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pKSB7CiAgICAgIGlmIChza2lwcGVkLmhhcyhlbnRyeS5uYW1lKSkgY29udGludWU7CiAgICAgIGNvbnN0IHBhdGggPSByZXNvbHZlKGRpcmVjdG9yeSwgZW50cnkubmFtZSk7CiAgICAgIGlmIChlbnRyeS5pc0RpcmVjdG9yeSgpKSBhd2FpdCB2aXNpdChwYXRoKTsKICAgICAgZWxzZSBpZiAoZW50cnkuaXNGaWxlKCkgJiYgL1wuKD86bWR8anNvbnxtanN8anN8Y3NzfGh0bWx8ZGFydHx5YT9tbHxsb2NrKSQvLnRlc3QoZW50cnkubmFtZSkpIHsKICAgICAgICBmaWxlcy5wdXNoKHJlbGF0aXZlKGJhc2UsIHBhdGgpLnNwbGl0KCdcXCcpLmpvaW4oJy8nKSk7CiAgICAgIH0KICAgIH0KICB9CiAgZm9yIChjb25zdCBkaXIgb2Ygc291cmNlRGlycykgYXdhaXQgdmlzaXQocmVzb2x2ZShiYXNlLCBkaXIpKTsKICByZXR1cm4gWy4uLm5ldyBTZXQoZmlsZXMpXS5zb3J0KCk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBjaGVja1B1Ymxpc2goKSB7CiAgY29uc3QgZmlsZXMgPSBhd2FpdCBwdWJsaXNoRmlsZXMoKTsKICBjb25zdCBmaW5kaW5ncyA9IFtdOwogIGZvciAoY29uc3QgcGF0aCBvZiBmaWxlcykgewogICAgY29uc3QgdGV4dCA9IGF3YWl0IHJlYWRGaWxlKHJlc29sdmUocm9vdCwgcGF0aCksICd1dGY4Jyk7CiAgICBmb3IgKGNvbnN0IHR5cGUgb2YgY3JlZGVudGlhbEZpbmRpbmdzKHRleHQpKSBmaW5kaW5ncy5wdXNoKHsgcGF0aCwgdHlwZSB9KTsKICB9CiAgcmV0dXJuIHsgZmlsZXMsIGZpbmRpbmdzLCBub3RlOiAn5Z+656GA5qih5byP5omr5o+P5LiN6IO95L+d6K+B5Y+R546w5omA5pyJ56eY5a+G77yb5a6e6ZmF5o6o6YCB5YmN5LuN6aG75qC45a+55riF5Y2V5LiO5LuT5bqT5Y+v6KeB5oCn44CCJyB9Owp9CgppZiAocHJvY2Vzcy5hcmd2WzFdID09PSBmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpIHsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBjaGVja1B1Ymxpc2goKTsKICBjb25zb2xlLmxvZyhKU09OLnN0cmluZ2lmeShyZXN1bHQsIG51bGwsIDIpKTsKICBpZiAocmVzdWx0LmZpbmRpbmdzLmxlbmd0aCkgcHJvY2Vzcy5leGl0Q29kZSA9IDE7Cn0K
+import { readdir, readFile } from 'node:fs/promises';
+import { resolve, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const topFiles = ['README.md', 'LICENSE', 'UPSTREAM-NOTICE.md', 'package.json', 'package-lock.json', '.gitignore', 'upstream.lock.json'];
+const sourceDirs = ['.github', 'docs', 'scripts', 'tests', 'web', 'integration'];
+const skipped = new Set(['.git', '.dart_tool', '.tools', 'node_modules', 'build', 'dist']);
+const rules = [
+  ['github-token', /\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})\b/],
+  ['provider-key', /\bsk-(?:proj-)?[A-Za-z0-9_-]{24,}\b/],
+  ['private-key', /-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----/],
+];
+
+export function credentialFindings(text) {
+  return rules.filter(([, expression]) => expression.test(text)).map(([name]) => name);
+}
+
+export async function publishFiles(base = root) {
+  const files = [...topFiles, 'reference/provenance.json', 'reference/original-ui.html'];
+  async function visit(directory) {
+    for (const entry of await readdir(directory, { withFileTypes: true })) {
+      if (skipped.has(entry.name)) continue;
+      const path = resolve(directory, entry.name);
+      if (entry.isDirectory()) await visit(path);
+      else if (entry.isFile() && /\.(?:md|json|mjs|js|css|html|dart|ya?ml|lock)$/.test(entry.name)) {
+        files.push(relative(base, path).split('\\').join('/'));
+      }
+    }
+  }
+  for (const dir of sourceDirs) await visit(resolve(base, dir));
+  return [...new Set(files)].sort();
+}
+
+export async function checkPublish() {
+  const files = await publishFiles();
+  const findings = [];
+  for (const path of files) {
+    const text = await readFile(resolve(root, path), 'utf8');
+    for (const type of credentialFindings(text)) findings.push({ path, type });
+  }
+  return { files, findings, note: '基础模式扫描不能保证发现所有秘密；实际推送前仍须核对清单与仓库可见性。' };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const result = await checkPublish();
+  console.log(JSON.stringify(result, null, 2));
+  if (result.findings.length) process.exitCode = 1;
+}

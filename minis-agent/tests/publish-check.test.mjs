@@ -1,1 +1,22 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyBjcmVkZW50aWFsRmluZGluZ3MsIHB1Ymxpc2hGaWxlcyB9IGZyb20gJy4uL3NjcmlwdHMvY2hlY2stcHVibGlzaC5tanMnOwoKdGVzdCgnc291cmNlIHVwbG9hZCBsaXN0IGV4Y2x1ZGVzIHRvb2xjaGFpbnMsIGNhY2hlcywgaGlzdG9yaWNhbCBoYW5kb2ZmIGFuZCBjdXJyZW50IGVuZ2luZSBmaWxlcycsIGFzeW5jICgpID0+IHsKICBjb25zdCBmaWxlcyA9IGF3YWl0IHB1Ymxpc2hGaWxlcygpOwogIGFzc2VydC5vayhmaWxlcy5pbmNsdWRlcygnLmdpdGh1Yi93b3JrZmxvd3MvYW5kcm9pZC10ZXN0LnltbCcpKTsKICBhc3NlcnQub2soZmlsZXMuaW5jbHVkZXMoJ3dlYi9hcHAuanMnKSk7CiAgYXNzZXJ0Lm9rKGZpbGVzLmluY2x1ZGVzKCdpbnRlZ3JhdGlvbi9taW5pc19ob3N0L2xpYi9taW5pc19ob3N0LmRhcnQnKSk7CiAgYXNzZXJ0Lm9rKGZpbGVzLmluY2x1ZGVzKCdMSUNFTlNFJykpOwogIGFzc2VydC5vayhmaWxlcy5pbmNsdWRlcygnVVBTVFJFQU0tTk9USUNFLm1kJykpOwogIGFzc2VydC5vayhmaWxlcy5ldmVyeShwYXRoID0+ICEvKD86XnxcLykoPzpub2RlX21vZHVsZXN8dXBzdHJlYW18XC50b29sc3xcLmRhcnRfdG9vbHxidWlsZClcLy8udGVzdChwYXRoKSkpOwogIGFzc2VydC5vayghZmlsZXMuaW5jbHVkZXMoJ3JlZmVyZW5jZS9yZXF1aXJlbWVudHMtaGFuZG9mZi5tZCcpKTsKICBhc3NlcnQub2soIWZpbGVzLnNvbWUocGF0aCA9PiAvXC4oPzphcGt8amtzfGtleXN0b3JlKSQvLnRlc3QocGF0aCkpKTsKfSk7Cgp0ZXN0KCdrbm93biBjcmVkZW50aWFsIGZvcm1hdHMgYXJlIHJlcG9ydGVkIGJ5IHR5cGUsIG5vdCBieSBsZWFraW5nIHRoZSB2YWx1ZScsICgpID0+IHsKICBhc3NlcnQuZGVlcEVxdWFsKGNyZWRlbnRpYWxGaW5kaW5ncygnZ2hwXycgKyAneCcucmVwZWF0KDQwKSksIFsnZ2l0aHViLXRva2VuJ10pOwogIGFzc2VydC5kZWVwRXF1YWwoY3JlZGVudGlhbEZpbmRpbmdzKCdzay0nICsgJ3gnLnJlcGVhdCg0MCkpLCBbJ3Byb3ZpZGVyLWtleSddKTsKICBhc3NlcnQuZGVlcEVxdWFsKGNyZWRlbnRpYWxGaW5kaW5ncygnLS0tLS1CRUdJTiAnICsgJ1BSSVZBVEUgS0VZLS0tLS0nKSwgWydwcml2YXRlLWtleSddKTsKICBhc3NlcnQuZGVlcEVxdWFsKGNyZWRlbnRpYWxGaW5kaW5ncygncmVndWxhciBzb3VyY2UgY29kZTsgbm8gY3JlZGVudGlhbHMnKSwgW10pOwp9KTsK
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { credentialFindings, publishFiles } from '../scripts/check-publish.mjs';
+
+test('source upload list excludes toolchains, caches, historical handoff and current engine files', async () => {
+  const files = await publishFiles();
+  assert.ok(files.includes('.github/workflows/android-test.yml'));
+  assert.ok(files.includes('web/app.js'));
+  assert.ok(files.includes('integration/minis_host/lib/minis_host.dart'));
+  assert.ok(files.includes('LICENSE'));
+  assert.ok(files.includes('UPSTREAM-NOTICE.md'));
+  assert.ok(files.every(path => !/(?:^|\/)(?:node_modules|upstream|\.tools|\.dart_tool|build)\//.test(path)));
+  assert.ok(!files.includes('reference/requirements-handoff.md'));
+  assert.ok(!files.some(path => /\.(?:apk|jks|keystore)$/.test(path)));
+});
+
+test('known credential formats are reported by type, not by leaking the value', () => {
+  assert.deepEqual(credentialFindings('ghp_' + 'x'.repeat(40)), ['github-token']);
+  assert.deepEqual(credentialFindings('sk-' + 'x'.repeat(40)), ['provider-key']);
+  assert.deepEqual(credentialFindings('-----BEGIN ' + 'PRIVATE KEY-----'), ['private-key']);
+  assert.deepEqual(credentialFindings('regular source code; no credentials'), []);
+});

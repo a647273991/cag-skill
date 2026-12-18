@@ -1,1 +1,9 @@
-ewogICJkc2hHbyI6IHsKICAgICJyZXBvc2l0b3J5IjogImh0dHBzOi8vZ2l0aHViLmNvbS9jY2NoMW1uZXl5eS9kc2gtR28uZ2l0IiwKICAgICJjb21taXQiOiAiMDgyMzFiNzBkMTIxYWUyNDMxYmM4Yzk0Njk1MzZjNGRhODE0MTJkZiIsCiAgICAiY2hlY2tvdXQiOiAidXBzdHJlYW0vZHNoLWdvIiwKICAgICJsaWNlbnNlIjogIkFHUEwtMy4wIiwKICAgICJzdGF0dXMiOiAic291cmNlIGludGVncmF0ZWQ7IG9mZmxpbmUgdGVzdHMgcGFzc2VkOyBBUEsgbm90IGJ1aWx0IgogIH0KfQo=
+{
+  "dshGo": {
+    "repository": "https://github.com/ccch1mneyyy/dsh-Go.git",
+    "commit": "08231b70d121ae2431bc8c9469536c4da81412df",
+    "checkout": "upstream/dsh-go",
+    "license": "AGPL-3.0",
+    "status": "source integrated; offline tests passed; APK not built"
+  }
+}

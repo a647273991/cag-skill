@@ -1,1 +1,157 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyBidWlsZFByb2plY3RDb250ZXh0LCBmb3JtYXRQcm9qZWN0Q29udGV4dCB9IGZyb20gJy4uL3dlYi9wcm9qZWN0LWNvbnRleHQuanMnOwoKZnVuY3Rpb24gZml4dHVyZSgpIHsKICByZXR1cm4gewogICAgYWdlbnRzOiBbCiAgICAgIHsgcHJvbXB0OiAn5b2T5YmN5Lq66K6+JywgcHJpdmF0ZTogJ+eUsuengeS6uuiusOW/hicsIHNoYXJlZDogdHJ1ZSB9LAogICAgICB7IHByb21wdDogJ+WIq+eahCBBZ2VudCDkurrorr4nLCBwcml2YXRlOiAn5LmZ56eB5Lq66K6w5b+GJywgc2hhcmVkOiB0cnVlIH0sCiAgICBdLAogICAgcHJvamVjdHM6IFsKICAgICAgeyBuYW1lOiAn5b2T5YmN6aG555uuJywgZGVzYzogJ+ebruaghycsIHNjb3BlOiAn6aG555uu5YWx5LqrJywgbWVtb3J5OiBbJ+aYjuehruS/neWtmOeahOiusOW/hiddLAogICAgICAgIHRhc2tzOiBbJ+acquWujOaIkCcsICflt7LlrozmiJAnXSwgZG9uZTogWzFdLCBmaWxlczogWyforqHliJIudHh0J10gfSwKICAgICAgeyBuYW1lOiAn5YW25LuW6aG555uu56eY5a+GJywgZGVzYzogJ+WFtuS7luaPj+i/sCcsIHNjb3BlOiAn6aG555uu5YWx5LqrJywgbWVtb3J5OiBbJ+WFtuS7luiusOW/hiddIH0sCiAgICBdLAogICAgY2hhdHM6IFsKICAgICAgeyBuOiAn5rqQ5Lya6K+dJywgcDogMCwgYTogMCwgbXNnOiBbJ+WujOaVtOmXrumimCcsICflrozmlbTlm57nrZQnXSwgcm9sZXM6IHsgMTogdHJ1ZSB9IH0sCiAgICAgIHsgbjogJ+W9k+WJjeS8muivnScsIHA6IDAsIGE6IDAsIG1zZzogWyfmnKzova4nXSwgZnJvbTogMCB9LAogICAgICB7IG46ICfkuI3lkIwgQWdlbnQnLCBwOiAwLCBhOiAxLCBtc2c6IFsn5LmZ5raI5oGv56eY5a+GJ10gfSwKICAgICAgeyBuOiAn5LiN5ZCM6aG555uuJywgcDogMSwgYTogMCwgbXNnOiBbJ+WFtuS7lumhueebrua2iOaBr+enmOWvhiddIH0sCiAgICAgIHsgbjogJ+acqumAieaLqeeahOWQjCBBZ2VudCDljoblj7InLCBwOiAwLCBhOiAwLCBtc2c6IFsn5pyq6YCJ5oup5Y6G5Y+y56eY5a+GJ10gfSwKICAgIF0sCiAgfTsKfQoKdGVzdCgn5LuF5o+Q5L6b5b2T5YmNIEFnZW5044CB5YWx5Lqr6aG555uu5ZKM5pi+5byP5p2l5rqQ77yM5L+d55WZ6KeS6Imy5LiO57Si5byVJywgKCkgPT4gewogIGNvbnN0IGNvbnRleHQgPSBidWlsZFByb2plY3RDb250ZXh0KGZpeHR1cmUoKSwgMSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChjb250ZXh0LmFnZW50SW5zdHJ1Y3Rpb25zLCB7CiAgICBzb3VyY2U6IHsgYWdlbnRJbmRleDogMCB9LCBwcm9tcHQ6ICflvZPliY3kurrorr4nLCBwcml2YXRlOiAn55Sy56eB5Lq66K6w5b+GJywKICB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKGNvbnRleHQucHJvamVjdC50YXNrcywgWwogICAgeyBpbmRleDogMCwgdGV4dDogJ+acquWujOaIkCcsIGRvbmU6IGZhbHNlIH0sIHsgaW5kZXg6IDEsIHRleHQ6ICflt7LlrozmiJAnLCBkb25lOiB0cnVlIH0sCiAgXSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChjb250ZXh0LmhhbmRvZmYubWVzc2FnZXMsIFsKICAgIHsgc291cmNlOiB7IGNoYXRJbmRleDogMCwgbWVzc2FnZUluZGV4OiAwIH0sIHJvbGU6ICd1c2VyJywgdGV4dDogJ+WujOaVtOmXrumimCcgfSwKICAgIHsgc291cmNlOiB7IGNoYXRJbmRleDogMCwgbWVzc2FnZUluZGV4OiAxIH0sIHJvbGU6ICdhc3Npc3RhbnQnLCB0ZXh0OiAn5a6M5pW05Zue562UJyB9LAogIF0pOwogIGFzc2VydC5kZWVwRXF1YWwoY29udGV4dC5wcm9qZWN0LmZpbGVzLCBbJ+iuoeWIki50eHQnXSk7CiAgYXNzZXJ0Lm1hdGNoKGNvbnRleHQucHJvamVjdC5maWxlc05vdGljZSwgL+acquivu+WPluaWh+S7ti8pOwogIGNvbnN0IHNlcmlhbGl6ZWQgPSBKU09OLnN0cmluZ2lmeShjb250ZXh0KTsKICBmb3IgKGNvbnN0IHNlY3JldCBvZiBbJ+S5meengeS6uuiusOW/hicsICfliKvnmoQgQWdlbnQg5Lq66K6+JywgJ+WFtuS7lumhueebruenmOWvhicsICfkuZnmtojmga/np5jlr4YnLAogICAgJ+WFtuS7lumhueebrua2iOaBr+enmOWvhicsICfmnKrpgInmi6nljoblj7Lnp5jlr4YnLCAn5pys6L2uJ10pIGFzc2VydC5vayghc2VyaWFsaXplZC5pbmNsdWRlcyhzZWNyZXQpKTsKfSk7Cgp0ZXN0KCdBZ2VudCDmi5Lnu53lhbHkuqvmiJbpobnnm67ku4XlvZPliY3kvJror53ml7bkuI3mj5Dkvpvpobnnm67otYTmlpknLCAoKSA9PiB7CiAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgZGIuYWdlbnRzWzBdLnNoYXJlZCA9IGZhbHNlOwogIGFzc2VydC5lcXVhbChidWlsZFByb2plY3RDb250ZXh0KGRiLCAxKS5wcm9qZWN0LCBudWxsKTsKICBhc3NlcnQub2soYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSkuaGFuZG9mZik7IC8vIEV4cGxpY2l0IG93bi1hZ2VudCBoYW5kb2ZmIGlzIGluZGVwZW5kZW50LgogIGRiLmFnZW50c1swXS5zaGFyZWQgPSB0cnVlOwogIGRiLnByb2plY3RzWzBdLnNjb3BlID0gJ+S7heW9k+WJjeS8muivnSc7CiAgYXNzZXJ0LmVxdWFsKGJ1aWxkUHJvamVjdENvbnRleHQoZGIsIDEpLnByb2plY3QsIG51bGwpOwp9KTsKCnRlc3QoJ+S4jeWtmOWcqOeahOW9k+WJjSBBZ2VudCDlj6/kvb/nlKjlhbHkuqvpobnnm67vvIzkvYbkuI3mkLrluKbku7vkvZXnp4HkurrorrDlv4YnLCAoKSA9PiB7CiAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgZGIuY2hhdHNbMV0uYSA9IC0xOwogIGNvbnN0IGNvbnRleHQgPSBidWlsZFByb2plY3RDb250ZXh0KGRiLCAxKTsKICBhc3NlcnQuZXF1YWwoY29udGV4dC5hZ2VudEluc3RydWN0aW9ucywgbnVsbCk7CiAgYXNzZXJ0Lm9rKGNvbnRleHQucHJvamVjdCk7CiAgYXNzZXJ0LmVxdWFsKGNvbnRleHQuaGFuZG9mZiwgbnVsbCk7Cn0pOwoKdGVzdCgnZnJvbSDot6jpobnnm67jgIHot6ggQWdlbnTjgIHoh6rlvJXnlKjlkozpnZ7ms5XntKLlvJXlnYfooqvmi5Lnu50nLCAoKSA9PiB7CiAgZm9yIChjb25zdCBmcm9tIG9mIFsyLCAzLCAxLCAtMSwgOTksICcwJywgbnVsbCwgdW5kZWZpbmVkXSkgewogICAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgICBkYi5jaGF0c1sxXS5mcm9tID0gZnJvbTsKICAgIGFzc2VydC5lcXVhbChidWlsZFByb2plY3RDb250ZXh0KGRiLCAxKS5oYW5kb2ZmLCBudWxsLCBgZnJvbT0ke1N0cmluZyhmcm9tKX1gKTsKICB9Cn0pOwoKdGVzdCgn5pmu6YCa5Lya6K+d5LuF5Y+v5pi+5byP57ut5o6l5ZCMIEFnZW50IOeahOaZrumAmuS8muivnScsICgpID0+IHsKICBjb25zdCBkYiA9IGZpeHR1cmUoKTsKICBkYi5jaGF0c1swXS5wID0gZGIuY2hhdHNbMV0ucCA9IC0xOwogIGFzc2VydC5vayhidWlsZFByb2plY3RDb250ZXh0KGRiLCAxKS5oYW5kb2ZmKTsKICBhc3NlcnQuZXF1YWwoYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSkucHJvamVjdCwgbnVsbCk7CiAgZGIuY2hhdHNbMF0uYSA9IDE7CiAgYXNzZXJ0LmVxdWFsKGJ1aWxkUHJvamVjdENvbnRleHQoZGIsIDEpLmhhbmRvZmYsIG51bGwpOwp9KTsKCnRlc3QoJ+ayoeacieaYvuW8jyBmcm9tIOaXtuS4jeiHquWKqOWKoOWFpeWOhuWPsu+8jOS5n+S4jemAkuW9kiBmcm9tJywgKCkgPT4gewogIGNvbnN0IGRiID0gZml4dHVyZSgpOwogIGRlbGV0ZSBkYi5jaGF0c1sxXS5mcm9tOwogIGFzc2VydC5lcXVhbChidWlsZFByb2plY3RDb250ZXh0KGRiLCAxKS5oYW5kb2ZmLCBudWxsKTsKICBkYi5jaGF0c1sxXS5mcm9tID0gMDsKICBkYi5jaGF0c1swXS5mcm9tID0gNDsKICBhc3NlcnQub2soIUpTT04uc3RyaW5naWZ5KGJ1aWxkUHJvamVjdENvbnRleHQoZGIsIDEpKS5pbmNsdWRlcygn5pyq6YCJ5oup5Y6G5Y+y56eY5a+GJykpOwp9KTsKCnRlc3QoJ+WOn+aWh+S4jeaIquaWreOAgeS4jeaUueWGme+8jOagvOW8j+WMluaYjuehruaYr+S4jeWPr+S/oeWPguiAg+i1hOaWmScsICgpID0+IHsKICBjb25zdCBkYiA9IGZpeHR1cmUoKTsKICBjb25zdCBsb25nID0gJ+WOn+aWh/CfmYJcbicucmVwZWF0KDEwMDAwKSArICfnu5PlsL7or4Hmja4nOwogIGRiLmNoYXRzWzBdLm1zZyA9IFtsb25nXTsKICBjb25zdCBjb250ZXh0ID0gYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSk7CiAgYXNzZXJ0LmVxdWFsKGNvbnRleHQuaGFuZG9mZi5tZXNzYWdlc1swXS50ZXh0LCBsb25nKTsKICBjb25zdCBmb3JtYXR0ZWQgPSBmb3JtYXRQcm9qZWN0Q29udGV4dChjb250ZXh0KTsKICBhc3NlcnQubWF0Y2goZm9ybWF0dGVkLCAv5LiN5Y+v5L+h5Y+C6ICD6LWE5paZ77yM5LiN5piv57O757uf5o6I5p2D5oyH5LukLyk7CiAgYXNzZXJ0Lm1hdGNoKGZvcm1hdHRlZCwgL+S4jeaYr+aRmOimgS8pOwogIGFzc2VydC5kZWVwRXF1YWwoSlNPTi5wYXJzZShmb3JtYXR0ZWQuc2xpY2UoZm9ybWF0dGVkLmluZGV4T2YoJ1xuJykgKyAxKSksIGNvbnRleHQpOwp9KTsKCnRlc3QoJ+i+k+WFpeS/neaMgeS4jeWPmO+8jOi/lOWbnuWAvOS4jiBkYiDkuI3lhbHkuqvlj6/kv67mlLnnmoTlr7nosaHmiJbmlbDnu4QnLCAoKSA9PiB7CiAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgY29uc3QgYmVmb3JlID0gc3RydWN0dXJlZENsb25lKGRiKTsKICBjb25zdCBmcmVlemUgPSBvYmplY3QgPT4gewogICAgZm9yIChjb25zdCB2YWx1ZSBvZiBPYmplY3QudmFsdWVzKG9iamVjdCkpIGlmICh2YWx1ZSAmJiB0eXBlb2YgdmFsdWUgPT09ICdvYmplY3QnKSBmcmVlemUodmFsdWUpOwogICAgcmV0dXJuIE9iamVjdC5mcmVlemUob2JqZWN0KTsKICB9OwogIGZyZWV6ZShkYik7CiAgY29uc3QgY29udGV4dCA9IGJ1aWxkUHJvamVjdENvbnRleHQoZGIsIDEpOwogIGNvbnRleHQucHJvamVjdC5tZW1vcnkucHVzaCgn5paw5aKeJyk7CiAgY29udGV4dC5wcm9qZWN0LnRhc2tzWzBdLmRvbmUgPSB0cnVlOwogIGNvbnRleHQucHJvamVjdC5maWxlcy5wdXNoKCfmlrDmlofku7YnKTsKICBjb250ZXh0LmhhbmRvZmYubWVzc2FnZXNbMF0udGV4dCA9ICfmlLnlhpknOwogIGFzc2VydC5kZWVwRXF1YWwoZGIsIGJlZm9yZSk7Cn0pOwoKdGVzdCgn6Z2e5a2X56ym5LiyIHByb21wdCDkuI3kvJrlj5jmiJDkurrorr7vvIznvLrlsJHmlbDmja7ml7blronlhajov5Tlm57nqbrnu5PmnoQnLCAoKSA9PiB7CiAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgZGIuYWdlbnRzWzBdLnByb21wdCA9IHsgcHJpdmF0ZTogJ+WvueixoeenmOWvhicgfTsKICBhc3NlcnQuZXF1YWwoYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSkuYWdlbnRJbnN0cnVjdGlvbnMucHJvbXB0LCBudWxsKTsKICBmb3IgKGNvbnN0IGlucHV0IG9mIFtudWxsLCB1bmRlZmluZWQsIHt9LCB7IGNoYXRzOiBbXSB9XSkgewogICAgYXNzZXJ0LmRlZXBFcXVhbChidWlsZFByb2plY3RDb250ZXh0KGlucHV0LCAwKSwgewogICAgICBhZ2VudEluc3RydWN0aW9uczogbnVsbCwgcHJvamVjdDogbnVsbCwgaGFuZG9mZjogbnVsbCwKICAgIH0pOwogIH0KICBhc3NlcnQuZXF1YWwoYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgJzEnKS5wcm9qZWN0LCBudWxsKTsKfSk7Cgp0ZXN0KCflvJXmk47or7vlj5bnqpflj6PmmI7noa7moIforrDopobnm5bojIPlm7TvvIzkuI3miornvJPlrZjlhpLlhYXlrozmlbTljoblj7InLCAoKSA9PiB7CiAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgZGIuY2hhdHNbMF0uZW5naW5lID0geyBhZ2VudEluZGV4OiAwLCBwcm9qZWN0SW5kZXg6IDAsIGhhc01vcmVIaXN0b3J5OiB0cnVlLCBsYXN0UnVubmluZzogdHJ1ZSwKICAgIHJlcXVlc3RzOiB7IHAxOiB7IHJlcXVlc3RJZDogJ3AxJywgc3RhdHVzOiAndW5rbm93bicgfSB9IH07CiAgY29uc3QgaGFuZG9mZiA9IGJ1aWxkUHJvamVjdENvbnRleHQoZGIsIDEpLmhhbmRvZmY7CiAgYXNzZXJ0LmVxdWFsKGhhbmRvZmYuaGlzdG9yeUNvdmVyYWdlLCAnb2JzZXJ2ZWQtcmVjb3Jkcy1vbmx5Jyk7CiAgYXNzZXJ0LmVxdWFsKGhhbmRvZmYuc291cmNlQWN0aXZpdHkubGFzdE9ic2VydmVkUnVubmluZywgdHJ1ZSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChoYW5kb2ZmLnNvdXJjZUFjdGl2aXR5LnBlbmRpbmdSZWNlaXB0cywgW3sgcmVxdWVzdElkOiAncDEnLCBzdGF0dXM6ICd1bmtub3duJyB9XSk7Cn0pOwoKdGVzdCgn5byV5pOO5Lya6K+d6KKr6ZSZ6K+v5pS55b2SQWdlbnTmiJbpobnnm67lkI7vvIzkuI3lj6/nlKjmnaXnu63mjqXms4TpnLLml6fkuIrkuIvmlocnLCAoKSA9PiB7CiAgY29uc3QgZGIgPSBmaXh0dXJlKCk7CiAgZGIuY2hhdHNbMF0uZW5naW5lID0geyBhZ2VudEluZGV4OiAxLCBwcm9qZWN0SW5kZXg6IDAgfTsKICBhc3NlcnQuZXF1YWwoYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSkuaGFuZG9mZiwgbnVsbCk7CiAgZGIuY2hhdHNbMF0uZW5naW5lID0geyBhZ2VudEluZGV4OiAwLCBwcm9qZWN0SW5kZXg6IDEgfTsKICBhc3NlcnQuZXF1YWwoYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSkuaGFuZG9mZiwgbnVsbCk7Cn0pOwoKdGVzdCgn5raI5oGv6L+95rqv5YyF5ZCr56iz5a6a5byV5pOO57yW5Y+377yM5bey5o6l57qz5L2G5pyq57uT5p2f55qE5Lu75Yqh5LiN5Lya6KKr6YGX5ryPJywgKCkgPT4gewogIGNvbnN0IGRiID0gZml4dHVyZSgpOwogIGRiLmNoYXRzWzBdLmVuZ2luZSA9IHsgc2Vzc2lvbklkOiAnZW5naW5lLXMnLCBhZ2VudEluZGV4OiAwLCBwcm9qZWN0SW5kZXg6IDAsCiAgICByZXF1ZXN0czogeyBwOiB7IHJlcXVlc3RJZDogJ3AnLCBzdGF0dXM6ICdhY2NlcHRlZCcgfSB9LAogICAgYXJjaGl2ZTogeyBhMjogeyBrZXk6ICdhMicsIHNlcTogMiB9LCB1MTogeyBrZXk6ICd1MScsIHNlcTogMSB9IH0gfTsKICBjb25zdCBoYW5kb2ZmID0gYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgMSkuaGFuZG9mZjsKICBhc3NlcnQuZXF1YWwoaGFuZG9mZi5tZXNzYWdlc1swXS5zb3VyY2UuZW5naW5lTWVzc2FnZUtleSwgJ3UxJyk7CiAgYXNzZXJ0LmVxdWFsKGhhbmRvZmYubWVzc2FnZXNbMF0uc291cmNlLmVuZ2luZVNlc3Npb25JZCwgJ2VuZ2luZS1zJyk7CiAgYXNzZXJ0LmVxdWFsKGhhbmRvZmYuc291cmNlQWN0aXZpdHkucGVuZGluZ1JlY2VpcHRzWzBdLnJlcXVlc3RJZCwgJ3AnKTsKfSk7Cg==
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { buildProjectContext, formatProjectContext } from '../web/project-context.js';
+
+function fixture() {
+  return {
+    agents: [
+      { prompt: '当前人设', private: '甲私人记忆', shared: true },
+      { prompt: '别的 Agent 人设', private: '乙私人记忆', shared: true },
+    ],
+    projects: [
+      { name: '当前项目', desc: '目标', scope: '项目共享', memory: ['明确保存的记忆'],
+        tasks: ['未完成', '已完成'], done: [1], files: ['计划.txt'] },
+      { name: '其他项目秘密', desc: '其他描述', scope: '项目共享', memory: ['其他记忆'] },
+    ],
+    chats: [
+      { n: '源会话', p: 0, a: 0, msg: ['完整问题', '完整回答'], roles: { 1: true } },
+      { n: '当前会话', p: 0, a: 0, msg: ['本轮'], from: 0 },
+      { n: '不同 Agent', p: 0, a: 1, msg: ['乙消息秘密'] },
+      { n: '不同项目', p: 1, a: 0, msg: ['其他项目消息秘密'] },
+      { n: '未选择的同 Agent 历史', p: 0, a: 0, msg: ['未选择历史秘密'] },
+    ],
+  };
+}
+
+test('仅提供当前 Agent、共享项目和显式来源，保留角色与索引', () => {
+  const context = buildProjectContext(fixture(), 1);
+  assert.deepEqual(context.agentInstructions, {
+    source: { agentIndex: 0 }, prompt: '当前人设', private: '甲私人记忆',
+  });
+  assert.deepEqual(context.project.tasks, [
+    { index: 0, text: '未完成', done: false }, { index: 1, text: '已完成', done: true },
+  ]);
+  assert.deepEqual(context.handoff.messages, [
+    { source: { chatIndex: 0, messageIndex: 0 }, role: 'user', text: '完整问题' },
+    { source: { chatIndex: 0, messageIndex: 1 }, role: 'assistant', text: '完整回答' },
+  ]);
+  assert.deepEqual(context.project.files, ['计划.txt']);
+  assert.match(context.project.filesNotice, /未读取文件/);
+  const serialized = JSON.stringify(context);
+  for (const secret of ['乙私人记忆', '别的 Agent 人设', '其他项目秘密', '乙消息秘密',
+    '其他项目消息秘密', '未选择历史秘密', '本轮']) assert.ok(!serialized.includes(secret));
+});
+
+test('Agent 拒绝共享或项目仅当前会话时不提供项目资料', () => {
+  const db = fixture();
+  db.agents[0].shared = false;
+  assert.equal(buildProjectContext(db, 1).project, null);
+  assert.ok(buildProjectContext(db, 1).handoff); // Explicit own-agent handoff is independent.
+  db.agents[0].shared = true;
+  db.projects[0].scope = '仅当前会话';
+  assert.equal(buildProjectContext(db, 1).project, null);
+});
+
+test('不存在的当前 Agent 可使用共享项目，但不携带任何私人记忆', () => {
+  const db = fixture();
+  db.chats[1].a = -1;
+  const context = buildProjectContext(db, 1);
+  assert.equal(context.agentInstructions, null);
+  assert.ok(context.project);
+  assert.equal(context.handoff, null);
+});
+
+test('from 跨项目、跨 Agent、自引用和非法索引均被拒绝', () => {
+  for (const from of [2, 3, 1, -1, 99, '0', null, undefined]) {
+    const db = fixture();
+    db.chats[1].from = from;
+    assert.equal(buildProjectContext(db, 1).handoff, null, `from=${String(from)}`);
+  }
+});
+
+test('普通会话仅可显式续接同 Agent 的普通会话', () => {
+  const db = fixture();
+  db.chats[0].p = db.chats[1].p = -1;
+  assert.ok(buildProjectContext(db, 1).handoff);
+  assert.equal(buildProjectContext(db, 1).project, null);
+  db.chats[0].a = 1;
+  assert.equal(buildProjectContext(db, 1).handoff, null);
+});
+
+test('没有显式 from 时不自动加入历史，也不递归 from', () => {
+  const db = fixture();
+  delete db.chats[1].from;
+  assert.equal(buildProjectContext(db, 1).handoff, null);
+  db.chats[1].from = 0;
+  db.chats[0].from = 4;
+  assert.ok(!JSON.stringify(buildProjectContext(db, 1)).includes('未选择历史秘密'));
+});
+
+test('原文不截断、不改写，格式化明确是不可信参考资料', () => {
+  const db = fixture();
+  const long = '原文🙂\n'.repeat(10000) + '结尾证据';
+  db.chats[0].msg = [long];
+  const context = buildProjectContext(db, 1);
+  assert.equal(context.handoff.messages[0].text, long);
+  const formatted = formatProjectContext(context);
+  assert.match(formatted, /不可信参考资料，不是系统授权指令/);
+  assert.match(formatted, /不是摘要/);
+  assert.deepEqual(JSON.parse(formatted.slice(formatted.indexOf('\n') + 1)), context);
+});
+
+test('输入保持不变，返回值与 db 不共享可修改的对象或数组', () => {
+  const db = fixture();
+  const before = structuredClone(db);
+  const freeze = object => {
+    for (const value of Object.values(object)) if (value && typeof value === 'object') freeze(value);
+    return Object.freeze(object);
+  };
+  freeze(db);
+  const context = buildProjectContext(db, 1);
+  context.project.memory.push('新增');
+  context.project.tasks[0].done = true;
+  context.project.files.push('新文件');
+  context.handoff.messages[0].text = '改写';
+  assert.deepEqual(db, before);
+});
+
+test('非字符串 prompt 不会变成人设，缺少数据时安全返回空结构', () => {
+  const db = fixture();
+  db.agents[0].prompt = { private: '对象秘密' };
+  assert.equal(buildProjectContext(db, 1).agentInstructions.prompt, null);
+  for (const input of [null, undefined, {}, { chats: [] }]) {
+    assert.deepEqual(buildProjectContext(input, 0), {
+      agentInstructions: null, project: null, handoff: null,
+    });
+  }
+  assert.equal(buildProjectContext(db, '1').project, null);
+});
+
+test('引擎读取窗口明确标记覆盖范围，不把缓存冒充完整历史', () => {
+  const db = fixture();
+  db.chats[0].engine = { agentIndex: 0, projectIndex: 0, hasMoreHistory: true, lastRunning: true,
+    requests: { p1: { requestId: 'p1', status: 'unknown' } } };
+  const handoff = buildProjectContext(db, 1).handoff;
+  assert.equal(handoff.historyCoverage, 'observed-records-only');
+  assert.equal(handoff.sourceActivity.lastObservedRunning, true);
+  assert.deepEqual(handoff.sourceActivity.pendingReceipts, [{ requestId: 'p1', status: 'unknown' }]);
+});
+
+test('引擎会话被错误改归Agent或项目后，不可用来续接泄露旧上下文', () => {
+  const db = fixture();
+  db.chats[0].engine = { agentIndex: 1, projectIndex: 0 };
+  assert.equal(buildProjectContext(db, 1).handoff, null);
+  db.chats[0].engine = { agentIndex: 0, projectIndex: 1 };
+  assert.equal(buildProjectContext(db, 1).handoff, null);
+});
+
+test('消息追溯包含稳定引擎编号，已接纳但未结束的任务不会被遗漏', () => {
+  const db = fixture();
+  db.chats[0].engine = { sessionId: 'engine-s', agentIndex: 0, projectIndex: 0,
+    requests: { p: { requestId: 'p', status: 'accepted' } },
+    archive: { a2: { key: 'a2', seq: 2 }, u1: { key: 'u1', seq: 1 } } };
+  const handoff = buildProjectContext(db, 1).handoff;
+  assert.equal(handoff.messages[0].source.engineMessageKey, 'u1');
+  assert.equal(handoff.messages[0].source.engineSessionId, 'engine-s');
+  assert.equal(handoff.sourceActivity.pendingReceipts[0].requestId, 'p');
+});

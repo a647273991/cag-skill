@@ -1,1 +1,217 @@
-aW1wb3J0IHsgSG9zdENsaWVudCwgSG9zdEVycm9yIH0gZnJvbSAnLi9ob3N0LWNsaWVudC5qcyc7CmltcG9ydCB7IEFnZW50U2Vzc2lvbnMgfSBmcm9tICcuL2FnZW50LXNlc3Npb24uanMnOwppbXBvcnQgeyBidWlsZFByb2plY3RDb250ZXh0LCBmb3JtYXRQcm9qZWN0Q29udGV4dCB9IGZyb20gJy4vcHJvamVjdC1jb250ZXh0LmpzJzsKCmV4cG9ydCBmdW5jdGlvbiBhdHRhY2hBZ2VudFdvcmtiZW5jaCh1aSkgewogIGNvbnN0IHsgZGIsIGVzY2FwZTogZSwgYnV0dG9uOiBiLCBoaW50LCBib3gsIGNhcCwgc2hlZXQsIHRvYXN0IH0gPSB1aTsKICBjb25zdCBob3N0ID0gbmV3IEhvc3RDbGllbnQoeyB0cmFuc3BvcnQ6IGdsb2JhbFRoaXMuTWluaXNIb3N0IH0pOwogIGdsb2JhbFRoaXMubWluaXNIb3N0UmVjZWl2ZSA9IGZyYW1lID0+IGhvc3QucmVjZWl2ZShmcmFtZSk7CiAgbGV0IHN0YXR1cyA9IHsgY29ubmVjdGVkOiBmYWxzZSB9OwogIGNvbnN0IGVycm9ycyA9IG5ldyBNYXAoKTsKICBjb25zdCBkZWNpZGluZyA9IG5ldyBTZXQoKTsKICBjb25zdCByZXBhaW50ID0gKCkgPT4geyBpZiAoIXVpLmlzU2hlZXRPcGVuKCkpIHVpLnJlbmRlcigpOyB9OwogIGNvbnN0IHNlc3Npb25zID0gbmV3IEFnZW50U2Vzc2lvbnMoeyBob3N0LCBkYiwgcGVyc2lzdDogdWkucGVyc2lzdCwgb25DaGFuZ2U6IHJlcGFpbnQgfSk7CiAgY29uc3QgY3VycmVudCA9ICgpID0+IHVpLmxvY2F0aW9uKCk7CiAgY29uc3QgY2hhdEF0ID0gKCkgPT4gZGIuY2hhdHNbY3VycmVudCgpLmlkXTsKICBjb25zdCB2aWV3QXQgPSAoKSA9PiBzZXNzaW9ucy52aWV3cy5nZXQoY2hhdEF0KCk/LmVuZ2luZT8uc2Vzc2lvbklkKTsKICBjb25zdCByZXBvcnQgPSAoZXJyb3IsIGluZGV4ID0gY3VycmVudCgpLmlkKSA9PiB7CiAgICBjb25zdCBtZXNzYWdlID0gZXJyb3IgaW5zdGFuY2VvZiBIb3N0RXJyb3IgPyBlcnJvci5tZXNzYWdlIDogJ+acrOacuuS/neWtmOaIlueVjOmdouWkhOeQhuWksei0pe+8m+ivt+WFiOaguOWvue+8jOS4jeS8muiHquWKqOmHjeWPkeOAgic7CiAgICBlcnJvcnMuc2V0KGluZGV4LCBtZXNzYWdlKTsKICAgIHRvYXN0KG1lc3NhZ2UpOwogICAgcmVwYWludCgpOwogIH07CiAgY29uc3QgcnVuID0gZm4gPT4gUHJvbWlzZS5yZXNvbHZlKCkudGhlbihmbikuY2F0Y2goZXJyb3IgPT4gcmVwb3J0KGVycm9yKSk7CiAgaG9zdC5vblN0YXR1cyhuZXh0ID0+IHsKICAgIHN0YXR1cyA9IG5leHQ7CiAgICBzZXNzaW9ucy52aWV3cy5jbGVhcigpOwogICAgcmVwYWludCgpOwogICAgY29uc3QgeyBwYWdlLCBpZCB9ID0gY3VycmVudCgpOwogICAgaWYgKG5leHQuY29ubmVjdGVkICYmIHBhZ2UgPT09ICdjaGF0JyAmJiBkYi5jaGF0c1tpZF0/LmVuZ2luZSkgcnVuKCgpID0+IHNlc3Npb25zLndhdGNoKGlkKSk7CiAgfSk7CiAgY29uc3QgcmVxdWlyZUhvc3QgPSAoKSA9PiB7CiAgICBpZiAoIWhvc3QuYXZhaWxhYmxlKSB0aHJvdyBuZXcgSG9zdEVycm9yKCdob3N0LXVuYXZhaWxhYmxlJywgJ+W9k+WJjeWPquaYr+W8gOWPkeeVjOmdou+8jOeLrOeri+W6lOeUqOWuv+S4u+WwmuacquaOpeWFpe+8m+S4jeS8mueUn+aIkOWBh+WbnuWkjeOAgicpOwogIH07CgogIGFzeW5jIGZ1bmN0aW9uIHJlZnJlc2hTdGF0dXMoKSB7CiAgICByZXF1aXJlSG9zdCgpOwogICAgc3RhdHVzID0gYXdhaXQgaG9zdC5jYWxsKCdob3N0LnN0YXR1cycpOwogICAgcmVwYWludCgpOwogIH0KCiAgYXN5bmMgZnVuY3Rpb24gc2VuZCgpIHsKICAgIGNvbnN0IHsgaWQgfSA9IGN1cnJlbnQoKSwgY2hhdCA9IGRiLmNoYXRzW2lkXTsKICAgIGNvbnN0IGlucHV0ID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcignZm9vdGVyIGlucHV0Jyk7CiAgICBjb25zdCB0ZXh0ID0gaW5wdXQ/LnZhbHVlLnRyaW0oKTsKICAgIGlmICghdGV4dCkgcmV0dXJuOwogICAgdHJ5IHsKICAgICAgcmVxdWlyZUhvc3QoKTsKICAgICAgaWYgKGNoYXQuYSA+PSAwICYmIGRiLmFnZW50c1tjaGF0LmFdPy5tb2RlbCAmJiAhY2hhdC5lbmdpbmU/LnNlbGVjdGVkKSB7CiAgICAgICAgdGhyb3cgbmV3IEhvc3RFcnJvcignbW9kZWwtbm90LXNlbGVjdGVkJywgJ+atpCBBZ2VudCDmjIflrprkuobmqKHlnovvvIzor7flhYjlnKjigJzmnKzkvJror53mqKHlnovigJ3kuK3pgInmi6nnm67lvZXph4znmoTlrp7pmYXmqKHlnovjgIInKTsKICAgICAgfQogICAgICBjb25zdCBjb250ZXh0ID0gYnVpbGRQcm9qZWN0Q29udGV4dChkYiwgaWQpOwogICAgICBjb25zdCBzb3VyY2UgPSBjb250ZXh0LmhhbmRvZmY/LnNvdXJjZUFjdGl2aXR5OwogICAgICBpZiAoc291cmNlPy5sYXN0T2JzZXJ2ZWRSdW5uaW5nIHx8IHNvdXJjZT8ubGFzdE9ic2VydmVkUXVldWVkSW5wdXRzID4gMCB8fCBzb3VyY2U/LnBlbmRpbmdSZWNlaXB0cy5sZW5ndGgpIHsKICAgICAgICB0aHJvdyBuZXcgSG9zdEVycm9yKCdoYW5kb2ZmLXVuY29uZmlybWVkJywgJ+adpea6kOS7u+WKoeWwmuacquehruiupOe7k+adn++8jOivt+WFiOaguOWvueWOn+S8muivne+8jOmBv+WFjemHjeWkjeaJp+ihjOOAgicpOwogICAgICB9CiAgICAgIGF3YWl0IHNlc3Npb25zLnNlbmQoaWQsIHRleHQsIGZvcm1hdFByb2plY3RDb250ZXh0KGNvbnRleHQpKTsKICAgICAgdWkuY2xlYXJEcmFmdChpZCk7CiAgICAgIGVycm9ycy5kZWxldGUoaWQpOwogICAgICBpZiAoY2hhdC5uID09PSAn5paw5a+56K+dJykgY2hhdC5uID0gdGV4dC5zbGljZSgwLCAyMCk7CiAgICAgIGNoYXQub3JkZXIgPSBEYXRlLm5vdygpOwogICAgICB1aS5wZXJzaXN0KCk7CiAgICB9IGNhdGNoIChlcnJvcikgeyByZXBvcnQoZXJyb3IsIGlkKTsgfQogICAgcmVwYWludCgpOwogIH0KCiAgZnVuY3Rpb24gY29udmVyc2F0aW9uKCkgewogICAgY29uc3QgeyBpZCB9ID0gY3VycmVudCgpLCBjID0gY2hhdEF0KCksIGEgPSBkYi5hZ2VudHNbYy5hXSwgdmlldyA9IHZpZXdBdCgpOwogICAgY29uc3QgaXRlbXMgPSB2aWV3Py5pdGVtcyA/PyBjLmVuZ2luZT8uY2FjaGVkSXRlbXM7CiAgICBjb25zdCByb3dzID0gaXRlbXMgPyBpdGVtcy5tYXAoaXRlbSA9PiB7CiAgICAgIGNvbnN0IHRleHQgPSBpdGVtLmtpbmQgPT09ICd1c2VyJwogICAgICAgID8gYy5lbmdpbmUucmVxdWVzdHNbaXRlbS5yZXF1ZXN0SWRdPy5kaXNwbGF5VGV4dCA/PyBpdGVtLnRleHQgOiBpdGVtLnRleHQ7CiAgICAgIGlmIChpdGVtLmtpbmQgPT09ICd0b29sJykgcmV0dXJuIGJveChgPGRldGFpbHM+PHN1bW1hcnk+JHtlKGl0ZW0ubmFtZSl9IMK3ICR7ZShpdGVtLnN0YXR1cyl9PC9zdW1tYXJ5PmAKICAgICAgICArIGA8c21hbGw+6LCD55So5Y+C5pWwPC9zbWFsbD48cHJlIGNsYXNzPSJ0eHQiPiR7ZShpdGVtLmFyZ3VtZW50cyl9PC9wcmU+PHNtYWxsPuWuv+S4u+e7k+aenDwvc21hbGw+PHByZSBjbGFzcz0idHh0Ij4ke2UodGV4dCl9PC9wcmU+PC9kZXRhaWxzPmApOwogICAgICBpZiAoaXRlbS5raW5kID09PSAnbm90aWNlJykgcmV0dXJuIGhpbnQoZSh0ZXh0KSk7CiAgICAgIHJldHVybiBgPHAgY2xhc3M9InR4dCAke2l0ZW0ua2luZCA9PT0gJ3VzZXInID8gJ21pbmUnIDogJyd9Ij4ke2UodGV4dCl9PC9wPmAKICAgICAgICArIChpdGVtLnN0cmVhbWluZyA/IGhpbnQoJ+ato+WcqOeUn+aIkOKApicpIDogJycpOwogICAgfSkuam9pbignJykgOiBjLm1zZy5tYXAoKHRleHQsIGkpID0+IGA8cCBjbGFzcz0idHh0ICR7Yy5yb2xlcz8uW2ldID8gJycgOiAnbWluZSd9Ij4ke2UodGV4dCl9PC9wPmApLmpvaW4oJycpOwogICAgY29uc3QgZWNob2VkID0gbmV3IFNldCgoaXRlbXMgfHwgW10pLmZpbHRlcih4ID0+IHgua2luZCA9PT0gJ3VzZXInKS5tYXAoeCA9PiB4LnJlcXVlc3RJZCkpOwogICAgY29uc3QgcmVjZWlwdHMgPSBPYmplY3QudmFsdWVzKGMuZW5naW5lPy5yZXF1ZXN0cyB8fCB7fSkuZmlsdGVyKHIgPT4gIWVjaG9lZC5oYXMoci5yZXF1ZXN0SWQpICYmIHIuc3RhdHVzICE9PSAncmVqZWN0ZWQnKTsKICAgIGNvbnN0IGFwcHJvdmFscyA9ICh2aWV3Py5wZW5kaW5nQXBwcm92YWxzIHx8IFtdKS5tYXAociA9PiBib3goCiAgICAgIGA8Yj4ke2Uoci50b29sTmFtZSl9PC9iPjxwIGNsYXNzPSJ0eHQiPiR7ZShyLnJlYXNvbil9PC9wPmAKICAgICAgKyAodmlldy5yZWFkeSAmJiAhZGVjaWRpbmcuaGFzKHIuZXZlbnRJZCkKICAgICAgICA/IGNhcChiKGBhcHByb3ZlOiR7ZW5jb2RlVVJJQ29tcG9uZW50KHIuZXZlbnRJZCl9YCwgJ+S7heWFgeiuuOi/meS4gOasoScsICdvaycpLCBiKGBkZW55OiR7ZW5jb2RlVVJJQ29tcG9uZW50KHIuZXZlbnRJZCl9YCwgJ+aLkue7nScpKQogICAgICAgIDogaGludCgn562J5b6F5a6/5Li756Gu6K6k5oiW6YeN5paw5ZCM5q2l77yb5LiN6Ieq5Yqo5o6I5p2D44CCJykpKSkuam9pbignJyk7CiAgICBjb25zdCBxdWVzdGlvbnMgPSAodmlldz8ucGVuZGluZ1F1ZXN0aW9ucyB8fCBbXSkubWFwKHIgPT4KICAgICAgYm94KGhpbnQoZShyLnF1ZXN0aW9ucy5tYXAocSA9PiBxLnF1ZXN0aW9uKS5qb2luKCfvvJsnKSkpCiAgICAgICAgKyBiKGBxdWVzdGlvbjoke2VuY29kZVVSSUNvbXBvbmVudChyLmV2ZW50SWQpfWAsICflm57nrZTpl67popgnKSkpLmpvaW4oJycpOwogICAgcmV0dXJuIGNhcChiKCdzd2l0Y2gnLCBlKGE/Lm5hbWUgfHwgJ+mAieaLqSBBZ2VudCcpICsgJyDLhScpLCBiKCdjb250ZXh0JywgJ+WvueivneeuoeeQhicpKQogICAgICArIChjLnAgPj0gMCA/IHVpLmxpbmUoYHByb2plY3Q6JHtjLnB9YCwgJ2ZvbGRlcicsIGRiLnByb2plY3RzW2MucF0/Lm5hbWUgfHwgJ+mhueebricpIDogJycpCiAgICAgICsgaGludChob3N0LmF2YWlsYWJsZSA/ICflr7nor53kuI7lt6Xlhbfnu5PmnpznlLEgRFNIIOW8leaTjuS/neWtmO+8m+WFs+iBlOi1hOaWmeS8muWPkee7meS9oOmFjee9rueahOaooeWei+OAgicgOiAn5byA5Y+R55WM6Z2iIMK3IOWwmuacquaOpeWFpeWuv+S4u++8jOS4jeWPr+aJp+ihjCBBZ2VudCDku7vliqHjgIInKQogICAgICArIChjLmZyb20gIT0gbnVsbCA/IHVpLmxpbmUoYGNoYXQ6JHtjLmZyb219YCwgJ2JhY2snLCBg57ut5o6l6IeqICR7ZGIuY2hhdHNbYy5mcm9tXT8ubiB8fCAn5Y6f5Lya6K+dJ31gKSA6ICcnKQogICAgICArIHJvd3MgKyByZWNlaXB0cy5tYXAociA9PiBgPHAgY2xhc3M9InR4dCBtaW5lIj4ke2Uoci5kaXNwbGF5VGV4dCl9PC9wPmAgKyBoaW50KAogICAgICAgIHIuc3RhdHVzID09PSAndW5rbm93bicgPyAn5Y+R6YCB57uT5p6c5b6F5qC45a+577yM5pyq6YeN5Y+R44CCJyA6IHIuc3RhdHVzID09PSAnYWNjZXB0ZWQnID8gJ+W3sui/m+WFpeW8leaTjumYn+WIl+OAgicgOiAn5q2j5Zyo5o+Q5Lqk4oCmJykpLmpvaW4oJycpCiAgICAgICsgYXBwcm92YWxzICsgcXVlc3Rpb25zCiAgICAgICsgKHZpZXc/LnJ1bm5pbmcgPyBjYXAoaGludCgnQWdlbnQg5q2j5Zyo5bel5L2cJyksIGIoJ2VuZ2luZS1zdG9wJywgJ+WBnOatoicpKSA6ICcnKQogICAgICArIChjLmVuZ2luZSAmJiAhdmlldz8ucmVhZHkgPyBoaW50KCflvZPliY3mmL7npLrmnKzlnLDnvJPlrZjvvJvor7fmoLjlr7nkvJror53lkI7lho3mk43kvZzjgIInKSA6ICcnKQogICAgICArIChjLmVuZ2luZT8uaGFzTW9yZUhpc3RvcnkgPyBoaW50KCfov5jmnInmm7Tml6nnmoTlvJXmk47ljoblj7LvvIzlvZPliY3lj6rmmK/lt7Lor7vlj5bnqpflj6PvvJvmnKrliKDpmaTljp/lp4vmoaPmoYjjgIInKSArIGIoJ2VuZ2luZS1oaXN0b3J5JywgJ+ivu+WPluabtOaXqeWOn+aWhycpIDogJycpCiAgICAgICsgKGVycm9ycy5oYXMoaWQpID8gaGludChlKGVycm9ycy5nZXQoaWQpKSkgOiAnJykKICAgICAgKyAoYy5lbmdpbmUgPyBiKCdlbmdpbmUtY2hlY2snLCAn5qC45a+55Lya6K+dJykgOiAnJyk7CiAgfQoKICBmdW5jdGlvbiBjb250ZXh0KCkgewogICAgc2hlZXQoJ+WvueivneeuoeeQhicsIGhpbnQoJ+mVv+acn+WOhuWPsueUseW8leaTjuS/neeVmeOAgue7reaOpeWPquaQuuW4puWFgeiuuOWFseS6q+eahOmhueebrueKtuaAgeWSjOaYvuW8j+adpea6kOWOn+aWh++8m+WwmuacquWunueOsOivreS5ieajgOe0ouaIluiHquWKqOWOi+e8qeOAgicpCiAgICAgICsgdWkubGluZSgnZm9yd2FyZCcsICduZXcnLCAn57ut5o6l5paw5a+56K+dJykgKyB1aS5saW5lKCdyZW5hbWUnLCAnZWRpdCcsICfph43lkb3lkI0nKQogICAgICArIHVpLmxpbmUoJ2NvbnRleHQtcHJldmlldycsICdub3RlJywgJ+afpeeci+WwhuWPkemAgeeahOWFs+iBlOi1hOaWmScpCiAgICAgICsgdWkubGluZSgnZW5naW5lLW1vZGVsJywgJ2JvdCcsICfmnKzkvJror53mqKHlnosnLCBjaGF0QXQoKS5lbmdpbmU/LnNlbGVjdGVkPy5tb2RlbCB8fCAn5L2/55So5byV5pOO6buY6K6kJykKICAgICAgKyB1aS5saW5lKCdlbmdpbmUtY2hlY2snLCAnc2VhcmNoJywgJ+aguOWvueS8muivneWbnuaJpycpICsgdWkubGluZSgnY29uZmlnJywgJ3ByZWZzJywgJ+aooeWei+a4oOmBk+iuvue9ricpKTsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIG1vZGVscygpIHsKICAgIHJlcXVpcmVIb3N0KCk7CiAgICBjb25zdCBjYXRhbG9nID0gYXdhaXQgaG9zdC5jYWxsKCdtb2RlbHMubGlzdCcpOwogICAgY29uc3QgbGlzdCA9IGNhdGFsb2cubW9kZWxzIHx8IFtdOwogICAgc2hlZXQoJ+mAieaLqeacrOS8muivneaooeWeiycsIGhpbnQoJ+ebruW9leadpeiHquW9k+WJjeW8leaTju+8m+atpOWkhOS4jeivu+WPluaIluWhq+WGmeWvhumSpeOAgicpCiAgICAgICsgKGxpc3QubGVuZ3RoID8gbGlzdC5tYXAoKG0sIGkpID0+IHVpLmxpbmUoYHBpY2stbW9kZWw6JHtpfWAsICdib3QnLCBtLm5hbWUsIGAke20ucHJvdmlkZXJ9IMK3ICR7bS5tb2RlbH1gKSkuam9pbignJykgOiBoaW50KCfmsqHmnInlj6/nlKjmqKHlnovvvIzor7flhYjphY3nva7muKDpgZPjgIInKSkpOwogICAgbW9kZWxDaG9pY2VzID0gbGlzdDsKICB9CiAgbGV0IG1vZGVsQ2hvaWNlcyA9IFtdOwoKICBmdW5jdGlvbiBzaG93UXVlc3Rpb24oZXZlbnRJZCkgewogICAgY29uc3QgcmVxdWVzdCA9IHZpZXdBdCgpPy5wZW5kaW5nUXVlc3Rpb25zPy5maW5kKHIgPT4gci5ldmVudElkID09PSBldmVudElkKTsKICAgIGlmICghcmVxdWVzdCB8fCAhdmlld0F0KCk/LnJlYWR5KSB0aHJvdyBuZXcgSG9zdEVycm9yKCdub3QtcGVuZGluZycsICfpl67popjlt7LmkqTlm57miJbkvJror53mnKrlkIzmraXvvIzor7flhYjmoLjlr7njgIInKTsKICAgIGNvbnN0IG9wdGlvbnMgPSByZXF1ZXN0LnF1ZXN0aW9ucy5tYXAoKHEsIGkpID0+IGA8ZmllbGRzZXQ+PGxlZ2VuZD4ke2UocS5xdWVzdGlvbil9PC9sZWdlbmQ+YAogICAgICArIHEub3B0aW9ucy5tYXAoKG8sIGopID0+IGA8bGFiZWw+PGlucHV0IHR5cGU9IiR7cS5tdWx0aVNlbGVjdCA/ICdjaGVja2JveCcgOiAncmFkaW8nfSIgbmFtZT0iYW5zd2VyLSR7aX0iIHZhbHVlPSIke2p9Ij4ke2Uoby5sYWJlbCl9PHNtYWxsPiR7ZShvLmRlc2NyaXB0aW9uIHx8ICcnKX08L3NtYWxsPjwvbGFiZWw+YCkuam9pbignJykKICAgICAgKyBgPGxhYmVsPuihpeWFhe+8iOS4jeimgeWhq+WGmeWvhumSpeOAgeWvhueggeaIlumqjOivgeegge+8iTx0ZXh0YXJlYSBuYW1lPSJjdXN0b20tJHtpfSI+PC90ZXh0YXJlYT48L2xhYmVsPjwvZmllbGRzZXQ+YCkuam9pbignJyk7CiAgICBzaGVldCgnQWdlbnQg5ZCR5L2g5o+Q6ZeuJywgYDxmb3JtIGlkPSJhZ2VudC1xdWVzdGlvbiI+JHtvcHRpb25zfTxidXR0b24gdHlwZT0ic3VibWl0IiBjbGFzcz0ib2sgd2lkZSI+5o+Q5Lqk5Zue562UPC9idXR0b24+PC9mb3JtPmAKICAgICAgKyBiKGByZWplY3QtcXVlc3Rpb246JHtlbmNvZGVVUklDb21wb25lbnQoZXZlbnRJZCl9YCwgJ+aLkue7neWbnuetlCcpKTsKICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJyNhZ2VudC1xdWVzdGlvbicpLm9uc3VibWl0ID0gZXZlbnQgPT4gewogICAgICBldmVudC5wcmV2ZW50RGVmYXVsdCgpOwogICAgICBjb25zdCBkYXRhID0gbmV3IEZvcm1EYXRhKGV2ZW50LnRhcmdldCk7CiAgICAgIGNvbnN0IGFuc3dlcnMgPSByZXF1ZXN0LnF1ZXN0aW9ucy5tYXAoKHEsIGkpID0+ICh7IGlkOiBxLmlkLAogICAgICAgIHNlbGVjdGVkOiBkYXRhLmdldEFsbChgYW5zd2VyLSR7aX1gKS5tYXAobiA9PiBxLm9wdGlvbnNbTnVtYmVyKG4pXS5sYWJlbCksIGN1c3RvbTogU3RyaW5nKGRhdGEuZ2V0KGBjdXN0b20tJHtpfWApIHx8ICcnKSB9KSk7CiAgICAgIHJ1bigoKSA9PiBkZWNpZGUoJ3F1ZXN0aW9uLnJlc3BvbmQnLCBldmVudElkLCB7IGFuc3dlcnMgfSkpOwogICAgfTsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIGRlY2lkZShtZXRob2QsIGV2ZW50SWQsIGV4dHJhKSB7CiAgICBpZiAoZGVjaWRpbmcuaGFzKGV2ZW50SWQpKSB0aHJvdyBuZXcgSG9zdEVycm9yKCdkZWNpc2lvbi1wZW5kaW5nJywgJ+atpOWGs+WumuW3suaPkOS6pO+8jOetieW+heWuv+S4u+aguOWvue+8jOS4jeS8mumHjeWkjeWPkemAgeOAgicsICd1bmtub3duJyk7CiAgICBjb25zdCBzZXNzaW9uSWQgPSBjaGF0QXQoKT8uZW5naW5lPy5zZXNzaW9uSWQ7CiAgICBpZiAoIXZpZXdBdCgpPy5yZWFkeSkgdGhyb3cgbmV3IEhvc3RFcnJvcignbm90LXJlYWR5JywgJ+S8muivneWwmuacquWQjOatpe+8jOivt+WFiOaguOWvueOAgicpOwogICAgZGVjaWRpbmcuYWRkKGV2ZW50SWQpOwogICAgdWkuY2xvc2VTaGVldCgpOwogICAgcmVwYWludCgpOwogICAgdHJ5IHsgYXdhaXQgaG9zdC5jYWxsKG1ldGhvZCwgeyBzZXNzaW9uSWQsIGV2ZW50SWQsIC4uLmV4dHJhIH0pOyB9CiAgICBjYXRjaCAoZXJyb3IpIHsKICAgICAgaWYgKGVycm9yLm91dGNvbWUgIT09ICd1bmtub3duJykgZGVjaWRpbmcuZGVsZXRlKGV2ZW50SWQpOwogICAgICB0aHJvdyBlcnJvcjsKICAgIH0KICAgIC8vIFBlbmRpbmcgVUkgaXMgcmVtb3ZlZCBvbmx5IGJ5IGhvc3QgZXZlbnRzLCBub3QgYnkgYW4gb3B0aW1pc3RpYyBjbGljay4KICB9CgogIGZ1bmN0aW9uIGhhbmRsZUFjdGlvbihhY3Rpb24sIGZhbGxiYWNrKSB7CiAgICBjb25zdCBjb2xvbiA9IGFjdGlvbi5pbmRleE9mKCc6Jyk7CiAgICBjb25zdCBrID0gY29sb24gPCAwID8gYWN0aW9uIDogYWN0aW9uLnNsaWNlKDAsIGNvbG9uKSwgdmFsdWUgPSBhY3Rpb24uc2xpY2UoY29sb24gKyAxKTsKICAgIGlmIChrID09PSAnc2VuZCcpIHJldHVybiBzZW5kKCk7CiAgICBpZiAoayA9PT0gJ2NvbnRleHQnKSByZXR1cm4gY29udGV4dCgpOwogICAgaWYgKGsgPT09ICd1c2UnICYmIGNoYXRBdCgpPy5lbmdpbmUgJiYgTnVtYmVyKHZhbHVlKSAhPT0gY2hhdEF0KCkuZW5naW5lLmFnZW50SW5kZXgpIHsKICAgICAgcmV0dXJuIHRvYXN0KCflt7LmnInlvJXmk47ljoblj7LnmoTkvJror53kuI3og73nm7TmjqXmjaIgQWdlbnTvvJvor7fmlrDlu7rlr7nor53vvIzpgb/lhY3mt7flhaXnp4HkurrkuIrkuIvmlofjgIInKTsKICAgIH0KICAgIGlmIChrID09PSAnam9pbicgJiYgZGIuY2hhdHNbTnVtYmVyKHZhbHVlKV0/LmVuZ2luZQogICAgICAgICYmIGRiLmNoYXRzW051bWJlcih2YWx1ZSldLmVuZ2luZS5wcm9qZWN0SW5kZXggIT09IGN1cnJlbnQoKS5pZCkgewogICAgICByZXR1cm4gdG9hc3QoJ+W3suacieW8leaTjuWOhuWPsueahOS8muivneS4jeiDveebtOaOpeenu+WIsOWFtuS7lumhueebru+8m+ivt+aWsOW7uuWvueW6lOmhueebruWvueivneOAgicpOwogICAgfQogICAgaWYgKGsgPT09ICdmb3J3YXJkJyB8fCBrID09PSAncmVzdW1lJykgewogICAgICBjb25zdCBzb3VyY2UgPSBrID09PSAnZm9yd2FyZCcgPyBjaGF0QXQoKSA6IGRiLmNoYXRzLmZpbHRlcihjID0+IGMucCA9PT0gTnVtYmVyKHZhbHVlKSkKICAgICAgICAuc29ydCgoYSwgYikgPT4gYi5vcmRlciAtIGEub3JkZXIpWzBdOwogICAgICBpZiAoc291cmNlPy5lbmdpbmU/Lmxhc3RSdW5uaW5nIHx8IHNvdXJjZT8uZW5naW5lPy5sYXN0UXVldWVkSW5wdXRzID4gMCB8fCBPYmplY3QudmFsdWVzKHNvdXJjZT8uZW5naW5lPy5yZXF1ZXN0cyB8fCB7fSkKICAgICAgICAuc29tZShyID0+IFsnc2VuZGluZycsICd1bmtub3duJ10uaW5jbHVkZXMoci5zdGF0dXMpIHx8IChyLnN0YXR1cyA9PT0gJ2FjY2VwdGVkJyAmJiAhci5zZXR0bGVkKSkpIHsKICAgICAgICByZXR1cm4gdG9hc3QoJ+adpea6kOS7u+WKoeWwmuacquehruiupOe7k+adn++8jOivt+WFiOaJk+W8gOWOn+S8muivneaguOWvue+8jOmBv+WFjeaWsOS8muivnemHjeWkjeaJp+ihjOOAgicpOwogICAgICB9CiAgICB9CiAgICBpZiAoayA9PT0gJ2NvbmZpZycpIHJldHVybiBydW4oYXN5bmMgKCkgPT4geyByZXF1aXJlSG9zdCgpOyBhd2FpdCBob3N0LmNhbGwoJ2hvc3QuY29uZmlndXJlJyk7IH0pOwogICAgaWYgKGsgPT09ICdjb250ZXh0LXByZXZpZXcnKSByZXR1cm4gc2hlZXQoJ+WFs+iBlOi1hOaWmemihOiniCcsIGA8cHJlIGNsYXNzPSJ0eHQiPiR7ZShmb3JtYXRQcm9qZWN0Q29udGV4dChidWlsZFByb2plY3RDb250ZXh0KGRiLCBjdXJyZW50KCkuaWQpKSl9PC9wcmU+YCk7CiAgICBpZiAoayA9PT0gJ2VuZ2luZS1tb2RlbCcpIHJldHVybiBydW4obW9kZWxzKTsKICAgIGlmIChrID09PSAnZW5naW5lLWhpc3RvcnknKSByZXR1cm4gcnVuKGFzeW5jICgpID0+IHsKICAgICAgcmVxdWlyZUhvc3QoKTsKICAgICAgY29uc3QgaW5kZXggPSBjdXJyZW50KCkuaWQ7CiAgICAgIGF3YWl0IHNlc3Npb25zLmVuc3VyZShpbmRleCk7CiAgICAgIGF3YWl0IGhvc3QuY2FsbCgnc2Vzc2lvbi5oaXN0b3J5JywgeyBzZXNzaW9uSWQ6IGRiLmNoYXRzW2luZGV4XS5lbmdpbmUuc2Vzc2lvbklkIH0pOwogICAgICB0b2FzdCgn5bey5ZCI5bm26K+75Y+W5Yiw55qE5pu05pep5Y6f5paH77yb5pyq6LCD55So5qih5Z6L44CCJyk7CiAgICB9KTsKICAgIGlmIChrID09PSAncGljay1tb2RlbCcpIHJldHVybiBydW4oYXN5bmMgKCkgPT4gewogICAgICBjb25zdCBpbmRleCA9IGN1cnJlbnQoKS5pZCwgY2hvaWNlID0gbW9kZWxDaG9pY2VzW051bWJlcih2YWx1ZSldOwogICAgICBpZiAoIWNob2ljZSkgdGhyb3cgbmV3IEhvc3RFcnJvcignbWlzc2luZy1tb2RlbCcsICfor7fph43mlrDor7vlj5bmqKHlnovnm67lvZXjgIInKTsKICAgICAgdWkuY2xvc2VTaGVldCgpOwogICAgICBhd2FpdCBzZXNzaW9ucy5lbnN1cmUoaW5kZXgpOwogICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBob3N0LmNhbGwoJ21vZGVsLnNldCcsIHsgc2Vzc2lvbklkOiBkYi5jaGF0c1tpbmRleF0uZW5naW5lLnNlc3Npb25JZCwKICAgICAgICBwcm92aWRlcjogY2hvaWNlLnByb3ZpZGVyLCBtb2RlbDogY2hvaWNlLm1vZGVsLCAuLi4oY2hvaWNlLmRlZmF1bHRFZmZvcnQgPyB7IHJlYXNvbmluZ0VmZm9ydDogY2hvaWNlLmRlZmF1bHRFZmZvcnQgfSA6IHt9KSB9KTsKICAgICAgZGIuY2hhdHNbaW5kZXhdLmVuZ2luZS5zZWxlY3RlZCA9IHJlc3VsdC5zZWxlY3RlZDsKICAgICAgdWkucGVyc2lzdCgpOwogICAgICBpZiAocmVzdWx0LmRlZmF1bHRTYXZlICYmIHJlc3VsdC5kZWZhdWx0U2F2ZS5zdGF0dXMgIT09ICdzYXZlZCcpIHRvYXN0KCfmnKzkvJror53lt7LliIfmjaLvvJvpu5jorqTmqKHlnovmnKrnoa7orqTkv53lrZjjgIInKTsKICAgICAgcmVwYWludCgpOwogICAgfSk7CiAgICBpZiAoayA9PT0gJ2VuZ2luZS1jaGVjaycgfHwgayA9PT0gJ3JldHJ5JykgcmV0dXJuIHJ1bihhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IGluZGV4ID0gY3VycmVudCgpLmlkOwogICAgICByZXF1aXJlSG9zdCgpOwogICAgICBpZiAoIWRiLmNoYXRzW2luZGV4XT8uZW5naW5lKSB7IGF3YWl0IHJlZnJlc2hTdGF0dXMoKTsgcmV0dXJuOyB9CiAgICAgIGF3YWl0IHNlc3Npb25zLndhdGNoKGluZGV4KTsKICAgICAgZXJyb3JzLmRlbGV0ZShpbmRleCk7CiAgICAgIHRvYXN0KCflt7Lor7vlj5blrr/kuLvnirbmgIHvvJvmnKrph43mlrDlj5HpgIHmtojmga/jgIInKTsKICAgICAgcmVwYWludCgpOwogICAgfSk7CiAgICBpZiAoayA9PT0gJ2VuZ2luZS1zdG9wJykgcmV0dXJuIHJ1bihhc3luYyAoKSA9PiB7IGF3YWl0IHNlc3Npb25zLmNhbmNlbChjdXJyZW50KCkuaWQpOyB0b2FzdCgn5bey5o+Q5Lqk5YGc5q2i6K+35rGC77yM562J5b6F5byV5pOO54q25oCB56Gu6K6k44CCJyk7IH0pOwogICAgaWYgKGsgPT09ICdhcHByb3ZlJyB8fCBrID09PSAnZGVueScpIHJldHVybiBydW4oKCkgPT4gZGVjaWRlKCdhcHByb3ZhbC5yZXNwb25kJywgZGVjb2RlVVJJQ29tcG9uZW50KHZhbHVlKSwgeyBkZWNpc2lvbjogayA9PT0gJ2FwcHJvdmUnID8gJ2FwcHJvdmUtb25jZScgOiAnZGVueScgfSkpOwogICAgaWYgKGsgPT09ICdxdWVzdGlvbicpIHJldHVybiBydW4oKCkgPT4gc2hvd1F1ZXN0aW9uKGRlY29kZVVSSUNvbXBvbmVudCh2YWx1ZSkpKTsKICAgIGlmIChrID09PSAncmVqZWN0LXF1ZXN0aW9uJykgcmV0dXJuIHJ1bigoKSA9PiBkZWNpZGUoJ3F1ZXN0aW9uLnJlc3BvbmQnLCBkZWNvZGVVUklDb21wb25lbnQodmFsdWUpLCB7IHJlamVjdDogdHJ1ZSB9KSk7CiAgICByZXR1cm4gZmFsbGJhY2soYWN0aW9uKTsKICB9CgogIGZ1bmN0aW9uIG9wZW5lZENoYXQoKSB7CiAgICBjb25zdCB7IHBhZ2UsIGlkIH0gPSBjdXJyZW50KCk7CiAgICBpZiAocGFnZSA9PT0gJ2NoYXQnICYmIGRiLmNoYXRzW2lkXT8uZW5naW5lICYmIGhvc3QuYXZhaWxhYmxlKSBydW4oKCkgPT4gc2Vzc2lvbnMud2F0Y2goaWQpKTsKICB9CiAgaWYgKGhvc3QuYXZhaWxhYmxlKSBydW4ocmVmcmVzaFN0YXR1cyk7CiAgcmV0dXJuIHsgc2VuZCwgY29udmVyc2F0aW9uLCBjb250ZXh0LCBoYW5kbGVBY3Rpb24sIG9wZW5lZENoYXQsCiAgICBtb2RlbExhYmVsOiAoKSA9PiBzdGF0dXMuY29ubmVjdGVkID8gJ0RTSCDlvJXmk44nIDogJycsIHNlc3Npb25zLCBob3N0IH07Cn0K
+import { HostClient, HostError } from './host-client.js';
+import { AgentSessions } from './agent-session.js';
+import { buildProjectContext, formatProjectContext } from './project-context.js';
+
+export function attachAgentWorkbench(ui) {
+  const { db, escape: e, button: b, hint, box, cap, sheet, toast } = ui;
+  const host = new HostClient({ transport: globalThis.MinisHost });
+  globalThis.minisHostReceive = frame => host.receive(frame);
+  let status = { connected: false };
+  const errors = new Map();
+  const deciding = new Set();
+  const repaint = () => { if (!ui.isSheetOpen()) ui.render(); };
+  const sessions = new AgentSessions({ host, db, persist: ui.persist, onChange: repaint });
+  const current = () => ui.location();
+  const chatAt = () => db.chats[current().id];
+  const viewAt = () => sessions.views.get(chatAt()?.engine?.sessionId);
+  const report = (error, index = current().id) => {
+    const message = error instanceof HostError ? error.message : '本机保存或界面处理失败；请先核对，不会自动重发。';
+    errors.set(index, message);
+    toast(message);
+    repaint();
+  };
+  const run = fn => Promise.resolve().then(fn).catch(error => report(error));
+  host.onStatus(next => {
+    status = next;
+    sessions.views.clear();
+    repaint();
+    const { page, id } = current();
+    if (next.connected && page === 'chat' && db.chats[id]?.engine) run(() => sessions.watch(id));
+  });
+  const requireHost = () => {
+    if (!host.available) throw new HostError('host-unavailable', '当前只是开发界面，独立应用宿主尚未接入；不会生成假回复。');
+  };
+
+  async function refreshStatus() {
+    requireHost();
+    status = await host.call('host.status');
+    repaint();
+  }
+
+  async function send() {
+    const { id } = current(), chat = db.chats[id];
+    const input = document.querySelector('footer input');
+    const text = input?.value.trim();
+    if (!text) return;
+    try {
+      requireHost();
+      if (chat.a >= 0 && db.agents[chat.a]?.model && !chat.engine?.selected) {
+        throw new HostError('model-not-selected', '此 Agent 指定了模型，请先在“本会话模型”中选择目录里的实际模型。');
+      }
+      const context = buildProjectContext(db, id);
+      const source = context.handoff?.sourceActivity;
+      if (source?.lastObservedRunning || source?.lastObservedQueuedInputs > 0 || source?.pendingReceipts.length) {
+        throw new HostError('handoff-unconfirmed', '来源任务尚未确认结束，请先核对原会话，避免重复执行。');
+      }
+      await sessions.send(id, text, formatProjectContext(context));
+      ui.clearDraft(id);
+      errors.delete(id);
+      if (chat.n === '新对话') chat.n = text.slice(0, 20);
+      chat.order = Date.now();
+      ui.persist();
+    } catch (error) { report(error, id); }
+    repaint();
+  }
+
+  function conversation() {
+    const { id } = current(), c = chatAt(), a = db.agents[c.a], view = viewAt();
+    const items = view?.items ?? c.engine?.cachedItems;
+    const rows = items ? items.map(item => {
+      const text = item.kind === 'user'
+        ? c.engine.requests[item.requestId]?.displayText ?? item.text : item.text;
+      if (item.kind === 'tool') return box(`<details><summary>${e(item.name)} · ${e(item.status)}</summary>`
+        + `<small>调用参数</small><pre class="txt">${e(item.arguments)}</pre><small>宿主结果</small><pre class="txt">${e(text)}</pre></details>`);
+      if (item.kind === 'notice') return hint(e(text));
+      return `<p class="txt ${item.kind === 'user' ? 'mine' : ''}">${e(text)}</p>`
+        + (item.streaming ? hint('正在生成…') : '');
+    }).join('') : c.msg.map((text, i) => `<p class="txt ${c.roles?.[i] ? '' : 'mine'}">${e(text)}</p>`).join('');
+    const echoed = new Set((items || []).filter(x => x.kind === 'user').map(x => x.requestId));
+    const receipts = Object.values(c.engine?.requests || {}).filter(r => !echoed.has(r.requestId) && r.status !== 'rejected');
+    const approvals = (view?.pendingApprovals || []).map(r => box(
+      `<b>${e(r.toolName)}</b><p class="txt">${e(r.reason)}</p>`
+      + (view.ready && !deciding.has(r.eventId)
+        ? cap(b(`approve:${encodeURIComponent(r.eventId)}`, '仅允许这一次', 'ok'), b(`deny:${encodeURIComponent(r.eventId)}`, '拒绝'))
+        : hint('等待宿主确认或重新同步；不自动授权。')))).join('');
+    const questions = (view?.pendingQuestions || []).map(r =>
+      box(hint(e(r.questions.map(q => q.question).join('；')))
+        + b(`question:${encodeURIComponent(r.eventId)}`, '回答问题'))).join('');
+    return cap(b('switch', e(a?.name || '选择 Agent') + ' ˅'), b('context', '对话管理'))
+      + (c.p >= 0 ? ui.line(`project:${c.p}`, 'folder', db.projects[c.p]?.name || '项目') : '')
+      + hint(host.available ? '对话与工具结果由 DSH 引擎保存；关联资料会发给你配置的模型。' : '开发界面 · 尚未接入宿主，不可执行 Agent 任务。')
+      + (c.from != null ? ui.line(`chat:${c.from}`, 'back', `续接自 ${db.chats[c.from]?.n || '原会话'}`) : '')
+      + rows + receipts.map(r => `<p class="txt mine">${e(r.displayText)}</p>` + hint(
+        r.status === 'unknown' ? '发送结果待核对，未重发。' : r.status === 'accepted' ? '已进入引擎队列。' : '正在提交…')).join('')
+      + approvals + questions
+      + (view?.running ? cap(hint('Agent 正在工作'), b('engine-stop', '停止')) : '')
+      + (c.engine && !view?.ready ? hint('当前显示本地缓存；请核对会话后再操作。') : '')
+      + (c.engine?.hasMoreHistory ? hint('还有更早的引擎历史，当前只是已读取窗口；未删除原始档案。') + b('engine-history', '读取更早原文') : '')
+      + (errors.has(id) ? hint(e(errors.get(id))) : '')
+      + (c.engine ? b('engine-check', '核对会话') : '');
+  }
+
+  function context() {
+    sheet('对话管理', hint('长期历史由引擎保留。续接只携带允许共享的项目状态和显式来源原文；尚未实现语义检索或自动压缩。')
+      + ui.line('forward', 'new', '续接新对话') + ui.line('rename', 'edit', '重命名')
+      + ui.line('context-preview', 'note', '查看将发送的关联资料')
+      + ui.line('engine-model', 'bot', '本会话模型', chatAt().engine?.selected?.model || '使用引擎默认')
+      + ui.line('engine-check', 'search', '核对会话回执') + ui.line('config', 'prefs', '模型渠道设置'));
+  }
+
+  async function models() {
+    requireHost();
+    const catalog = await host.call('models.list');
+    const list = catalog.models || [];
+    sheet('选择本会话模型', hint('目录来自当前引擎；此处不读取或填写密钥。')
+      + (list.length ? list.map((m, i) => ui.line(`pick-model:${i}`, 'bot', m.name, `${m.provider} · ${m.model}`)).join('') : hint('没有可用模型，请先配置渠道。')));
+    modelChoices = list;
+  }
+  let modelChoices = [];
+
+  function showQuestion(eventId) {
+    const request = viewAt()?.pendingQuestions?.find(r => r.eventId === eventId);
+    if (!request || !viewAt()?.ready) throw new HostError('not-pending', '问题已撤回或会话未同步，请先核对。');
+    const options = request.questions.map((q, i) => `<fieldset><legend>${e(q.question)}</legend>`
+      + q.options.map((o, j) => `<label><input type="${q.multiSelect ? 'checkbox' : 'radio'}" name="answer-${i}" value="${j}">${e(o.label)}<small>${e(o.description || '')}</small></label>`).join('')
+      + `<label>补充（不要填写密钥、密码或验证码）<textarea name="custom-${i}"></textarea></label></fieldset>`).join('');
+    sheet('Agent 向你提问', `<form id="agent-question">${options}<button type="submit" class="ok wide">提交回答</button></form>`
+      + b(`reject-question:${encodeURIComponent(eventId)}`, '拒绝回答'));
+    document.querySelector('#agent-question').onsubmit = event => {
+      event.preventDefault();
+      const data = new FormData(event.target);
+      const answers = request.questions.map((q, i) => ({ id: q.id,
+        selected: data.getAll(`answer-${i}`).map(n => q.options[Number(n)].label), custom: String(data.get(`custom-${i}`) || '') }));
+      run(() => decide('question.respond', eventId, { answers }));
+    };
+  }
+
+  async function decide(method, eventId, extra) {
+    if (deciding.has(eventId)) throw new HostError('decision-pending', '此决定已提交，等待宿主核对，不会重复发送。', 'unknown');
+    const sessionId = chatAt()?.engine?.sessionId;
+    if (!viewAt()?.ready) throw new HostError('not-ready', '会话尚未同步，请先核对。');
+    deciding.add(eventId);
+    ui.closeSheet();
+    repaint();
+    try { await host.call(method, { sessionId, eventId, ...extra }); }
+    catch (error) {
+      if (error.outcome !== 'unknown') deciding.delete(eventId);
+      throw error;
+    }
+    // Pending UI is removed only by host events, not by an optimistic click.
+  }
+
+  function handleAction(action, fallback) {
+    const colon = action.indexOf(':');
+    const k = colon < 0 ? action : action.slice(0, colon), value = action.slice(colon + 1);
+    if (k === 'send') return send();
+    if (k === 'context') return context();
+    if (k === 'use' && chatAt()?.engine && Number(value) !== chatAt().engine.agentIndex) {
+      return toast('已有引擎历史的会话不能直接换 Agent；请新建对话，避免混入私人上下文。');
+    }
+    if (k === 'join' && db.chats[Number(value)]?.engine
+        && db.chats[Number(value)].engine.projectIndex !== current().id) {
+      return toast('已有引擎历史的会话不能直接移到其他项目；请新建对应项目对话。');
+    }
+    if (k === 'forward' || k === 'resume') {
+      const source = k === 'forward' ? chatAt() : db.chats.filter(c => c.p === Number(value))
+        .sort((a, b) => b.order - a.order)[0];
+      if (source?.engine?.lastRunning || source?.engine?.lastQueuedInputs > 0 || Object.values(source?.engine?.requests || {})
+        .some(r => ['sending', 'unknown'].includes(r.status) || (r.status === 'accepted' && !r.settled))) {
+        return toast('来源任务尚未确认结束，请先打开原会话核对，避免新会话重复执行。');
+      }
+    }
+    if (k === 'config') return run(async () => { requireHost(); await host.call('host.configure'); });
+    if (k === 'context-preview') return sheet('关联资料预览', `<pre class="txt">${e(formatProjectContext(buildProjectContext(db, current().id)))}</pre>`);
+    if (k === 'engine-model') return run(models);
+    if (k === 'engine-history') return run(async () => {
+      requireHost();
+      const index = current().id;
+      await sessions.ensure(index);
+      await host.call('session.history', { sessionId: db.chats[index].engine.sessionId });
+      toast('已合并读取到的更早原文；未调用模型。');
+    });
+    if (k === 'pick-model') return run(async () => {
+      const index = current().id, choice = modelChoices[Number(value)];
+      if (!choice) throw new HostError('missing-model', '请重新读取模型目录。');
+      ui.closeSheet();
+      await sessions.ensure(index);
+      const result = await host.call('model.set', { sessionId: db.chats[index].engine.sessionId,
+        provider: choice.provider, model: choice.model, ...(choice.defaultEffort ? { reasoningEffort: choice.defaultEffort } : {}) });
+      db.chats[index].engine.selected = result.selected;
+      ui.persist();
+      if (result.defaultSave && result.defaultSave.status !== 'saved') toast('本会话已切换；默认模型未确认保存。');
+      repaint();
+    });
+    if (k === 'engine-check' || k === 'retry') return run(async () => {
+      const index = current().id;
+      requireHost();
+      if (!db.chats[index]?.engine) { await refreshStatus(); return; }
+      await sessions.watch(index);
+      errors.delete(index);
+      toast('已读取宿主状态；未重新发送消息。');
+      repaint();
+    });
+    if (k === 'engine-stop') return run(async () => { await sessions.cancel(current().id); toast('已提交停止请求，等待引擎状态确认。'); });
+    if (k === 'approve' || k === 'deny') return run(() => decide('approval.respond', decodeURIComponent(value), { decision: k === 'approve' ? 'approve-once' : 'deny' }));
+    if (k === 'question') return run(() => showQuestion(decodeURIComponent(value)));
+    if (k === 'reject-question') return run(() => decide('question.respond', decodeURIComponent(value), { reject: true }));
+    return fallback(action);
+  }
+
+  function openedChat() {
+    const { page, id } = current();
+    if (page === 'chat' && db.chats[id]?.engine && host.available) run(() => sessions.watch(id));
+  }
+  if (host.available) run(refreshStatus);
+  return { send, conversation, context, handleAction, openedChat,
+    modelLabel: () => status.connected ? 'DSH 引擎' : '', sessions, host };
+}

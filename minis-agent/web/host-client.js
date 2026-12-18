@@ -1,1 +1,102 @@
-Y29uc3QgbWV0aG9kcyA9IG5ldyBTZXQoWwogICdob3N0LnN0YXR1cycsICdob3N0LmNvbmZpZ3VyZScsICdzZXNzaW9uLmNyZWF0ZScsICdzZXNzaW9uLndhdGNoJywgJ3Nlc3Npb24udW53YXRjaCcsCiAgJ3Nlc3Npb24ucHJvbXB0JywgJ3Nlc3Npb24uY2FuY2VsJywgJ3Nlc3Npb24uaGlzdG9yeScsICdhcHByb3ZhbC5yZXNwb25kJywgJ3F1ZXN0aW9uLnJlc3BvbmQnLAogICdtb2RlbHMubGlzdCcsICdtb2RlbC5zZXQnLApdKTsKY29uc3QgbXV0YXRpb25zID0gbmV3IFNldChbCiAgJ3Nlc3Npb24uY3JlYXRlJywgJ3Nlc3Npb24ucHJvbXB0JywgJ3Nlc3Npb24uY2FuY2VsJywgJ2FwcHJvdmFsLnJlc3BvbmQnLAogICdxdWVzdGlvbi5yZXNwb25kJywgJ21vZGVsLnNldCcsCl0pOwoKZXhwb3J0IGNsYXNzIEhvc3RFcnJvciBleHRlbmRzIEVycm9yIHsKICBjb25zdHJ1Y3Rvcihjb2RlLCBtZXNzYWdlLCBvdXRjb21lID0gJ3JlamVjdGVkJykgewogICAgc3VwZXIobWVzc2FnZSk7CiAgICB0aGlzLm5hbWUgPSAnSG9zdEVycm9yJzsKICAgIHRoaXMuY29kZSA9IGNvZGU7CiAgICB0aGlzLm91dGNvbWUgPSBvdXRjb21lOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIG5ld0lkKCkgewogIHJldHVybiBnbG9iYWxUaGlzLmNyeXB0by5yYW5kb21VVUlEKCk7Cn0KCi8qKiBUaGUgcGFnZSBuZXZlciByZWNlaXZlcyBhIHRva2VuLCBjb29raWUsIHByb3ZpZGVyIGtleSBvciBhcmJpdHJhcnkgUlBDIGNhcGFiaWxpdHkuICovCmV4cG9ydCBjbGFzcyBIb3N0Q2xpZW50IHsKICBjb25zdHJ1Y3Rvcih7IHRyYW5zcG9ydCwgdXVpZCA9IG5ld0lkLCB0aW1lb3V0TXMgPSAzMDAwMCB9ID0ge30pIHsKICAgIHRoaXMudHJhbnNwb3J0ID0gdHJhbnNwb3J0OwogICAgdGhpcy51dWlkID0gdXVpZDsKICAgIHRoaXMudGltZW91dE1zID0gdGltZW91dE1zOwogICAgdGhpcy5wZW5kaW5nID0gbmV3IE1hcCgpOwogICAgdGhpcy5saXN0ZW5lcnMgPSBuZXcgU2V0KCk7CiAgICB0aGlzLnN0YXR1c0xpc3RlbmVycyA9IG5ldyBTZXQoKTsKICB9CgogIGdldCBhdmFpbGFibGUoKSB7IHJldHVybiB0eXBlb2YgdGhpcy50cmFuc3BvcnQ/LnBvc3RNZXNzYWdlID09PSAnZnVuY3Rpb24nOyB9CgogIG9uU2Vzc2lvbihsaXN0ZW5lcikgewogICAgdGhpcy5saXN0ZW5lcnMuYWRkKGxpc3RlbmVyKTsKICAgIHJldHVybiAoKSA9PiB0aGlzLmxpc3RlbmVycy5kZWxldGUobGlzdGVuZXIpOwogIH0KCiAgb25TdGF0dXMobGlzdGVuZXIpIHsKICAgIHRoaXMuc3RhdHVzTGlzdGVuZXJzLmFkZChsaXN0ZW5lcik7CiAgICByZXR1cm4gKCkgPT4gdGhpcy5zdGF0dXNMaXN0ZW5lcnMuZGVsZXRlKGxpc3RlbmVyKTsKICB9CgogIGNhbGwobWV0aG9kLCBwYXJhbXMgPSB7fSkgewogICAgaWYgKCFtZXRob2RzLmhhcyhtZXRob2QpKSByZXR1cm4gUHJvbWlzZS5yZWplY3QobmV3IEhvc3RFcnJvcignbWV0aG9kLW5vdC1hbGxvd2VkJywgJ+acquW8gOaUvuatpOaTjeS9nOOAgicpKTsKICAgIGlmICghdGhpcy5hdmFpbGFibGUpIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgSG9zdEVycm9yKCdob3N0LXVuYXZhaWxhYmxlJywgJ+W9k+WJjeWPquaYr+eVjOmdou+8jOWwmuacqui/nuaOpeeLrOeri+W6lOeUqOWuv+S4u+OAgicpKTsKICAgIGNvbnN0IGlkID0gdGhpcy51dWlkKCk7CiAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICBjb25zdCB0aW1lciA9IHNldFRpbWVvdXQoKCkgPT4gewogICAgICAgIHRoaXMucGVuZGluZy5kZWxldGUoaWQpOwogICAgICAgIHJlamVjdChuZXcgSG9zdEVycm9yKCd0aW1lb3V0JywgbXV0YXRpb25zLmhhcyhtZXRob2QpCiAgICAgICAgICA/ICflm57miafotoXml7bvvIznu5PmnpzlvoXmoLjlr7nvvJvkuI3kvJroh6rliqjph43or5XjgIInCiAgICAgICAgICA6ICfor7vlj5botoXml7bvvIzor7fnqI3lkI7miYvliqjliLfmlrDjgIInLCBtdXRhdGlvbnMuaGFzKG1ldGhvZCkgPyAndW5rbm93bicgOiAncmVqZWN0ZWQnKSk7CiAgICAgIH0sIHRoaXMudGltZW91dE1zKTsKICAgICAgdGhpcy5wZW5kaW5nLnNldChpZCwgeyByZXNvbHZlLCByZWplY3QsIHRpbWVyIH0pOwogICAgICB0cnkgewogICAgICAgIHRoaXMudHJhbnNwb3J0LnBvc3RNZXNzYWdlKEpTT04uc3RyaW5naWZ5KHsgdjogMSwgaWQsIG1ldGhvZCwgcGFyYW1zIH0pKTsKICAgICAgfSBjYXRjaCB7CiAgICAgICAgY2xlYXJUaW1lb3V0KHRpbWVyKTsKICAgICAgICB0aGlzLnBlbmRpbmcuZGVsZXRlKGlkKTsKICAgICAgICByZWplY3QobmV3IEhvc3RFcnJvcigndHJhbnNwb3J0LWZhaWxlZCcsICfpgJrkv6HlpLHotKXvvIzmnKrlj5blvpflrr/kuLvlm57miafjgIInLCBtdXRhdGlvbnMuaGFzKG1ldGhvZCkgPyAndW5rbm93bicgOiAncmVqZWN0ZWQnKSk7CiAgICAgIH0KICAgIH0pOwogIH0KCiAgcmVjZWl2ZShmcmFtZSkgewogICAgaWYgKHR5cGVvZiBmcmFtZSA9PT0gJ3N0cmluZycpIHsKICAgICAgdHJ5IHsgZnJhbWUgPSBKU09OLnBhcnNlKGZyYW1lKTsgfSBjYXRjaCB7IHJldHVybjsgfQogICAgfQogICAgaWYgKGZyYW1lPy52ICE9PSAxKSByZXR1cm47CiAgICBpZiAoZnJhbWUuZXZlbnQgPT09ICdob3N0JykgewogICAgICBpZiAodHlwZW9mIGZyYW1lLnZhbHVlPy5jb25uZWN0ZWQgIT09ICdib29sZWFuJykgcmV0dXJuOwogICAgICBmb3IgKGNvbnN0IGxpc3RlbmVyIG9mIHRoaXMuc3RhdHVzTGlzdGVuZXJzKSBsaXN0ZW5lcihmcmFtZS52YWx1ZSk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmIChmcmFtZS5ldmVudCA9PT0gJ3Nlc3Npb24nKSB7CiAgICAgIGlmICh0eXBlb2YgZnJhbWUudmFsdWU/LnNlc3Npb25JZCAhPT0gJ3N0cmluZycgfHwgIUFycmF5LmlzQXJyYXkoZnJhbWUudmFsdWUuaXRlbXMpKSByZXR1cm47CiAgICAgIGZvciAoY29uc3QgbGlzdGVuZXIgb2YgdGhpcy5saXN0ZW5lcnMpIGxpc3RlbmVyKGZyYW1lLnZhbHVlKTsKICAgICAgcmV0dXJuOwogICAgfQogICAgY29uc3QgcmVxdWVzdCA9IHRoaXMucGVuZGluZy5nZXQoZnJhbWUuaWQpOwogICAgaWYgKCFyZXF1ZXN0IHx8IHR5cGVvZiBmcmFtZS5vayAhPT0gJ2Jvb2xlYW4nKSByZXR1cm47CiAgICBjbGVhclRpbWVvdXQocmVxdWVzdC50aW1lcik7CiAgICB0aGlzLnBlbmRpbmcuZGVsZXRlKGZyYW1lLmlkKTsKICAgIGlmIChmcmFtZS5vaykgcmVxdWVzdC5yZXNvbHZlKGZyYW1lLnZhbHVlKTsKICAgIGVsc2UgcmVxdWVzdC5yZWplY3QobmV3IEhvc3RFcnJvcihmcmFtZS5lcnJvcj8uY29kZSB8fCAnaG9zdC1lcnJvcicsCiAgICAgIGZyYW1lLmVycm9yPy5tZXNzYWdlIHx8ICflrr/kuLvmi5Lnu53kuobor7fmsYLjgIInLCBmcmFtZS5lcnJvcj8ub3V0Y29tZSA9PT0gJ3Vua25vd24nID8gJ3Vua25vd24nIDogJ3JlamVjdGVkJykpOwogIH0KCiAgZGlzcG9zZSgpIHsKICAgIGZvciAoY29uc3QgcmVxdWVzdCBvZiB0aGlzLnBlbmRpbmcudmFsdWVzKCkpIHsKICAgICAgY2xlYXJUaW1lb3V0KHJlcXVlc3QudGltZXIpOwogICAgICByZXF1ZXN0LnJlamVjdChuZXcgSG9zdEVycm9yKCdwYWdlLWNsb3NlZCcsICfpobXpnaLlt7LlhbPpl63vvIzmnKrlrozmiJDor7fmsYLnmoTnu5PmnpzlvoXmoLjlr7njgIInLCAndW5rbm93bicpKTsKICAgIH0KICAgIHRoaXMucGVuZGluZy5jbGVhcigpOwogICAgdGhpcy5saXN0ZW5lcnMuY2xlYXIoKTsKICAgIHRoaXMuc3RhdHVzTGlzdGVuZXJzLmNsZWFyKCk7CiAgfQp9Cg==
+const methods = new Set([
+  'host.status', 'host.configure', 'session.create', 'session.watch', 'session.unwatch',
+  'session.prompt', 'session.cancel', 'session.history', 'approval.respond', 'question.respond',
+  'models.list', 'model.set',
+]);
+const mutations = new Set([
+  'session.create', 'session.prompt', 'session.cancel', 'approval.respond',
+  'question.respond', 'model.set',
+]);
+
+export class HostError extends Error {
+  constructor(code, message, outcome = 'rejected') {
+    super(message);
+    this.name = 'HostError';
+    this.code = code;
+    this.outcome = outcome;
+  }
+}
+
+export function newId() {
+  return globalThis.crypto.randomUUID();
+}
+
+/** The page never receives a token, cookie, provider key or arbitrary RPC capability. */
+export class HostClient {
+  constructor({ transport, uuid = newId, timeoutMs = 30000 } = {}) {
+    this.transport = transport;
+    this.uuid = uuid;
+    this.timeoutMs = timeoutMs;
+    this.pending = new Map();
+    this.listeners = new Set();
+    this.statusListeners = new Set();
+  }
+
+  get available() { return typeof this.transport?.postMessage === 'function'; }
+
+  onSession(listener) {
+    this.listeners.add(listener);
+    return () => this.listeners.delete(listener);
+  }
+
+  onStatus(listener) {
+    this.statusListeners.add(listener);
+    return () => this.statusListeners.delete(listener);
+  }
+
+  call(method, params = {}) {
+    if (!methods.has(method)) return Promise.reject(new HostError('method-not-allowed', '未开放此操作。'));
+    if (!this.available) return Promise.reject(new HostError('host-unavailable', '当前只是界面，尚未连接独立应用宿主。'));
+    const id = this.uuid();
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        this.pending.delete(id);
+        reject(new HostError('timeout', mutations.has(method)
+          ? '回执超时，结果待核对；不会自动重试。'
+          : '读取超时，请稍后手动刷新。', mutations.has(method) ? 'unknown' : 'rejected'));
+      }, this.timeoutMs);
+      this.pending.set(id, { resolve, reject, timer });
+      try {
+        this.transport.postMessage(JSON.stringify({ v: 1, id, method, params }));
+      } catch {
+        clearTimeout(timer);
+        this.pending.delete(id);
+        reject(new HostError('transport-failed', '通信失败，未取得宿主回执。', mutations.has(method) ? 'unknown' : 'rejected'));
+      }
+    });
+  }
+
+  receive(frame) {
+    if (typeof frame === 'string') {
+      try { frame = JSON.parse(frame); } catch { return; }
+    }
+    if (frame?.v !== 1) return;
+    if (frame.event === 'host') {
+      if (typeof frame.value?.connected !== 'boolean') return;
+      for (const listener of this.statusListeners) listener(frame.value);
+      return;
+    }
+    if (frame.event === 'session') {
+      if (typeof frame.value?.sessionId !== 'string' || !Array.isArray(frame.value.items)) return;
+      for (const listener of this.listeners) listener(frame.value);
+      return;
+    }
+    const request = this.pending.get(frame.id);
+    if (!request || typeof frame.ok !== 'boolean') return;
+    clearTimeout(request.timer);
+    this.pending.delete(frame.id);
+    if (frame.ok) request.resolve(frame.value);
+    else request.reject(new HostError(frame.error?.code || 'host-error',
+      frame.error?.message || '宿主拒绝了请求。', frame.error?.outcome === 'unknown' ? 'unknown' : 'rejected'));
+  }
+
+  dispose() {
+    for (const request of this.pending.values()) {
+      clearTimeout(request.timer);
+      request.reject(new HostError('page-closed', '页面已关闭，未完成请求的结果待核对。', 'unknown'));
+    }
+    this.pending.clear();
+    this.listeners.clear();
+    this.statusListeners.clear();
+  }
+}

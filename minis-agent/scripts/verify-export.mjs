@@ -1,1 +1,20 @@
-aW1wb3J0IHsgc3Bhd25TeW5jIH0gZnJvbSAnbm9kZTpjaGlsZF9wcm9jZXNzJzsKaW1wb3J0IHsgd3JpdGVGaWxlIH0gZnJvbSAnbm9kZTpmcy9wcm9taXNlcyc7CmltcG9ydCB7IGV4cG9ydFNvdXJjZSB9IGZyb20gJy4vZXhwb3J0LXNvdXJjZS5tanMnOwoKY29uc3QgZXhwb3J0ZWQgPSBhd2FpdCBleHBvcnRTb3VyY2UoKTsKY29uc29sZS5sb2coYOWPquWcqOaWsOa6kOeggeebruW9lemqjOivge+8miR7ZXhwb3J0ZWQuZGlyZWN0b3J5fWApOwpjb25zdCBjb21tYW5kcyA9IFsKICBbJ2NpJywgJy0taWdub3JlLXNjcmlwdHMnLCAnLS1vZmZsaW5lJywgJy0tbm8tYXVkaXQnLCAnLS1uby1mdW5kJywgJy0tcmVnaXN0cnk9aHR0cHM6Ly9yZWdpc3RyeS5ucG1qcy5vcmcnXSwKICBbJ3Rlc3QnXSwgWydydW4nLCAnYnVpbGQ6d2ViJ10sIFsncnVuJywgJ3B1Ymxpc2g6Y2hlY2snXSwKXTsKZm9yIChjb25zdCBhcmdzIG9mIGNvbW1hbmRzKSB7CiAgY29uc29sZS5sb2coYOaJp+ihjO+8mm5wbSAke2FyZ3Muam9pbignICcpfWApOwogIGNvbnN0IHJlc3VsdCA9IHNwYXduU3luYygnbnBtJywgYXJncywgeyBjd2Q6IGV4cG9ydGVkLmRpcmVjdG9yeSwgc3RkaW86ICdpbmhlcml0JywgZW52OiBwcm9jZXNzLmVudiB9KTsKICBpZiAocmVzdWx0LmVycm9yKSB0aHJvdyByZXN1bHQuZXJyb3I7CiAgaWYgKHJlc3VsdC5zdGF0dXMgIT09IDApIHRocm93IG5ldyBFcnJvcihg5paw55uu5b2V6aqM6K+B5aSx6LSl77yM6YCA5Ye656CBICR7cmVzdWx0LnN0YXR1cyA/PyByZXN1bHQuc2lnbmFsfe+8m+S4jeiHquWKqOmHjeivleOAgmApOwp9CmNvbnN0IHJlcG9ydCA9IGAke2V4cG9ydGVkLmRpcmVjdG9yeX0udmFsaWRhdGlvbi5qc29uYDsKYXdhaXQgd3JpdGVGaWxlKHJlcG9ydCwgSlNPTi5zdHJpbmdpZnkoeyAuLi5leHBvcnRlZCwgY29tbWFuZHMsIGFsbEV4aXRlZFplcm86IHRydWUsCiAgbm90ZTogJ+ayoeacieS9v+eUqOWOn+W3peeoi25vZGVfbW9kdWxlc++8jOayoeacieiOt+WPluS4iua4uOa6kOeggeaIlue8luivkUFQS++8m25wbeS+nei1luS7heS7juacrOacuuWFrOW8gOWMhee8k+WtmOaMiemUgeaWh+S7tuWuieijheOAgicgfSwgbnVsbCwgMikgKyAnXG4nLCB7IGZsYWc6ICd3eCcgfSk7CmNvbnNvbGUubG9nKEpTT04uc3RyaW5naWZ5KHsgLi4uZXhwb3J0ZWQsIHJlcG9ydCwgdmVyaWZpZWQ6IHRydWUgfSwgbnVsbCwgMikpOwo=
+import { spawnSync } from 'node:child_process';
+import { writeFile } from 'node:fs/promises';
+import { exportSource } from './export-source.mjs';
+
+const exported = await exportSource();
+console.log(`只在新源码目录验证：${exported.directory}`);
+const commands = [
+  ['ci', '--ignore-scripts', '--offline', '--no-audit', '--no-fund', '--registry=https://registry.npmjs.org'],
+  ['test'], ['run', 'build:web'], ['run', 'publish:check'],
+];
+for (const args of commands) {
+  console.log(`执行：npm ${args.join(' ')}`);
+  const result = spawnSync('npm', args, { cwd: exported.directory, stdio: 'inherit', env: process.env });
+  if (result.error) throw result.error;
+  if (result.status !== 0) throw new Error(`新目录验证失败，退出码 ${result.status ?? result.signal}；不自动重试。`);
+}
+const report = `${exported.directory}.validation.json`;
+await writeFile(report, JSON.stringify({ ...exported, commands, allExitedZero: true,
+  note: '没有使用原工程node_modules，没有获取上游源码或编译APK；npm依赖仅从本机公开包缓存按锁文件安装。' }, null, 2) + '\n', { flag: 'wx' });
+console.log(JSON.stringify({ ...exported, report, verified: true }, null, 2));

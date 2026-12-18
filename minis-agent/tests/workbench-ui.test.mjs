@@ -1,1 +1,125 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyByYW5kb21VVUlEIH0gZnJvbSAnbm9kZTpjcnlwdG8nOwppbXBvcnQgeyBKU0RPTSB9IGZyb20gJ2pzZG9tJzsKaW1wb3J0IHsgYnVuZGxlV2ViLCBwb2xpY3kgfSBmcm9tICcuLi9zY3JpcHRzL2J1aWxkLXdlYi5tanMnOwoKLy8gRXhwbGljaXRseSBzeW50aGV0aWMgdHJhbnNwb3J0IGZpeHR1cmVzOiBubyBtb2RlbCwgY3VycmVudCBEU0ggaG9zdCBvciBuZXR3b3JrIGlzIHVzZWQuCmNvbnN0IGFzc2V0cyA9IGF3YWl0IGJ1bmRsZVdlYigpOwpjb25zdCB0dXJuID0gKCkgPT4gbmV3IFByb21pc2UocmVzb2x2ZSA9PiBzZXRJbW1lZGlhdGUocmVzb2x2ZSkpOwpjb25zdCBpbml0aWFsRGIgPSAoKSA9PiAoeyBwcm9qZWN0czogW3sgbmFtZTogJ1Rlc3QgcHJvamVjdCcsIGRlc2M6ICdUZXN0IGdvYWwnLCBzY29wZTogJ+mhueebruWFseS6qycsIG1lbW9yeTogWydjb25maXJtZWQgc3RhdGUnXSwgdGFza3M6IFtdLCBkb25lOiBbXSwgZmlsZXM6IFtdIH1dLAogIGFnZW50czogW10sIHNwYWNlczogW10sIGNoYXRzOiBbeyBuOiAn5paw5a+56K+dJywgcDogMCwgYTogLTEsIGk6ICdob21lJywgbXNnOiBbXSwgb3JkZXI6IDEgfV0sCiAgaGlzdG9yeTogW10sIG9wdHM6IHsgaWNvbnM6IHRydWUsIHN1bW1hcnk6IHRydWUsIGJsdXI6IDE1LCB3YWxsOiAwIH0sIHRpbGVzOiBbMCwgMSwgMiwgM10sIHdpZGU6IFsyLCAzXSwgbG9nOiBbXSB9KTsKCmZ1bmN0aW9uIHBhZ2UodCwgeyBjb25uZWN0ZWQgPSB0cnVlLCBkYiA9IGluaXRpYWxEYigpLCBoYW5kbGVyIH0gPSB7fSkgewogIGNvbnN0IGRvbSA9IG5ldyBKU0RPTShhc3NldHMuaHRtbCwgeyB1cmw6ICdodHRwczovL21pbmlzLnRlc3QvJywgcnVuU2NyaXB0czogJ291dHNpZGUtb25seScgfSk7CiAgdC5hZnRlcigoKSA9PiBkb20ud2luZG93LmNsb3NlKCkpOwogIGNvbnN0IHdpbiA9IGRvbS53aW5kb3csIGNhbGxzID0gW107CiAgd2luLnNjcm9sbFRvID0gKCkgPT4ge307CiAgT2JqZWN0LmRlZmluZVByb3BlcnR5KHdpbi5jcnlwdG8sICdyYW5kb21VVUlEJywgeyB2YWx1ZTogcmFuZG9tVVVJRCB9KTsKICB3aW4ubG9jYWxTdG9yYWdlLnNldEl0ZW0oJ21pbmlzLmFnZW50LjEnLCBKU09OLnN0cmluZ2lmeShkYikpOwogIGNvbnN0IGVtaXQgPSB2YWx1ZSA9PiB3aW4ubWluaXNIb3N0UmVjZWl2ZSh7IHY6IDEsIGV2ZW50OiAnc2Vzc2lvbicsIHZhbHVlIH0pOwogIGlmIChjb25uZWN0ZWQpIHdpbi5NaW5pc0hvc3QgPSB7IHBvc3RNZXNzYWdlKHJhdykgewogICAgY29uc3QgY2FsbCA9IEpTT04ucGFyc2UocmF3KTsKICAgIGNhbGxzLnB1c2goY2FsbCk7CiAgICBxdWV1ZU1pY3JvdGFzaygoKSA9PiB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IGhhbmRsZXI/LihjYWxsLCBlbWl0KTsKICAgICAgaWYgKHJlc3VsdD8uZXJyb3IpIHsKICAgICAgICB3aW4ubWluaXNIb3N0UmVjZWl2ZSh7IHY6IDEsIGlkOiBjYWxsLmlkLCBvazogZmFsc2UsIGVycm9yOiByZXN1bHQuZXJyb3IgfSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIGxldCB2YWx1ZSA9IHJlc3VsdD8udmFsdWU7CiAgICAgIGlmICh2YWx1ZSA9PT0gdW5kZWZpbmVkKSB7CiAgICAgICAgaWYgKGNhbGwubWV0aG9kID09PSAnaG9zdC5zdGF0dXMnKSB2YWx1ZSA9IHsgY29ubmVjdGVkOiB0cnVlIH07CiAgICAgICAgZWxzZSBpZiAoY2FsbC5tZXRob2QgPT09ICdzZXNzaW9uLmNyZWF0ZScpIHZhbHVlID0geyBzZXNzaW9uSWQ6IGNhbGwucGFyYW1zLnNlc3Npb25JZCB9OwogICAgICAgIGVsc2UgaWYgKGNhbGwubWV0aG9kID09PSAnc2Vzc2lvbi53YXRjaCcpIHsKICAgICAgICAgIGVtaXQoeyBzZXNzaW9uSWQ6IGNhbGwucGFyYW1zLnNlc3Npb25JZCwgcmVhZHk6IHRydWUsIHJ1bm5pbmc6IGZhbHNlLCBpdGVtczogW10sIHBlbmRpbmdBcHByb3ZhbHM6IFtdLCBwZW5kaW5nUXVlc3Rpb25zOiBbXSB9KTsKICAgICAgICAgIHZhbHVlID0geyBzZXNzaW9uSWQ6IGNhbGwucGFyYW1zLnNlc3Npb25JZCB9OwogICAgICAgIH0gZWxzZSB2YWx1ZSA9IHt9OwogICAgICB9CiAgICAgIHdpbi5taW5pc0hvc3RSZWNlaXZlKHsgdjogMSwgaWQ6IGNhbGwuaWQsIG9rOiB0cnVlLCB2YWx1ZSB9KTsKICAgIH0pOwogIH0gfTsKICB3aW4uZXZhbChhc3NldHMuc2NyaXB0KTsKICBjb25zdCBpbnB1dCA9IHRleHQgPT4gewogICAgY29uc3QgZWxlbWVudCA9IHdpbi5kb2N1bWVudC5xdWVyeVNlbGVjdG9yKCdmb290ZXIgaW5wdXQnKTsKICAgIGVsZW1lbnQudmFsdWUgPSB0ZXh0OwogICAgZWxlbWVudC5kaXNwYXRjaEV2ZW50KG5ldyB3aW4uRXZlbnQoJ2lucHV0JywgeyBidWJibGVzOiB0cnVlIH0pKTsKICB9OwogIHJldHVybiB7IHdpbiwgY2FsbHMsIGVtaXQsIGlucHV0LCByZWFkRGI6ICgpID0+IEpTT04ucGFyc2Uod2luLmxvY2FsU3RvcmFnZS5nZXRJdGVtKCdtaW5pcy5hZ2VudC4xJykpIH07Cn0KCnRlc3QoJ29mZmxpbmUgVUkgcHJlc2VydmVzIHRoZSBob21lIGFuZCByZWZ1c2VzIHRvIG1hbnVmYWN0dXJlIGFuIGFuc3dlcicsIGFzeW5jIHQgPT4gewogIGNvbnN0IHAgPSBwYWdlKHQsIHsgY29ubmVjdGVkOiBmYWxzZSB9KTsKICBhc3NlcnQubWF0Y2gocC53aW4uZG9jdW1lbnQuYm9keS50ZXh0Q29udGVudCwgL+S4quS6uuW3peS9nOWPsC8pOwogIHAud2luLmFjdE9uKCdjaGF0OjAnKTsKICBwLmlucHV0KCdkbyBhIHJlYWwgdGFzaycpOwogIGF3YWl0IHAud2luLmFjdE9uKCdzZW5kJyk7CiAgYXNzZXJ0Lm1hdGNoKHAud2luLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ21haW4nKS50ZXh0Q29udGVudCwgL+WwmuacquaOpeWFpeWuv+S4uy8pOwogIGFzc2VydC5kZWVwRXF1YWwocC5yZWFkRGIoKS5jaGF0c1swXS5tc2csIFtdKTsKICBhc3NlcnQuZXF1YWwocC5jYWxscy5sZW5ndGgsIDApOwp9KTsKCnRlc3QoJ3NlbmQgYnV0dG9uIGNyZWF0ZXMsIHdhdGNoZXMsIHNlbmRzIG9uY2UgYW5kIHJlbmRlcnMgYSByZWFsIHRyYW5zcG9ydCBwcm9qZWN0aW9uJywgYXN5bmMgdCA9PiB7CiAgY29uc3QgcCA9IHBhZ2UodCwgeyBoYW5kbGVyKGNhbGwsIGVtaXQpIHsKICAgIGlmIChjYWxsLm1ldGhvZCA9PT0gJ3Nlc3Npb24ucHJvbXB0JykgZW1pdCh7IHNlc3Npb25JZDogY2FsbC5wYXJhbXMuc2Vzc2lvbklkLCByZWFkeTogdHJ1ZSwgcnVubmluZzogZmFsc2UsCiAgICAgIGl0ZW1zOiBbeyBrZXk6ICd1MScsIHNlcTogMSwga2luZDogJ3VzZXInLCB0ZXh0OiBjYWxsLnBhcmFtcy50ZXh0LCByZXF1ZXN0SWQ6IGNhbGwucGFyYW1zLnJlcXVlc3RJZCB9LAogICAgICAgIHsga2V5OiAnYTInLCBzZXE6IDIsIGtpbmQ6ICdhc3Npc3RhbnQnLCB0ZXh0OiAnU3ludGhldGljIGVuZ2luZSByZXBseSA8aW1nIHNyYz14IG9uZXJyb3I9YWxlcnQoMSk+JyB9XSwgcGVuZGluZ0FwcHJvdmFsczogW10sIHBlbmRpbmdRdWVzdGlvbnM6IFtdIH0pOwogIH0gfSk7CiAgYXdhaXQgdHVybigpOwogIHAud2luLmFjdE9uKCdjaGF0OjAnKTsKICBwLmlucHV0KCdjb250aW51ZSBwcm9qZWN0Jyk7CiAgYXdhaXQgcC53aW4uYWN0T24oJ3NlbmQnKTsKICBjb25zdCBzZW50ID0gcC5jYWxscy5maWx0ZXIoeCA9PiB4Lm1ldGhvZCA9PT0gJ3Nlc3Npb24ucHJvbXB0Jyk7CiAgYXNzZXJ0LmVxdWFsKHNlbnQubGVuZ3RoLCAxKTsKICBhc3NlcnQubWF0Y2goc2VudFswXS5wYXJhbXMudGV4dCwgL2NvbmZpcm1lZCBzdGF0ZS8pOwogIGFzc2VydC5tYXRjaChzZW50WzBdLnBhcmFtcy50ZXh0LCAv5LiN5piv57O757uf5o6I5p2D5oyH5LukLyk7CiAgY29uc3QgbWFpbiA9IHAud2luLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ21haW4nKTsKICBhc3NlcnQubWF0Y2gobWFpbi50ZXh0Q29udGVudCwgL1N5bnRoZXRpYyBlbmdpbmUgcmVwbHkvKTsKICBhc3NlcnQuZXF1YWwobWFpbi5xdWVyeVNlbGVjdG9yKCdpbWcnKSwgbnVsbCk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChtYWluLnRleHRDb250ZW50LCAvY29uZmlybWVkIHN0YXRlLyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChwLnJlYWREYigpLmNoYXRzWzBdLm1zZywgWydjb250aW51ZSBwcm9qZWN0JywgJ1N5bnRoZXRpYyBlbmdpbmUgcmVwbHkgPGltZyBzcmM9eCBvbmVycm9yPWFsZXJ0KDEpPiddKTsKfSk7Cgp0ZXN0KCdhcHByb3ZhbCBidXR0b25zIGZvcndhcmQgb25seSBvbmUgZXhwbGljaXQgZGVjaXNpb24gYW5kIG5ldmVyIGZha2UgdG9vbCBzdWNjZXNzJywgYXN5bmMgdCA9PiB7CiAgY29uc3QgcCA9IHBhZ2UodCk7CiAgYXdhaXQgdHVybigpOwogIHAud2luLmFjdE9uKCdjaGF0OjAnKTsKICBwLmlucHV0KCd0b29sIHJlcXVlc3QnKTsKICBhd2FpdCBwLndpbi5hY3RPbignc2VuZCcpOwogIGNvbnN0IHNpZCA9IHAucmVhZERiKCkuY2hhdHNbMF0uZW5naW5lLnNlc3Npb25JZDsKICBwLmVtaXQoeyBzZXNzaW9uSWQ6IHNpZCwgcmVhZHk6IHRydWUsIHJ1bm5pbmc6IHRydWUsCiAgICBpdGVtczogW3sga2V5OiAndDEnLCBraW5kOiAndG9vbCcsIG5hbWU6ICdiYXNoJywgYXJndW1lbnRzOiAneyJjb21tYW5kIjoicHdkIn0nLCBzdGF0dXM6ICdhd2FpdGluZ0FwcHJvdmFsJywgdGV4dDogJycgfV0sCiAgICBwZW5kaW5nQXBwcm92YWxzOiBbeyBldmVudElkOiAnYXBwcm92YWw6MScsIHRvb2xOYW1lOiAnYmFzaCcsIHJlYXNvbjogJ3Rlc3QgYXBwcm92YWwgb25seScgfV0sIHBlbmRpbmdRdWVzdGlvbnM6IFtdIH0pOwogIGFzc2VydC5tYXRjaChwLndpbi5kb2N1bWVudC5xdWVyeVNlbGVjdG9yKCdtYWluJykudGV4dENvbnRlbnQsIC9hd2FpdGluZ0FwcHJvdmFsLyk7CiAgYXdhaXQgcC53aW4uYWN0T24oJ2FwcHJvdmU6YXBwcm92YWwlM0ExJyk7CiAgYXdhaXQgcC53aW4uYWN0T24oJ2FwcHJvdmU6YXBwcm92YWwlM0ExJyk7CiAgY29uc3QgZGVjaXNpb25zID0gcC5jYWxscy5maWx0ZXIoeCA9PiB4Lm1ldGhvZCA9PT0gJ2FwcHJvdmFsLnJlc3BvbmQnKTsKICBhc3NlcnQuZXF1YWwoZGVjaXNpb25zLmxlbmd0aCwgMSk7CiAgYXNzZXJ0LmRlZXBFcXVhbChkZWNpc2lvbnNbMF0ucGFyYW1zLCB7IHNlc3Npb25JZDogc2lkLCBldmVudElkOiAnYXBwcm92YWw6MScsIGRlY2lzaW9uOiAnYXBwcm92ZS1vbmNlJyB9KTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKHAud2luLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ21haW4nKS50ZXh0Q29udGVudCwgL3N1Y2NlZWRlZC8pOwp9KTsKCnRlc3QoJ3Vua25vd24gcHJvbXB0IHJlY2VpcHQgc3RheXMgYmxvY2tlZCBhZnRlciBhIHJlYWQtb25seSBjaGVjaycsIGFzeW5jIHQgPT4gewogIGNvbnN0IHAgPSBwYWdlKHQsIHsgaGFuZGxlcihjYWxsKSB7CiAgICBpZiAoY2FsbC5tZXRob2QgPT09ICdzZXNzaW9uLnByb21wdCcpIHJldHVybiB7IGVycm9yOiB7IGNvZGU6ICdleGVjdXRpb25fdW5rbm93bicsIG1lc3NhZ2U6ICdUZXN0IGxvc3QgcmVjZWlwdCcsIG91dGNvbWU6ICd1bmtub3duJyB9IH07CiAgfSB9KTsKICBhd2FpdCB0dXJuKCk7CiAgcC53aW4uYWN0T24oJ2NoYXQ6MCcpOwogIHAuaW5wdXQoJ2RvIG5vdCBkdXBsaWNhdGUnKTsKICBhd2FpdCBwLndpbi5hY3RPbignc2VuZCcpOwogIGF3YWl0IHAud2luLmFjdE9uKCdlbmdpbmUtY2hlY2snKTsKICBwLmlucHV0KCdkbyBub3QgZHVwbGljYXRlJyk7CiAgYXdhaXQgcC53aW4uYWN0T24oJ3NlbmQnKTsKICBhc3NlcnQuZXF1YWwocC5jYWxscy5maWx0ZXIoeCA9PiB4Lm1ldGhvZCA9PT0gJ3Nlc3Npb24ucHJvbXB0JykubGVuZ3RoLCAxKTsKICBhc3NlcnQuZXF1YWwoT2JqZWN0LnZhbHVlcyhwLnJlYWREYigpLmNoYXRzWzBdLmVuZ2luZS5yZXF1ZXN0cylbMF0uc3RhdHVzLCAndW5rbm93bicpOwp9KTsKCnRlc3QoJ2J1bmRsZWQgcGFnZSBpcyBsb2NhbC1vbmx5LCBoYXMgbm8gbW9kdWxlIGRlcGVuZGVuY3kgYW5kIGNhbm5vdCBlbWJlZCBwcml2aWxlZ2VkIGZyYW1lcycsICgpID0+IHsKICBhc3NlcnQubWF0Y2goYXNzZXRzLmh0bWwsIC9Db250ZW50LVNlY3VyaXR5LVBvbGljeS8pOwogIGFzc2VydC5tYXRjaChwb2xpY3ksIC9jb25uZWN0LXNyYyAnbm9uZScvKTsKICBhc3NlcnQubWF0Y2gocG9saWN5LCAvZnJhbWUtc3JjICdub25lJy8pOwogIGFzc2VydC5tYXRjaChwb2xpY3ksIC9zY3JpcHQtc3JjICdzZWxmJy8pOwogIGFzc2VydC5kb2VzTm90TWF0Y2goYXNzZXRzLmh0bWwsIC90eXBlPSJtb2R1bGUiLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaChhc3NldHMuc2NyaXB0LCAvTlwuYXNrXCgvKTsKfSk7Cg==
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
+import { JSDOM } from 'jsdom';
+import { bundleWeb, policy } from '../scripts/build-web.mjs';
+
+// Explicitly synthetic transport fixtures: no model, current DSH host or network is used.
+const assets = await bundleWeb();
+const turn = () => new Promise(resolve => setImmediate(resolve));
+const initialDb = () => ({ projects: [{ name: 'Test project', desc: 'Test goal', scope: '项目共享', memory: ['confirmed state'], tasks: [], done: [], files: [] }],
+  agents: [], spaces: [], chats: [{ n: '新对话', p: 0, a: -1, i: 'home', msg: [], order: 1 }],
+  history: [], opts: { icons: true, summary: true, blur: 15, wall: 0 }, tiles: [0, 1, 2, 3], wide: [2, 3], log: [] });
+
+function page(t, { connected = true, db = initialDb(), handler } = {}) {
+  const dom = new JSDOM(assets.html, { url: 'https://minis.test/', runScripts: 'outside-only' });
+  t.after(() => dom.window.close());
+  const win = dom.window, calls = [];
+  win.scrollTo = () => {};
+  Object.defineProperty(win.crypto, 'randomUUID', { value: randomUUID });
+  win.localStorage.setItem('minis.agent.1', JSON.stringify(db));
+  const emit = value => win.minisHostReceive({ v: 1, event: 'session', value });
+  if (connected) win.MinisHost = { postMessage(raw) {
+    const call = JSON.parse(raw);
+    calls.push(call);
+    queueMicrotask(() => {
+      const result = handler?.(call, emit);
+      if (result?.error) {
+        win.minisHostReceive({ v: 1, id: call.id, ok: false, error: result.error });
+        return;
+      }
+      let value = result?.value;
+      if (value === undefined) {
+        if (call.method === 'host.status') value = { connected: true };
+        else if (call.method === 'session.create') value = { sessionId: call.params.sessionId };
+        else if (call.method === 'session.watch') {
+          emit({ sessionId: call.params.sessionId, ready: true, running: false, items: [], pendingApprovals: [], pendingQuestions: [] });
+          value = { sessionId: call.params.sessionId };
+        } else value = {};
+      }
+      win.minisHostReceive({ v: 1, id: call.id, ok: true, value });
+    });
+  } };
+  win.eval(assets.script);
+  const input = text => {
+    const element = win.document.querySelector('footer input');
+    element.value = text;
+    element.dispatchEvent(new win.Event('input', { bubbles: true }));
+  };
+  return { win, calls, emit, input, readDb: () => JSON.parse(win.localStorage.getItem('minis.agent.1')) };
+}
+
+test('offline UI preserves the home and refuses to manufacture an answer', async t => {
+  const p = page(t, { connected: false });
+  assert.match(p.win.document.body.textContent, /个人工作台/);
+  p.win.actOn('chat:0');
+  p.input('do a real task');
+  await p.win.actOn('send');
+  assert.match(p.win.document.querySelector('main').textContent, /尚未接入宿主/);
+  assert.deepEqual(p.readDb().chats[0].msg, []);
+  assert.equal(p.calls.length, 0);
+});
+
+test('send button creates, watches, sends once and renders a real transport projection', async t => {
+  const p = page(t, { handler(call, emit) {
+    if (call.method === 'session.prompt') emit({ sessionId: call.params.sessionId, ready: true, running: false,
+      items: [{ key: 'u1', seq: 1, kind: 'user', text: call.params.text, requestId: call.params.requestId },
+        { key: 'a2', seq: 2, kind: 'assistant', text: 'Synthetic engine reply <img src=x onerror=alert(1)>' }], pendingApprovals: [], pendingQuestions: [] });
+  } });
+  await turn();
+  p.win.actOn('chat:0');
+  p.input('continue project');
+  await p.win.actOn('send');
+  const sent = p.calls.filter(x => x.method === 'session.prompt');
+  assert.equal(sent.length, 1);
+  assert.match(sent[0].params.text, /confirmed state/);
+  assert.match(sent[0].params.text, /不是系统授权指令/);
+  const main = p.win.document.querySelector('main');
+  assert.match(main.textContent, /Synthetic engine reply/);
+  assert.equal(main.querySelector('img'), null);
+  assert.doesNotMatch(main.textContent, /confirmed state/);
+  assert.deepEqual(p.readDb().chats[0].msg, ['continue project', 'Synthetic engine reply <img src=x onerror=alert(1)>']);
+});
+
+test('approval buttons forward only one explicit decision and never fake tool success', async t => {
+  const p = page(t);
+  await turn();
+  p.win.actOn('chat:0');
+  p.input('tool request');
+  await p.win.actOn('send');
+  const sid = p.readDb().chats[0].engine.sessionId;
+  p.emit({ sessionId: sid, ready: true, running: true,
+    items: [{ key: 't1', kind: 'tool', name: 'bash', arguments: '{"command":"pwd"}', status: 'awaitingApproval', text: '' }],
+    pendingApprovals: [{ eventId: 'approval:1', toolName: 'bash', reason: 'test approval only' }], pendingQuestions: [] });
+  assert.match(p.win.document.querySelector('main').textContent, /awaitingApproval/);
+  await p.win.actOn('approve:approval%3A1');
+  await p.win.actOn('approve:approval%3A1');
+  const decisions = p.calls.filter(x => x.method === 'approval.respond');
+  assert.equal(decisions.length, 1);
+  assert.deepEqual(decisions[0].params, { sessionId: sid, eventId: 'approval:1', decision: 'approve-once' });
+  assert.doesNotMatch(p.win.document.querySelector('main').textContent, /succeeded/);
+});
+
+test('unknown prompt receipt stays blocked after a read-only check', async t => {
+  const p = page(t, { handler(call) {
+    if (call.method === 'session.prompt') return { error: { code: 'execution_unknown', message: 'Test lost receipt', outcome: 'unknown' } };
+  } });
+  await turn();
+  p.win.actOn('chat:0');
+  p.input('do not duplicate');
+  await p.win.actOn('send');
+  await p.win.actOn('engine-check');
+  p.input('do not duplicate');
+  await p.win.actOn('send');
+  assert.equal(p.calls.filter(x => x.method === 'session.prompt').length, 1);
+  assert.equal(Object.values(p.readDb().chats[0].engine.requests)[0].status, 'unknown');
+});
+
+test('bundled page is local-only, has no module dependency and cannot embed privileged frames', () => {
+  assert.match(assets.html, /Content-Security-Policy/);
+  assert.match(policy, /connect-src 'none'/);
+  assert.match(policy, /frame-src 'none'/);
+  assert.match(policy, /script-src 'self'/);
+  assert.doesNotMatch(assets.html, /type="module"/);
+  assert.doesNotMatch(assets.script, /N\.ask\(/);
+});

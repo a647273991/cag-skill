@@ -1,1 +1,143 @@
-aW1wb3J0IHsgcmVhZEZpbGUsIHdyaXRlRmlsZSwgbWtkaXIgfSBmcm9tICdub2RlOmZzL3Byb21pc2VzJzsKaW1wb3J0IHsgZXhlY0ZpbGVTeW5jIH0gZnJvbSAnbm9kZTpjaGlsZF9wcm9jZXNzJzsKaW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gJ25vZGU6Y3J5cHRvJzsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJzsKaW1wb3J0IHsgZGlybmFtZSwgcmVzb2x2ZSB9IGZyb20gJ25vZGU6cGF0aCc7CmltcG9ydCB7IGJ1bmRsZVdlYiB9IGZyb20gJy4vYnVpbGQtd2ViLm1qcyc7Cgpjb25zdCByb290ID0gZmlsZVVSTFRvUGF0aChuZXcgVVJMKCcuLi8nLCBpbXBvcnQubWV0YS51cmwpKTsKY29uc3QgZm9yayA9IHJlc29sdmUocm9vdCwgJ3Vwc3RyZWFtL2RzaC1nbycpOwpjb25zdCBoYXNoID0gdGV4dCA9PiBjcmVhdGVIYXNoKCdzaGEyNTYnKS51cGRhdGUodGV4dCkuZGlnZXN0KCdoZXgnKTsKY29uc3Qgb3B0aW9uYWxSZWFkID0gYXN5bmMgcGF0aCA9PiB7IHRyeSB7IHJldHVybiBhd2FpdCByZWFkRmlsZShwYXRoLCAndXRmOCcpOyB9IGNhdGNoIChlKSB7IGlmIChlLmNvZGUgPT09ICdFTk9FTlQnKSByZXR1cm4gbnVsbDsgdGhyb3cgZTsgfSB9OwoKZXhwb3J0IGZ1bmN0aW9uIHJlcGxhY2VPbmNlKHRleHQsIGJlZm9yZSwgYWZ0ZXIpIHsKICBpZiAodGV4dC5zcGxpdChiZWZvcmUpLmxlbmd0aCAhPT0gMikgdGhyb3cgbmV3IEVycm9yKCfkuIrmuLjmjqXnvJ3lj5HnlJ/lj5jljJbvvIzlgZzmraLku6XlhY3plJnor6/opobnm5bjgIInKTsKICByZXR1cm4gdGV4dC5yZXBsYWNlKGJlZm9yZSwgYWZ0ZXIpOwp9CgpleHBvcnQgZnVuY3Rpb24gdHJhbnNmb3JtUHVic3BlYyhzb3VyY2UpIHsKICByZXR1cm4gcmVwbGFjZU9uY2UocmVwbGFjZU9uY2Uoc291cmNlLAogICAgJyAgZHNoX2NsaWVudDpcbiAgICBwYXRoOiAuLi9wYWNrYWdlcy9kc2hfY2xpZW50JywKICAgICcgIG1pbmlzX2hvc3Q6XG4gICAgcGF0aDogLi4vcGFja2FnZXMvbWluaXNfaG9zdFxuICBkc2hfY2xpZW50OlxuICAgIHBhdGg6IC4uL3BhY2thZ2VzL2RzaF9jbGllbnQnKSwKICAnICBhc3NldHM6XG4nLCAnICBhc3NldHM6XG4gICAgLSBhc3NldHMvbWluaXMvXG4nKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRyYW5zZm9ybUdyYWRsZShzb3VyY2UpIHsKICBsZXQgcmVzdWx0ID0gcmVwbGFjZU9uY2Uoc291cmNlLCAnICAgICAgICBhcHBsaWNhdGlvbklkID0gImlvLmdpdGh1Yi5jY2NoMW1uZXl5eS5kc2hfYXBwIicsCiAgICAnICAgICAgICBhcHBsaWNhdGlvbklkID0gImRldi5taW5pcy5hZ2VudCInKTsKICAvLyBLZWVwIEtvdGxpbiBuYW1lc3BhY2UgYW5kIGludGVudCBhY3Rpb24gbmFtZXMgdW5jaGFuZ2VkOyBvbmx5IGxhdW5jaGVyIHRhcmdldHMgbW92ZS4KICByZXN1bHQgPSByZXN1bHQucmVwbGFjZUFsbCgndGFyZ2V0UGFja2FnZT1cXCJpby5naXRodWIuY2NjaDFtbmV5eXkuZHNoX2FwcCcsICd0YXJnZXRQYWNrYWdlPVxcImRldi5taW5pcy5hZ2VudCcpOwogIHJlc3VsdCA9IHJlcGxhY2VPbmNlKHJlc3VsdCwgJyAgICAgICAgICAgIHJ1bkJ1aWxkIC0+ICJEU0ggUnVuIlxuICAgICAgICAgICAgc2lkZUJ1aWxkIC0+ICJEU0ggR28g5rWL6K+VIlxuICAgICAgICAgICAgZWxzZSAtPiAiRFNIIEdvIicsCiAgICAnICAgICAgICAgICAgcnVuQnVpbGQgLT4gIuS4quS6uiBBZ2VudCDpooTop4giXG4gICAgICAgICAgICBzaWRlQnVpbGQgLT4gIuS4quS6uiBBZ2VudCDmtYvor5UiXG4gICAgICAgICAgICBlbHNlIC0+ICLkuKrkurogQWdlbnQg5byA5Y+R54mIIicpOwogIHJldHVybiByZXN1bHQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBkaXNhYmxlVXBzdHJlYW1VcGRhdGVzKHNvdXJjZSkgewogIGxldCByZXN1bHQgPSByZXBsYWNlT25jZShzb3VyY2UsCiAgICAnZmluYWwgdXBkYXRlU291cmNlc1Byb3ZpZGVyID0gUHJvdmlkZXI8VXBkYXRlU291cmNlcz4oKHJlZikgPT4gZGVmYXVsdFVwZGF0ZVNvdXJjZXMoKSk7JywKICAgICcvLyBUaGlzIGZvcmsgaGFzIG5vIGluZGVwZW5kZW50bHkgc2lnbmVkIHVwZGF0ZSBmZWVkIHlldC5cbicKICAgICsgJ2ZpbmFsIG1pbmlzVXBkYXRlc0VuYWJsZWRQcm92aWRlciA9IFByb3ZpZGVyPGJvb2w+KChyZWYpID0+IGZhbHNlKTtcbicKICAgICsgJ2ZpbmFsIHVwZGF0ZVNvdXJjZXNQcm92aWRlciA9IFByb3ZpZGVyPFVwZGF0ZVNvdXJjZXM+KChyZWYpID0+IGNvbnN0IFVwZGF0ZVNvdXJjZXModXNlR2l0aHViQXBpOiBmYWxzZSwgbWlycm9yczogW10pKTsnKTsKICByZXN1bHQgPSByZXBsYWNlT25jZShyZXN1bHQsCiAgICAnICAgIHJlZi5vbkRpc3Bvc2UoKCkgPT4gX2NhbmNlbD8uY2FuY2VsKCkpO1xuICAgIF9sb2FkaW5nID0gX2xvYWQoKTsnLAogICAgJyAgICByZWYub25EaXNwb3NlKCgpID0+IF9jYW5jZWw/LmNhbmNlbCgpKTtcbicKICAgICsgJyAgICBpZiAoIXJlZi53YXRjaChtaW5pc1VwZGF0ZXNFbmFibGVkUHJvdmlkZXIpKSB7XG4nCiAgICArICcgICAgICBfbG9hZGluZyA9IEZ1dHVyZTx2b2lkPi52YWx1ZSgpO1xuJwogICAgKyAnICAgICAgcmV0dXJuIEFwcFVwZGF0ZVN0YXRlKFxuJwogICAgKyAnICAgICAgICBjdXJyZW50OiBBcHBWZXJzaW9uLnRyeVBhcnNlKEFwcEluZm8udmVyc2lvbikgPz8gY29uc3QgQXBwVmVyc2lvbigwLCAwLCAwKSxcbicKICAgICsgJyAgICAgICAgbG9hZGVkOiB0cnVlLCBpbnN0YWxsYWJsZTogZmFsc2UsIG5vdGljZU9ubHk6IGZhbHNlLCBhdXRvQ2hlY2s6IGZhbHNlLFxuJwogICAgKyAnICAgICAgKTtcbicKICAgICsgJyAgICB9XG4nCiAgICArICcgICAgX2xvYWRpbmcgPSBfbG9hZCgpOycpOwogIGNvbnN0IHJldHVybnMgPSB7CiAgICBzZWxlY3RJbnN0YWxsUm91dGU6ICdyZXR1cm47JywgcmVmcmVzaEluc3RhbGxTdGF0dXM6ICdyZXR1cm47JywKICAgIHJlcXVlc3RVcGRhdGVTaGl6dWt1UGVybWlzc2lvbjogJ3JldHVybjsnLCBhY2tub3dsZWRnZVVua25vd25TZWxmVXBkYXRlOiAncmV0dXJuOycsCiAgICByZWNvbmNpbGVTZWxmVXBkYXRlOiAncmV0dXJuOycsIGF1dG9DaGVja0lmRHVlOiAncmV0dXJuIGZhbHNlOycsCiAgICBjaGVjazogJ3JldHVybiBVcGRhdGVDaGVja1BoYXNlLmlkbGU7Jywgc2V0QXV0b0NoZWNrOiAncmV0dXJuOycsIHNraXBMYXRlc3Q6ICdyZXR1cm47JywKICAgIHN0YXJ0RG93bmxvYWQ6ICdyZXR1cm47JywgcmV0cnk6ICdyZXR1cm47JywgaW5zdGFsbFdpdGhTeXN0ZW06ICdyZXR1cm4gZmFsc2U7JywKICAgIGV4cG9ydEFwazogJ3JldHVybiBudWxsOycsIGluc3RhbGw6ICdyZXR1cm47JywgcmVxdWVzdEluc3RhbGxQZXJtaXNzaW9uOiAncmV0dXJuOycsCiAgICBvbkFwcFJlc3VtZWQ6ICdyZXR1cm47JywKICB9OwogIGZvciAoY29uc3QgW21ldGhvZCwgc3RvcF0gb2YgT2JqZWN0LmVudHJpZXMocmV0dXJucykpIHsKICAgIGNvbnN0IHNpZ25hdHVyZSA9IG5ldyBSZWdFeHAoYF4gICg/OkZ1dHVyZTxbXj5dKz58dm9pZCkgJHttZXRob2R9XFwoW1xcc1xcU10qP1xcKSg/OiBhc3luYyk/IFxce1xcbmAsICdnbScpOwogICAgY29uc3QgbWF0Y2hlcyA9IFsuLi5yZXN1bHQubWF0Y2hBbGwoc2lnbmF0dXJlKV07CiAgICBpZiAobWF0Y2hlcy5sZW5ndGggIT09IDEpIHRocm93IG5ldyBFcnJvcihg5LiK5ri45pu05paw5YWl5Y+j5bey5Y+Y5YyW77yM5YGc5q2i5aSE55CG77yaJHttZXRob2R9YCk7CiAgICByZXN1bHQgPSByZXN1bHQucmVwbGFjZShzaWduYXR1cmUsIG1hdGNoID0+IGAke21hdGNofSAgICBpZiAoIXJlZi5yZWFkKG1pbmlzVXBkYXRlc0VuYWJsZWRQcm92aWRlcikpICR7c3RvcH1cbmApOwogIH0KICByZXR1cm4gcmVzdWx0Owp9Cgpjb25zdCBob21lID0gYGltcG9ydCAncGFja2FnZTpmbHV0dGVyL21hdGVyaWFsLmRhcnQnOwppbXBvcnQgJ3BhY2thZ2U6Zmx1dHRlcl9yaXZlcnBvZC9mbHV0dGVyX3JpdmVycG9kLmRhcnQnOwppbXBvcnQgJy4uLy4uL3J1bnRpbWUvYW5kcm9pZF9iYWNrZ3JvdW5kX3R1cm5zLmRhcnQnOwppbXBvcnQgJy4uL21pbmlzL21pbmlzX3dvcmtiZW5jaF9wYWdlLmRhcnQnOwoKLy8gVGhlIGZvcmsgaGFzIG9uZSB3b3JrYmVuY2gsIG5vdCBhIG5lc3RlZCBvZmZpY2lhbCBjaGF0IFVJLgpjbGFzcyBNb2RlSG9tZSBleHRlbmRzIENvbnN1bWVyV2lkZ2V0IHsKICBjb25zdCBNb2RlSG9tZSh7c3VwZXIua2V5fSk7CiAgQG92ZXJyaWRlCiAgV2lkZ2V0IGJ1aWxkKEJ1aWxkQ29udGV4dCBjb250ZXh0LCBXaWRnZXRSZWYgcmVmKSB7CiAgICByZWYud2F0Y2goYW5kcm9pZEJhY2tncm91bmRUdXJuc1Byb3ZpZGVyKTsKICAgIHJldHVybiBjb25zdCBNaW5pc1dvcmtiZW5jaFBhZ2UoKTsKICB9Cn0KYDsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBwcmVwYXJlRm9yayh7IGFwcGx5ID0gZmFsc2UgfSA9IHt9KSB7CiAgY29uc3QgbG9jayA9IEpTT04ucGFyc2UoYXdhaXQgcmVhZEZpbGUocmVzb2x2ZShyb290LCAndXBzdHJlYW0ubG9jay5qc29uJyksICd1dGY4JykpOwogIGNvbnN0IGhlYWQgPSBleGVjRmlsZVN5bmMoJ2dpdCcsIFsncmV2LXBhcnNlJywgJ0hFQUQnXSwgeyBjd2Q6IGZvcmssIGVuY29kaW5nOiAndXRmOCcgfSkudHJpbSgpOwogIGlmIChoZWFkICE9PSBsb2NrLmRzaEdvLmNvbW1pdCkgdGhyb3cgbmV3IEVycm9yKCfkuIrmuLjniYjmnKzkuI7plIHlrprmj5DkuqTkuI3lkIzvvIzlgZzmraLmjqXnur/jgIInKTsKICBjb25zdCBhc3NldHMgPSBhd2FpdCBidW5kbGVXZWIoKTsKICBjb25zdCBmaWxlcyA9IG5ldyBNYXAoKTsKICAvLyBBcHBseWluZyBhbiBvdmVybGF5IG5ldmVyIGh5ZHJhdGVzIG1pc3NpbmcgR2l0IGJsb2JzIG92ZXIgdGhlIG5ldHdvcmsuCiAgY29uc3Qgb3JpZ2luYWwgPSBwYXRoID0+IGV4ZWNGaWxlU3luYygnZ2l0JywgWyctYycsICdwcm90b2NvbC5hbGxvdz1uZXZlcicsICdzaG93JywgYEhFQUQ6JHtwYXRofWBdLCB7IGN3ZDogZm9yaywgZW5jb2Rpbmc6ICd1dGY4JyB9KTsKICBmaWxlcy5zZXQoJ2FwcC9wdWJzcGVjLnlhbWwnLCB0cmFuc2Zvcm1QdWJzcGVjKG9yaWdpbmFsKCdhcHAvcHVic3BlYy55YW1sJykpKTsKICBmaWxlcy5zZXQoJ2FwcC9saWIvdWkvd2ViL21vZGVfaG9tZS5kYXJ0JywgaG9tZSk7CiAgZmlsZXMuc2V0KCdhcHAvbGliL3N0YXRlL3VwZGF0ZV9zdGF0ZS5kYXJ0JywgZGlzYWJsZVVwc3RyZWFtVXBkYXRlcyhvcmlnaW5hbCgnYXBwL2xpYi9zdGF0ZS91cGRhdGVfc3RhdGUuZGFydCcpKSk7CiAgZmlsZXMuc2V0KCdkb2NzL2FyY2hpdGVjdHVyZS5tZCcsIHJlcGxhY2VPbmNlKG9yaWdpbmFsKCdkb2NzL2FyY2hpdGVjdHVyZS5tZCcpLAogICAgJyMjIDAuIOS4gOmhteWFqOaZrycsIGAjIyDni6znq4vkuKrkurogQWdlbnQg5bel5L2c5Y+w77yI5pS554mI77yJCgpBbmRyb2lkIOW3peS9nOS4u+mhteaUueS4uiBNb2RlSG9tZSDihpIgYXBwL2xpYi91aS9taW5pcy9taW5pc193b3JrYmVuY2hfcGFnZS5kYXJ0IOKGkiDmnKzlnLAgYXNzZXRzL21pbmlzL+OAggrlj6/kv6HkuLvpobXpgJrov4cgTWluaXNIb3N0IEphdmFTY3JpcHRDaGFubmVsIOS9v+eUqCBwYWNrYWdlcy9taW5pc19ob3N0IOeahOeZveWQjeWNleahpe+8m+WQjuiAheWAn+eUqOacrOacuuaehOW7uueahCBEc2hDbGllbnQg5LiOIENoYXRUcmFuc2NyaXB044CCCuWHreaNruS7jeeUseWOn+eUn+a4oOmBk+mhteS4juacrOacuuW8leaTjuaMgeacie+8jOS4jeazqOWFpSBIVE1M44CC5q2k5YWl5Y+j5LiN55So5LqO6L+c56iL5Li75py677yM5LiN5paw5aKe5Lu75oSPIFJQQyDmiJYgU2hlbGwg5qGl44CCCue9kemhtei1hOS6p+S4juahpeWMheeUseWkluWxgiBtaW5pcy1hZ2VudCDlt6XnqIvnmoQgc2NyaXB0cy9wcmVwYXJlLWZvcmsubWpzIOeUn+aIkO+8m+WPquS/ruaUueWkluWxgua6kOaWh+S7tu+8jOWGjemHjeaWsOW6lOeUqOOAggrmm7TmlrDmjqfliLblmajpu5jorqTlhbPpl63vvIzmm7TmlrDmupDkuLrnqbrvvJvmo4Dmn6XjgIHkuIvovb3jgIHlronoo4XlkozmnYPpmZDlhaXlj6PlnYflj5flvIDlhbPpmZDliLbjgILmnKrmnaXlkK/nlKjmm7TmlrDliY3lv4XpobvphY3nva7mnKzlupTnlKjnmoTnrb7lkI3lj4rlj5HluIPpgJrpgZPjgIIK5pys5YiG5pSv5Li65byA5Y+R6ZuG5oiQ77yMQW5kcm9pZC9GbHV0dGVyIOaehOW7uuS4juecn+acuumqjOivgeW/hemhu+WNleeLrOaJp+ihjO+8m+S4iua4uOWTgeeJjOS4jumdnuebruagh+aooeWdl+WwmumcgOWPkeW4g+WuoeafpeOAggoKIyMgMC4g5LiA6aG15YWo5pmvYCkpOwogIGZpbGVzLnNldCgnYXBwL2FuZHJvaWQvYXBwL2J1aWxkLmdyYWRsZS5rdHMnLCB0cmFuc2Zvcm1HcmFkbGUob3JpZ2luYWwoJ2FwcC9hbmRyb2lkL2FwcC9idWlsZC5ncmFkbGUua3RzJykpKTsKICBmaWxlcy5zZXQoJ2FwcC9hbmRyb2lkL2FwcC9zcmMvbWFpbi9yZXMveG1sL3Nob3J0Y3V0cy54bWwnLAogICAgb3JpZ2luYWwoJ2FwcC9hbmRyb2lkL2FwcC9zcmMvbWFpbi9yZXMveG1sL3Nob3J0Y3V0cy54bWwnKS5yZXBsYWNlQWxsKCdhbmRyb2lkOnRhcmdldFBhY2thZ2U9ImlvLmdpdGh1Yi5jY2NoMW1uZXl5eS5kc2hfYXBwIicsICdhbmRyb2lkOnRhcmdldFBhY2thZ2U9ImRldi5taW5pcy5hZ2VudCInKSk7CiAgZmlsZXMuc2V0KCdhcHAvbGliL3VpL21pbmlzL21pbmlzX3dvcmtiZW5jaF9wYWdlLmRhcnQnLCBhd2FpdCByZWFkRmlsZShyZXNvbHZlKHJvb3QsICdpbnRlZ3JhdGlvbi9mbHV0dGVyL21pbmlzX3dvcmtiZW5jaF9wYWdlLmRhcnQnKSwgJ3V0ZjgnKSk7CiAgZmlsZXMuc2V0KCdhcHAvdGVzdC9taW5pc191cGRhdGVfcG9saWN5X3Rlc3QuZGFydCcsIGF3YWl0IHJlYWRGaWxlKHJlc29sdmUocm9vdCwgJ2ludGVncmF0aW9uL2ZsdXR0ZXIvbWluaXNfdXBkYXRlX3BvbGljeV90ZXN0LmRhcnQnKSwgJ3V0ZjgnKSk7CiAgZmlsZXMuc2V0KCdwYWNrYWdlcy9taW5pc19ob3N0L2xpYi9taW5pc19ob3N0LmRhcnQnLCBhd2FpdCByZWFkRmlsZShyZXNvbHZlKHJvb3QsICdpbnRlZ3JhdGlvbi9taW5pc19ob3N0L2xpYi9taW5pc19ob3N0LmRhcnQnKSwgJ3V0ZjgnKSk7CiAgZmlsZXMuc2V0KCdwYWNrYWdlcy9taW5pc19ob3N0L3B1YnNwZWMueWFtbCcsIHJlcGxhY2VPbmNlKGF3YWl0IHJlYWRGaWxlKHJlc29sdmUocm9vdCwgJ2ludGVncmF0aW9uL21pbmlzX2hvc3QvcHVic3BlYy55YW1sJyksICd1dGY4JyksCiAgICAncGF0aDogLi4vLi4vdXBzdHJlYW0vZHNoLWdvL3BhY2thZ2VzL2RzaF9jbGllbnQnLCAncGF0aDogLi4vZHNoX2NsaWVudCcpKTsKICBmaWxlcy5zZXQoJ2FwcC9hc3NldHMvbWluaXMvaW5kZXguaHRtbCcsIGFzc2V0cy5odG1sKTsKICBmaWxlcy5zZXQoJ2FwcC9hc3NldHMvbWluaXMvYXBwLmpzJywgYXNzZXRzLnNjcmlwdCk7CiAgZmlsZXMuc2V0KCdhcHAvYXNzZXRzL21pbmlzL3RoZW1lLmNzcycsIGFzc2V0cy5jc3MpOwogIGNvbnN0IHN0YXRlUGF0aCA9IHJlc29sdmUocm9vdCwgJ2J1aWxkL2ZvcmstYXBwbGllZC5qc29uJyk7CiAgY29uc3QgcHJldmlvdXMgPSBKU09OLnBhcnNlKGF3YWl0IG9wdGlvbmFsUmVhZChzdGF0ZVBhdGgpIHx8ICd7fScpOwogIGZvciAoY29uc3QgW3BhdGgsIGRlc2lyZWRdIG9mIGZpbGVzKSB7CiAgICBjb25zdCBjdXJyZW50ID0gYXdhaXQgb3B0aW9uYWxSZWFkKHJlc29sdmUoZm9yaywgcGF0aCkpOwogICAgaWYgKGN1cnJlbnQgPT09IG51bGwgfHwgY3VycmVudCA9PT0gZGVzaXJlZCB8fCBoYXNoKGN1cnJlbnQpID09PSBwcmV2aW91c1twYXRoXSkgY29udGludWU7CiAgICBsZXQgYmFzZTsKICAgIHRyeSB7IGJhc2UgPSBvcmlnaW5hbChwYXRoKTsgfSBjYXRjaCB7IHRocm93IG5ldyBFcnJvcihg55uu5qCH5bey5a2Y5Zyo5LiU6Z2e5pys5qyh5bel5YW35Yib5bu677yaJHtwYXRofWApOyB9CiAgICBpZiAoY3VycmVudCAhPT0gYmFzZSkgdGhyb3cgbmV3IEVycm9yKGDnm67moIflrZjlnKjmnKrmjqXnrqHnmoTmlLnliqjvvIzlgZzmraLopobnm5bvvJoke3BhdGh9YCk7CiAgfQogIGlmIChhcHBseSkgewogICAgLy8gUHJlZmxpZ2h0IGV2ZXJ5IHRhcmdldCBiZWZvcmUgc3RhcnRpbmcgd3JpdGVzOyBuZXZlciB0b3VjaCBhIHJ1bm5pbmcgcHJvZmlsZS4KICAgIGZvciAoY29uc3QgW3BhdGgsIHRleHRdIG9mIGZpbGVzKSB7CiAgICAgIGNvbnN0IGRlc3RpbmF0aW9uID0gcmVzb2x2ZShmb3JrLCBwYXRoKTsKICAgICAgYXdhaXQgbWtkaXIoZGlybmFtZShkZXN0aW5hdGlvbiksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogICAgICBhd2FpdCB3cml0ZUZpbGUoZGVzdGluYXRpb24sIHRleHQpOwogICAgfQogICAgYXdhaXQgbWtkaXIoZGlybmFtZShzdGF0ZVBhdGgpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICAgIGF3YWl0IHdyaXRlRmlsZShzdGF0ZVBhdGgsIEpTT04uc3RyaW5naWZ5KE9iamVjdC5mcm9tRW50cmllcyhbLi4uZmlsZXNdLm1hcCgoW3BhdGgsIHRleHRdKSA9PiBbcGF0aCwgaGFzaCh0ZXh0KV0pKSwgbnVsbCwgMikgKyAnXG4nKTsKICB9CiAgcmV0dXJuIHsgYXBwbGllZDogYXBwbHksIGNvbW1pdDogaGVhZCwgYXBwbGljYXRpb25JZDogJ2Rldi5taW5pcy5hZ2VudCcsIGZpbGVzOiBbLi4uZmlsZXMua2V5cygpXSB9Owp9CgppZiAocHJvY2Vzcy5hcmd2WzFdID09PSBmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpIHsKICBjb25zb2xlLmxvZyhKU09OLnN0cmluZ2lmeShhd2FpdCBwcmVwYXJlRm9yayh7IGFwcGx5OiBwcm9jZXNzLmFyZ3YuaW5jbHVkZXMoJy0tYXBwbHknKSB9KSwgbnVsbCwgMikpOwp9Cg==
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
+import { bundleWeb } from './build-web.mjs';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const fork = resolve(root, 'upstream/dsh-go');
+const hash = text => createHash('sha256').update(text).digest('hex');
+const optionalRead = async path => { try { return await readFile(path, 'utf8'); } catch (e) { if (e.code === 'ENOENT') return null; throw e; } };
+
+export function replaceOnce(text, before, after) {
+  if (text.split(before).length !== 2) throw new Error('上游接缝发生变化，停止以免错误覆盖。');
+  return text.replace(before, after);
+}
+
+export function transformPubspec(source) {
+  return replaceOnce(replaceOnce(source,
+    '  dsh_client:\n    path: ../packages/dsh_client',
+    '  minis_host:\n    path: ../packages/minis_host\n  dsh_client:\n    path: ../packages/dsh_client'),
+  '  assets:\n', '  assets:\n    - assets/minis/\n');
+}
+
+export function transformGradle(source) {
+  let result = replaceOnce(source, '        applicationId = "io.github.ccch1mneyyy.dsh_app"',
+    '        applicationId = "dev.minis.agent"');
+  // Keep Kotlin namespace and intent action names unchanged; only launcher targets move.
+  result = result.replaceAll('targetPackage=\\"io.github.ccch1mneyyy.dsh_app', 'targetPackage=\\"dev.minis.agent');
+  result = replaceOnce(result, '            runBuild -> "DSH Run"\n            sideBuild -> "DSH Go 测试"\n            else -> "DSH Go"',
+    '            runBuild -> "个人 Agent 预览"\n            sideBuild -> "个人 Agent 测试"\n            else -> "个人 Agent 开发版"');
+  return result;
+}
+
+export function disableUpstreamUpdates(source) {
+  let result = replaceOnce(source,
+    'final updateSourcesProvider = Provider<UpdateSources>((ref) => defaultUpdateSources());',
+    '// This fork has no independently signed update feed yet.\n'
+    + 'final minisUpdatesEnabledProvider = Provider<bool>((ref) => false);\n'
+    + 'final updateSourcesProvider = Provider<UpdateSources>((ref) => const UpdateSources(useGithubApi: false, mirrors: []));');
+  result = replaceOnce(result,
+    '    ref.onDispose(() => _cancel?.cancel());\n    _loading = _load();',
+    '    ref.onDispose(() => _cancel?.cancel());\n'
+    + '    if (!ref.watch(minisUpdatesEnabledProvider)) {\n'
+    + '      _loading = Future<void>.value();\n'
+    + '      return AppUpdateState(\n'
+    + '        current: AppVersion.tryParse(AppInfo.version) ?? const AppVersion(0, 0, 0),\n'
+    + '        loaded: true, installable: false, noticeOnly: false, autoCheck: false,\n'
+    + '      );\n'
+    + '    }\n'
+    + '    _loading = _load();');
+  const returns = {
+    selectInstallRoute: 'return;', refreshInstallStatus: 'return;',
+    requestUpdateShizukuPermission: 'return;', acknowledgeUnknownSelfUpdate: 'return;',
+    reconcileSelfUpdate: 'return;', autoCheckIfDue: 'return false;',
+    check: 'return UpdateCheckPhase.idle;', setAutoCheck: 'return;', skipLatest: 'return;',
+    startDownload: 'return;', retry: 'return;', installWithSystem: 'return false;',
+    exportApk: 'return null;', install: 'return;', requestInstallPermission: 'return;',
+    onAppResumed: 'return;',
+  };
+  for (const [method, stop] of Object.entries(returns)) {
+    const signature = new RegExp(`^  (?:Future<[^>]+>|void) ${method}\\([\\s\\S]*?\\)(?: async)? \\{\\n`, 'gm');
+    const matches = [...result.matchAll(signature)];
+    if (matches.length !== 1) throw new Error(`上游更新入口已变化，停止处理：${method}`);
+    result = result.replace(signature, match => `${match}    if (!ref.read(minisUpdatesEnabledProvider)) ${stop}\n`);
+  }
+  return result;
+}
+
+const home = `import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../runtime/android_background_turns.dart';
+import '../minis/minis_workbench_page.dart';
+
+// The fork has one workbench, not a nested official chat UI.
+class ModeHome extends ConsumerWidget {
+  const ModeHome({super.key});
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    ref.watch(androidBackgroundTurnsProvider);
+    return const MinisWorkbenchPage();
+  }
+}
+`;
+
+export async function prepareFork({ apply = false } = {}) {
+  const lock = JSON.parse(await readFile(resolve(root, 'upstream.lock.json'), 'utf8'));
+  const head = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: fork, encoding: 'utf8' }).trim();
+  if (head !== lock.dshGo.commit) throw new Error('上游版本与锁定提交不同，停止接线。');
+  const assets = await bundleWeb();
+  const files = new Map();
+  // Applying an overlay never hydrates missing Git blobs over the network.
+  const original = path => execFileSync('git', ['-c', 'protocol.allow=never', 'show', `HEAD:${path}`], { cwd: fork, encoding: 'utf8' });
+  files.set('app/pubspec.yaml', transformPubspec(original('app/pubspec.yaml')));
+  files.set('app/lib/ui/web/mode_home.dart', home);
+  files.set('app/lib/state/update_state.dart', disableUpstreamUpdates(original('app/lib/state/update_state.dart')));
+  files.set('docs/architecture.md', replaceOnce(original('docs/architecture.md'),
+    '## 0. 一页全景', `## 独立个人 Agent 工作台（改版）
+
+Android 工作主页改为 ModeHome → app/lib/ui/minis/minis_workbench_page.dart → 本地 assets/minis/。
+可信主页通过 MinisHost JavaScriptChannel 使用 packages/minis_host 的白名单桥；后者借用本机构建的 DshClient 与 ChatTranscript。
+凭据仍由原生渠道页与本机引擎持有，不注入 HTML。此入口不用于远程主机，不新增任意 RPC 或 Shell 桥。
+网页资产与桥包由外层 minis-agent 工程的 scripts/prepare-fork.mjs 生成；只修改外层源文件，再重新应用。
+更新控制器默认关闭，更新源为空；检查、下载、安装和权限入口均受开关限制。未来启用更新前必须配置本应用的签名及发布通道。
+本分支为开发集成，Android/Flutter 构建与真机验证必须单独执行；上游品牌与非目标模块尚需发布审查。
+
+## 0. 一页全景`));
+  files.set('app/android/app/build.gradle.kts', transformGradle(original('app/android/app/build.gradle.kts')));
+  files.set('app/android/app/src/main/res/xml/shortcuts.xml',
+    original('app/android/app/src/main/res/xml/shortcuts.xml').replaceAll('android:targetPackage="io.github.ccch1mneyyy.dsh_app"', 'android:targetPackage="dev.minis.agent"'));
+  files.set('app/lib/ui/minis/minis_workbench_page.dart', await readFile(resolve(root, 'integration/flutter/minis_workbench_page.dart'), 'utf8'));
+  files.set('app/test/minis_update_policy_test.dart', await readFile(resolve(root, 'integration/flutter/minis_update_policy_test.dart'), 'utf8'));
+  files.set('packages/minis_host/lib/minis_host.dart', await readFile(resolve(root, 'integration/minis_host/lib/minis_host.dart'), 'utf8'));
+  files.set('packages/minis_host/pubspec.yaml', replaceOnce(await readFile(resolve(root, 'integration/minis_host/pubspec.yaml'), 'utf8'),
+    'path: ../../upstream/dsh-go/packages/dsh_client', 'path: ../dsh_client'));
+  files.set('app/assets/minis/index.html', assets.html);
+  files.set('app/assets/minis/app.js', assets.script);
+  files.set('app/assets/minis/theme.css', assets.css);
+  const statePath = resolve(root, 'build/fork-applied.json');
+  const previous = JSON.parse(await optionalRead(statePath) || '{}');
+  for (const [path, desired] of files) {
+    const current = await optionalRead(resolve(fork, path));
+    if (current === null || current === desired || hash(current) === previous[path]) continue;
+    let base;
+    try { base = original(path); } catch { throw new Error(`目标已存在且非本次工具创建：${path}`); }
+    if (current !== base) throw new Error(`目标存在未接管的改动，停止覆盖：${path}`);
+  }
+  if (apply) {
+    // Preflight every target before starting writes; never touch a running profile.
+    for (const [path, text] of files) {
+      const destination = resolve(fork, path);
+      await mkdir(dirname(destination), { recursive: true });
+      await writeFile(destination, text);
+    }
+    await mkdir(dirname(statePath), { recursive: true });
+    await writeFile(statePath, JSON.stringify(Object.fromEntries([...files].map(([path, text]) => [path, hash(text)])), null, 2) + '\n');
+  }
+  return { applied: apply, commit: head, applicationId: 'dev.minis.agent', files: [...files.keys()] };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  console.log(JSON.stringify(await prepareFork({ apply: process.argv.includes('--apply') }), null, 2));
+}

@@ -1,1 +1,47 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyByZWFkRmlsZSB9IGZyb20gJ25vZGU6ZnMvcHJvbWlzZXMnOwppbXBvcnQgeyBwYXJzZSB9IGZyb20gJ3lhbWwnOwppbXBvcnQgeyBjaGVja291dFBsYW4gfSBmcm9tICcuLi9zY3JpcHRzL2Jvb3RzdHJhcC11cHN0cmVhbS5tanMnOwppbXBvcnQgeyBmbHV0dGVyRGVmYXVsdHMsIHNka1BhY2thZ2VzIH0gZnJvbSAnLi4vc2NyaXB0cy9jaS1hbmRyb2lkLm1qcyc7Cgp0ZXN0KCd1cHN0cmVhbSBwcmVwYXJhdGlvbiBjaGVja3Mgb3V0IHRoZSBpbW11dGFibGUgY29tbWl0LCBuZXZlciBhIG1vdmluZyBtYWluJywgKCkgPT4gewogIGNvbnN0IGNvbW1pdCA9ICdhJy5yZXBlYXQoNDApOwogIGNvbnN0IHBsYW4gPSBjaGVja291dFBsYW4oeyByZXBvc2l0b3J5OiAnaHR0cHM6Ly9naXRodWIuY29tL2NjY2gxbW5leXl5L2RzaC1Hby5naXQnLCBjb21taXQgfSwgJy90ZXN0L3Vwc3RyZWFtJyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChwbGFuWzFdLCBbJy1DJywgJy90ZXN0L3Vwc3RyZWFtJywgJ2ZldGNoJywgJy0tZGVwdGgnLCAnMScsICdvcmlnaW4nLCBjb21taXRdKTsKICBhc3NlcnQuZXF1YWwocGxhblsyXS5hdCgtMSksIGNvbW1pdCk7CiAgYXNzZXJ0LnRocm93cygoKSA9PiBjaGVja291dFBsYW4oeyByZXBvc2l0b3J5OiAnaHR0cHM6Ly9leGFtcGxlLmNvbS9yZXBvJywgY29tbWl0IH0sICcvdGVzdCcpKTsKfSk7Cgp0ZXN0KCdBbmRyb2lkIHBhY2thZ2VzIGNvbWUgZnJvbSBGbHV0dGVyIGRlZmF1bHRzIHBsdXMgdGhlIGxhdW5jaGVyIE5ESywgd2l0aG91dCBlbXVsYXRvcicsICgpID0+IHsKICBjb25zdCBkZWZhdWx0cyA9IGZsdXR0ZXJEZWZhdWx0cygndmFsIGNvbXBpbGVTZGtWZXJzaW9uOiBJbnQgPSAzNlxudmFsIG5ka1ZlcnNpb246IFN0cmluZyA9ICIyOC4yLjEzNjc2MzU4IicpOwogIGNvbnN0IHBhY2thZ2VzID0gc2RrUGFja2FnZXMoZGVmYXVsdHMsICcyOS4wLjEyMzQ1Njc4Jyk7CiAgYXNzZXJ0Lm9rKHBhY2thZ2VzLmluY2x1ZGVzKCduZGs7MjguMi4xMzY3NjM1OCcpKTsKICBhc3NlcnQub2socGFja2FnZXMuaW5jbHVkZXMoJ25kazsyOS4wLjEyMzQ1Njc4JykpOwogIGFzc2VydC5vayhwYWNrYWdlcy5pbmNsdWRlcygncGxhdGZvcm1zO2FuZHJvaWQtMzYnKSk7CiAgYXNzZXJ0Lm9rKHBhY2thZ2VzLmV2ZXJ5KHAgPT4gIS9lbXVsYXRvcnxzeXN0ZW0taW1hZ2VzLy50ZXN0KHApKSk7CiAgYXNzZXJ0LnRocm93cygoKSA9PiBmbHV0dGVyRGVmYXVsdHMoJ3Vua25vd24gZnV0dXJlIGZvcm1hdCcpKTsKfSk7Cgp0ZXN0KCd3b3JrZmxvdyBpcyBtYW51YWxseSB0cmlnZ2VyZWQsIHJlYWQtb25seSBhbmQgaGFzIG5vIHNpZ25pbmcgc2VjcmV0IG9yIHB1Ymxpc2hpbmcgc3RlcCcsIGFzeW5jICgpID0+IHsKICBjb25zdCB3b3JrZmxvdyA9IGF3YWl0IHJlYWRGaWxlKG5ldyBVUkwoJy4uLy5naXRodWIvd29ya2Zsb3dzL2FuZHJvaWQtdGVzdC55bWwnLCBpbXBvcnQubWV0YS51cmwpLCAndXRmOCcpOwogIGNvbnN0IGNvbmZpZyA9IHBhcnNlKHdvcmtmbG93KTsKICBhc3NlcnQuZGVlcEVxdWFsKGNvbmZpZy5vbiwgeyB3b3JrZmxvd19kaXNwYXRjaDogbnVsbCB9KTsKICBhc3NlcnQuZGVlcEVxdWFsKGNvbmZpZy5wZXJtaXNzaW9ucywgeyBjb250ZW50czogJ3JlYWQnIH0pOwogIGFzc2VydC5lcXVhbChjb25maWcuam9icy5hbmRyb2lkWydydW5zLW9uJ10sICd1YnVudHUtMjQuMDQnKTsKICBhc3NlcnQub2soY29uZmlnLmpvYnMuYW5kcm9pZC5zdGVwcy5ldmVyeShzdGVwID0+ICFzdGVwLnVzZXMgfHwgL0BbYS1mMC05XXs0MH0kLy50ZXN0KHN0ZXAudXNlcykpKTsKICBhc3NlcnQubWF0Y2god29ya2Zsb3csIC93b3JrZmxvd19kaXNwYXRjaDovKTsKICBhc3NlcnQubWF0Y2god29ya2Zsb3csIC9jb250ZW50czogcmVhZC8pOwogIGFzc2VydC5tYXRjaCh3b3JrZmxvdywgL3BlcnNpc3QtY3JlZGVudGlhbHM6IGZhbHNlLyk7CiAgYXNzZXJ0LmRvZXNOb3RNYXRjaCh3b3JrZmxvdywgL1xiKHB1c2h8cHVsbF9yZXF1ZXN0fHB1bGxfcmVxdWVzdF90YXJnZXQpOnxjb250ZW50czogd3JpdGV8c2VjcmV0c1wuLyk7CiAgYXNzZXJ0Lm1hdGNoKHdvcmtmbG93LCAv5p6E5bu65a6M5pW0IEFSTTY0IOW8leaTjui/kOihjOaXti8pOwp9KTsKCnRlc3QoJ2Nsb3VkIG5wbSBkb3dubG9hZHMgdXNlIHRoZSBwdWJsaWMgcmVnaXN0cnkgYW5kIHJldGFpbiBpbnRlZ3JpdHkgcGlucycsIGFzeW5jICgpID0+IHsKICBjb25zdCBsb2NrID0gSlNPTi5wYXJzZShhd2FpdCByZWFkRmlsZShuZXcgVVJMKCcuLi9wYWNrYWdlLWxvY2suanNvbicsIGltcG9ydC5tZXRhLnVybCksICd1dGY4JykpOwogIGZvciAoY29uc3QgW3BhdGgsIHBrZ10gb2YgT2JqZWN0LmVudHJpZXMobG9jay5wYWNrYWdlcykpIHsKICAgIGlmICghcGF0aCkgY29udGludWU7CiAgICBhc3NlcnQuZXF1YWwobmV3IFVSTChwa2cucmVzb2x2ZWQpLmhvc3RuYW1lLCAncmVnaXN0cnkubnBtanMub3JnJyk7CiAgICBhc3NlcnQubWF0Y2gocGtnLmludGVncml0eSwgL15zaGE1MTItLyk7CiAgfQp9KTsK
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { parse } from 'yaml';
+import { checkoutPlan } from '../scripts/bootstrap-upstream.mjs';
+import { flutterDefaults, sdkPackages } from '../scripts/ci-android.mjs';
+
+test('upstream preparation checks out the immutable commit, never a moving main', () => {
+  const commit = 'a'.repeat(40);
+  const plan = checkoutPlan({ repository: 'https://github.com/ccch1mneyyy/dsh-Go.git', commit }, '/test/upstream');
+  assert.deepEqual(plan[1], ['-C', '/test/upstream', 'fetch', '--depth', '1', 'origin', commit]);
+  assert.equal(plan[2].at(-1), commit);
+  assert.throws(() => checkoutPlan({ repository: 'https://example.com/repo', commit }, '/test'));
+});
+
+test('Android packages come from Flutter defaults plus the launcher NDK, without emulator', () => {
+  const defaults = flutterDefaults('val compileSdkVersion: Int = 36\nval ndkVersion: String = "28.2.13676358"');
+  const packages = sdkPackages(defaults, '29.0.12345678');
+  assert.ok(packages.includes('ndk;28.2.13676358'));
+  assert.ok(packages.includes('ndk;29.0.12345678'));
+  assert.ok(packages.includes('platforms;android-36'));
+  assert.ok(packages.every(p => !/emulator|system-images/.test(p)));
+  assert.throws(() => flutterDefaults('unknown future format'));
+});
+
+test('workflow is manually triggered, read-only and has no signing secret or publishing step', async () => {
+  const workflow = await readFile(new URL('../.github/workflows/android-test.yml', import.meta.url), 'utf8');
+  const config = parse(workflow);
+  assert.deepEqual(config.on, { workflow_dispatch: null });
+  assert.deepEqual(config.permissions, { contents: 'read' });
+  assert.equal(config.jobs.android['runs-on'], 'ubuntu-24.04');
+  assert.ok(config.jobs.android.steps.every(step => !step.uses || /@[a-f0-9]{40}$/.test(step.uses)));
+  assert.match(workflow, /workflow_dispatch:/);
+  assert.match(workflow, /contents: read/);
+  assert.match(workflow, /persist-credentials: false/);
+  assert.doesNotMatch(workflow, /\b(push|pull_request|pull_request_target):|contents: write|secrets\./);
+  assert.match(workflow, /构建完整 ARM64 引擎运行时/);
+});
+
+test('cloud npm downloads use the public registry and retain integrity pins', async () => {
+  const lock = JSON.parse(await readFile(new URL('../package-lock.json', import.meta.url), 'utf8'));
+  for (const [path, pkg] of Object.entries(lock.packages)) {
+    if (!path) continue;
+    assert.equal(new URL(pkg.resolved).hostname, 'registry.npmjs.org');
+    assert.match(pkg.integrity, /^sha512-/);
+  }
+});

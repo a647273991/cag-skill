@@ -1,1 +1,37 @@
-aW1wb3J0IHsgbWtkaXIsIHJlYWRGaWxlLCBzdGF0IH0gZnJvbSAnbm9kZTpmcy9wcm9taXNlcyc7CmltcG9ydCB7IGV4ZWNGaWxlU3luYyB9IGZyb20gJ25vZGU6Y2hpbGRfcHJvY2Vzcyc7CmltcG9ydCB7IHJlc29sdmUsIGRpcm5hbWUgfSBmcm9tICdub2RlOnBhdGgnOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnOwoKY29uc3Qgcm9vdCA9IGZpbGVVUkxUb1BhdGgobmV3IFVSTCgnLi4vJywgaW1wb3J0Lm1ldGEudXJsKSk7CgpleHBvcnQgZnVuY3Rpb24gY2hlY2tvdXRQbGFuKGxvY2ssIGRlc3RpbmF0aW9uKSB7CiAgaWYgKGxvY2sucmVwb3NpdG9yeSAhPT0gJ2h0dHBzOi8vZ2l0aHViLmNvbS9jY2NoMW1uZXl5eS9kc2gtR28uZ2l0JwogICAgICB8fCAhL15bYS1mMC05XXs0MH0kLy50ZXN0KGxvY2suY29tbWl0KSkgdGhyb3cgbmV3IEVycm9yKCfor7flhYjmoLjlr7nkuIrmuLjku5PlupPkuI7lrozmlbTmj5DkuqTlk4jluIzjgIInKTsKICByZXR1cm4gWwogICAgWydjbG9uZScsICctLWZpbHRlcj1ibG9iOm5vbmUnLCAnLS1uby1jaGVja291dCcsICctLWRlcHRoJywgJzEnLCAnLS1uby10YWdzJywgbG9jay5yZXBvc2l0b3J5LCBkZXN0aW5hdGlvbl0sCiAgICBbJy1DJywgZGVzdGluYXRpb24sICdmZXRjaCcsICctLWRlcHRoJywgJzEnLCAnb3JpZ2luJywgbG9jay5jb21taXRdLAogICAgWyctQycsIGRlc3RpbmF0aW9uLCAnY2hlY2tvdXQnLCAnLWInLCAnbWluaXMtYWdlbnQtd29ya2JlbmNoJywgbG9jay5jb21taXRdLAogIF07Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBib290c3RyYXBVcHN0cmVhbSgpIHsKICBjb25zdCB7IGRzaEdvOiBsb2NrIH0gPSBKU09OLnBhcnNlKGF3YWl0IHJlYWRGaWxlKHJlc29sdmUocm9vdCwgJ3Vwc3RyZWFtLmxvY2suanNvbicpLCAndXRmOCcpKTsKICBjb25zdCBkZXN0aW5hdGlvbiA9IHJlc29sdmUocm9vdCwgJ3Vwc3RyZWFtL2RzaC1nbycpOwogIGNvbnN0IGdpdCA9IGFyZ3MgPT4gZXhlY0ZpbGVTeW5jKCdnaXQnLCBhcmdzLCB7IGN3ZDogcm9vdCwKICAgIGVudjogeyAuLi5wcm9jZXNzLmVudiwgR0lUX1RFUk1JTkFMX1BST01QVDogJzAnIH0sIHN0ZGlvOiAnaW5oZXJpdCcgfSk7CiAgbGV0IGV4aXN0aW5nOwogIHRyeSB7IGV4aXN0aW5nID0gYXdhaXQgc3RhdChkZXN0aW5hdGlvbik7IH0gY2F0Y2ggKGVycm9yKSB7IGlmIChlcnJvci5jb2RlICE9PSAnRU5PRU5UJykgdGhyb3cgZXJyb3I7IH0KICBpZiAoIWV4aXN0aW5nKSB7CiAgICBhd2FpdCBta2RpcihkaXJuYW1lKGRlc3RpbmF0aW9uKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgICBmb3IgKGNvbnN0IGNvbW1hbmQgb2YgY2hlY2tvdXRQbGFuKGxvY2ssIGRlc3RpbmF0aW9uKSkgZ2l0KGNvbW1hbmQpOwogIH0KICBjb25zdCBvdXRwdXQgPSBhcmdzID0+IGV4ZWNGaWxlU3luYygnZ2l0JywgWyctQycsIGRlc3RpbmF0aW9uLCAuLi5hcmdzXSwgeyBlbmNvZGluZzogJ3V0ZjgnIH0pLnRyaW0oKTsKICBpZiAocmVzb2x2ZShvdXRwdXQoWydyZXYtcGFyc2UnLCAnLS1zaG93LXRvcGxldmVsJ10pKSAhPT0gZGVzdGluYXRpb24KICAgICAgfHwgb3V0cHV0KFsncmV2LXBhcnNlJywgJ0hFQUQnXSkgIT09IGxvY2suY29tbWl0KSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoJ+W3suacieS4iua4uOWJr+acrOS4jeespuWQiOmUgeWumueJiOacrO+8m+acquWIh+WIhuaUr+aIluimhuebluaUueWKqOOAgicpOwogIH0KICBjb25zb2xlLmxvZygn5LiK5ri45o+Q5Lqk5bey56Gu6K6k77yb5pyq5omn6KGM5YW25Lit55qE5p6E5bu66ISa5pys44CCJyk7Cn0KCmlmIChwcm9jZXNzLmFyZ3ZbMV0gPT09IGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSkgYXdhaXQgYm9vdHN0cmFwVXBzdHJlYW0oKTsK
+import { mkdir, readFile, stat } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+
+export function checkoutPlan(lock, destination) {
+  if (lock.repository !== 'https://github.com/ccch1mneyyy/dsh-Go.git'
+      || !/^[a-f0-9]{40}$/.test(lock.commit)) throw new Error('请先核对上游仓库与完整提交哈希。');
+  return [
+    ['clone', '--filter=blob:none', '--no-checkout', '--depth', '1', '--no-tags', lock.repository, destination],
+    ['-C', destination, 'fetch', '--depth', '1', 'origin', lock.commit],
+    ['-C', destination, 'checkout', '-b', 'minis-agent-workbench', lock.commit],
+  ];
+}
+
+export async function bootstrapUpstream() {
+  const { dshGo: lock } = JSON.parse(await readFile(resolve(root, 'upstream.lock.json'), 'utf8'));
+  const destination = resolve(root, 'upstream/dsh-go');
+  const git = args => execFileSync('git', args, { cwd: root,
+    env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }, stdio: 'inherit' });
+  let existing;
+  try { existing = await stat(destination); } catch (error) { if (error.code !== 'ENOENT') throw error; }
+  if (!existing) {
+    await mkdir(dirname(destination), { recursive: true });
+    for (const command of checkoutPlan(lock, destination)) git(command);
+  }
+  const output = args => execFileSync('git', ['-C', destination, ...args], { encoding: 'utf8' }).trim();
+  if (resolve(output(['rev-parse', '--show-toplevel'])) !== destination
+      || output(['rev-parse', 'HEAD']) !== lock.commit) {
+    throw new Error('已有上游副本不符合锁定版本；未切分支或覆盖改动。');
+  }
+  console.log('上游提交已确认；未执行其中的构建脚本。');
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) await bootstrapUpstream();

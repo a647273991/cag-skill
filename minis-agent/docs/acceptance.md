@@ -1,1 +1,16 @@
-IyDnrKzkuIDpmLbmrrXpqozmlLYKCuS7peS4i+mhueebruWFqOmDqOmcgOimgeWPr+inguWvn+ivgeaNru+8jOS4jeS7pee8luivkeaIkOWKn+S7o+abv+S4muWKoeaIkOWKn+OAggoKLSBbIF0g54us56uL5YyF5ZCN5LiO5a2Y5YKo77yM5LiN6KaG55uWIERTSEdvIOaIluWOnyBBUEvjgIIKLSBbIF0g6aaW6aG144CB5bqV6YOo5a+86Iiq44CB6aG555uu5LiO56m66Ze05YWl5Y+j5L+d55WZ55So5oi35Y6f55WM6Z2i55qE6KeG6KeJ44CCCi0gWyBdIOaooeWei+mFjee9ruS4gOasoe+8jOecn+WunuaooeWei+ivt+axguaciea1geW8j+e7k+aenOOAgeWksei0peaPkOekuuS4juWPlua2iOOAggotIFsgXSDmiafooYzkuIDkuKrnnJ/lrp7lt6XlhbfvvIznlYzpnaLlsZXnpLrlj4LmlbDjgIHmjojmnYPjgIHnu5PmnpzvvJvmi5Lnu53lkI7kuI3miafooYzjgIIKLSBbIF0g6YeN5ZCv5bqU55So5ZCO5Lya6K+d44CB6aG555uu5ZKM5Lqn54mp6K6w5b2V5L+d55WZ44CCCi0gWyBdIOaWsOS8muivneiDvee7p+aJv+aYjuehruS/neWtmOeahOmhueebrueKtuaAge+8jOW5tuWPr+i/vea6r+WOn+Wni+S8muivneOAggotIFsgXSDkuI3lkIzpobnnm67lj4ogQWdlbnQg56eB5Lq66K6w5b+G6buY6K6k5LiN55u45LqS5rOE6Zyy44CCCi0gWyBdIOaWree6v+OAgeacquefpeWbnuaJp+S4jemHjeWkjeWPkemAgeaPkOekuuivjeaIlumHjeaUvuW3peWFt+OAggotIFsgXSDnlJ/miJDnmoTnqbrpl7TmsqHmnInkuLvnlYzpnaLmoaXmjqXmnYPpmZDvvIzkuI3og73or7vlj5bmqKHlnovlh63mja7jgIIKLSBbIF0g5YiG5Yir5oql5ZGK5Y2V5rWL44CB5p6E5bu644CB55yf5py644CB55yf5a6e5qih5Z6L6LCD55So55qE6aqM6K+B57uT5p6c44CCCgrmqKHlnosgQVBJIOa1i+ivlemcgOimgeeUqOaIt+S4u+WKqOmFjee9rueahOWHreaNru+8m+S4jeW+l+WAn+eUqOW9k+WJjeWuv+S4u+W3suS/neWtmOWvhumSpeOAgueUn+aIkOWuieijheWMheS4jeetieS6juW3sumAmui/h+S4iui/sOmqjOaUtuOAggo=
+# 第一阶段验收
+
+以下项目全部需要可观察证据，不以编译成功代替业务成功。
+
+- [ ] 独立包名与存储，不覆盖 DSHGo 或原 APK。
+- [ ] 首页、底部导航、项目与空间入口保留用户原界面的视觉。
+- [ ] 模型配置一次，真实模型请求有流式结果、失败提示与取消。
+- [ ] 执行一个真实工具，界面展示参数、授权、结果；拒绝后不执行。
+- [ ] 重启应用后会话、项目和产物记录保留。
+- [ ] 新会话能继承明确保存的项目状态，并可追溯原始会话。
+- [ ] 不同项目及 Agent 私人记忆默认不相互泄露。
+- [ ] 断线、未知回执不重复发送提示词或重放工具。
+- [ ] 生成的空间没有主界面桥接权限，不能读取模型凭据。
+- [ ] 分别报告单测、构建、真机、真实模型调用的验证结果。
+
+模型 API 测试需要用户主动配置的凭据；不得借用当前宿主已保存密钥。生成安装包不等于已通过上述验收。

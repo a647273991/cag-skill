@@ -1,1 +1,25 @@
-aW1wb3J0IHRlc3QgZnJvbSAnbm9kZTp0ZXN0JzsKaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnOwppbXBvcnQgeyByZWFkRmlsZSB9IGZyb20gJ25vZGU6ZnMvcHJvbWlzZXMnOwppbXBvcnQgeyBjcmVhdGVIYXNoIH0gZnJvbSAnbm9kZTpjcnlwdG8nOwoKdGVzdCgncHJlc2VydmUgdGhlIGV4YWN0IFVJIGV4dHJhY3RlZCBmcm9tIHRoZSB1c2VyIEFQSycsIGFzeW5jICgpID0+IHsKICBjb25zdCByb290ID0gbmV3IFVSTCgnLi4vcmVmZXJlbmNlLycsIGltcG9ydC5tZXRhLnVybCk7CiAgY29uc3QgcHJvdmVuYW5jZSA9IEpTT04ucGFyc2UoYXdhaXQgcmVhZEZpbGUobmV3IFVSTCgncHJvdmVuYW5jZS5qc29uJywgcm9vdCksICd1dGY4JykpOwogIGNvbnN0IHVpID0gYXdhaXQgcmVhZEZpbGUobmV3IFVSTCgnb3JpZ2luYWwtdWkuaHRtbCcsIHJvb3QpKTsKICBhc3NlcnQuZXF1YWwoY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKHVpKS5kaWdlc3QoJ2hleCcpLCBwcm92ZW5hbmNlLnVpU2hhMjU2KTsKICBhc3NlcnQuZXF1YWwocHJvdmVuYW5jZS5hcGtTaGEyNTYsICc0YjFhMWYwYjY4YWUwZjNjZDIyMjU1YTExNjgyZDRhZjcyNTEyZDM5ZjU0NDMwY2FjZmNjNTA1YzcyYTUxN2ZhJyk7Cn0pOwoKdGVzdCgnd29ya2luZyBVSSByZXRhaW5zIHRoZSBvcmlnaW5hbCBzdHlsZXNoZWV0IGFuZCBkb2N1bWVudCBza2VsZXRvbicsIGFzeW5jICgpID0+IHsKICBjb25zdCByb290ID0gbmV3IFVSTCgnLi4vJywgaW1wb3J0Lm1ldGEudXJsKTsKICBjb25zdCBvcmlnaW5hbCA9IGF3YWl0IHJlYWRGaWxlKG5ldyBVUkwoJ3JlZmVyZW5jZS9vcmlnaW5hbC11aS5odG1sJywgcm9vdCksICd1dGY4Jyk7CiAgY29uc3QgaHRtbCA9IGF3YWl0IHJlYWRGaWxlKG5ldyBVUkwoJ3dlYi9pbmRleC5odG1sJywgcm9vdCksICd1dGY4Jyk7CiAgY29uc3QgY3NzID0gYXdhaXQgcmVhZEZpbGUobmV3IFVSTCgnd2ViL3RoZW1lLmNzcycsIHJvb3QpLCAndXRmOCcpOwogIGFzc2VydC5lcXVhbChjc3MsIG9yaWdpbmFsLm1hdGNoKC88c3R5bGU+KFtcc1xTXSo/KTxcL3N0eWxlPi8pWzFdKTsKICBjb25zdCBvbGRTa2VsZXRvbiA9IG9yaWdpbmFsLnJlcGxhY2UoLzxzdHlsZT5bXHNcU10qPzxcL3N0eWxlPi8sICcnKS5yZXBsYWNlKC88c2NyaXB0Pltcc1xTXSo/PFwvc2NyaXB0Pi8sICcnKTsKICBjb25zdCBza2VsZXRvbiA9IGh0bWwucmVwbGFjZSgnPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSJ0aGVtZS5jc3MiPicsICcnKS5yZXBsYWNlKCc8c2NyaXB0IHR5cGU9Im1vZHVsZSIgc3JjPSJhcHAuanMiPjwvc2NyaXB0PicsICcnKTsKICBhc3NlcnQuZXF1YWwoc2tlbGV0b24udHJpbUVuZCgpLCBvbGRTa2VsZXRvbi50cmltRW5kKCkpOwogIGNvbnN0IHNjcmlwdCA9IGF3YWl0IHJlYWRGaWxlKG5ldyBVUkwoJ3dlYi9hcHAuanMnLCByb290KSwgJ3V0ZjgnKTsKICBhc3NlcnQuZG9lc05vdE1hdGNoKHNjcmlwdCwgL05cLmFza1wofHdpbmRvd1wub25BSVxzKj0vKTsKfSk7Cg==
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+
+test('preserve the exact UI extracted from the user APK', async () => {
+  const root = new URL('../reference/', import.meta.url);
+  const provenance = JSON.parse(await readFile(new URL('provenance.json', root), 'utf8'));
+  const ui = await readFile(new URL('original-ui.html', root));
+  assert.equal(createHash('sha256').update(ui).digest('hex'), provenance.uiSha256);
+  assert.equal(provenance.apkSha256, '4b1a1f0b68ae0f3cd22255a11682d4af72512d39f54430cacfcc505c72a517fa');
+});
+
+test('working UI retains the original stylesheet and document skeleton', async () => {
+  const root = new URL('../', import.meta.url);
+  const original = await readFile(new URL('reference/original-ui.html', root), 'utf8');
+  const html = await readFile(new URL('web/index.html', root), 'utf8');
+  const css = await readFile(new URL('web/theme.css', root), 'utf8');
+  assert.equal(css, original.match(/<style>([\s\S]*?)<\/style>/)[1]);
+  const oldSkeleton = original.replace(/<style>[\s\S]*?<\/style>/, '').replace(/<script>[\s\S]*?<\/script>/, '');
+  const skeleton = html.replace('<link rel="stylesheet" href="theme.css">', '').replace('<script type="module" src="app.js"></script>', '');
+  assert.equal(skeleton.trimEnd(), oldSkeleton.trimEnd());
+  const script = await readFile(new URL('web/app.js', root), 'utf8');
+  assert.doesNotMatch(script, /N\.ask\(|window\.onAI\s*=/);
+});

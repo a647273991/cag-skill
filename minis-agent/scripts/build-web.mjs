@@ -1,1 +1,27 @@
-aW1wb3J0IHsgYnVpbGQgfSBmcm9tICdlc2J1aWxkJzsKaW1wb3J0IHsgcmVhZEZpbGUsIHdyaXRlRmlsZSwgbWtkaXIgfSBmcm9tICdub2RlOmZzL3Byb21pc2VzJzsKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJzsKCmNvbnN0IHJvb3QgPSBuZXcgVVJMKCcuLi8nLCBpbXBvcnQubWV0YS51cmwpOwpleHBvcnQgY29uc3QgcG9saWN5ID0gImRlZmF1bHQtc3JjICdub25lJzsgc2NyaXB0LXNyYyAnc2VsZic7IHN0eWxlLXNyYyAnc2VsZicgJ3Vuc2FmZS1pbmxpbmUnOyBpbWctc3JjICdzZWxmJyBkYXRhOjsgY29ubmVjdC1zcmMgJ25vbmUnOyBmcmFtZS1zcmMgJ25vbmUnOyBvYmplY3Qtc3JjICdub25lJzsgYmFzZS11cmkgJ25vbmUnOyBmb3JtLWFjdGlvbiAnbm9uZSciOwoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGJ1bmRsZVdlYigpIHsKICBjb25zdCByZXN1bHQgPSBhd2FpdCBidWlsZCh7IGVudHJ5UG9pbnRzOiBbZmlsZVVSTFRvUGF0aChuZXcgVVJMKCd3ZWIvYXBwLmpzJywgcm9vdCkpXSwKICAgIGJ1bmRsZTogdHJ1ZSwgZm9ybWF0OiAnaWlmZScsIHRhcmdldDogJ2Nocm9tZTEwMCcsIHdyaXRlOiBmYWxzZSwgY2hhcnNldDogJ3V0ZjgnLCBsZWdhbENvbW1lbnRzOiAnaW5saW5lJyB9KTsKICBjb25zdCBzb3VyY2UgPSBhd2FpdCByZWFkRmlsZShuZXcgVVJMKCd3ZWIvaW5kZXguaHRtbCcsIHJvb3QpLCAndXRmOCcpOwogIHJldHVybiB7CiAgICBodG1sOiBzb3VyY2UucmVwbGFjZSgnPHRpdGxlPicsIGA8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVNlY3VyaXR5LVBvbGljeSIgY29udGVudD0iJHtwb2xpY3l9Ij48dGl0bGU+YCkKICAgICAgLnJlcGxhY2UoJzxzY3JpcHQgdHlwZT0ibW9kdWxlIiBzcmM9ImFwcC5qcyI+PC9zY3JpcHQ+JywgJzxzY3JpcHQgc3JjPSJhcHAuanMiPjwvc2NyaXB0PicpLAogICAgc2NyaXB0OiByZXN1bHQub3V0cHV0RmlsZXNbMF0udGV4dCwKICAgIGNzczogYXdhaXQgcmVhZEZpbGUobmV3IFVSTCgnd2ViL3RoZW1lLmNzcycsIHJvb3QpLCAndXRmOCcpLAogIH07Cn0KCmlmIChwcm9jZXNzLmFyZ3ZbMV0gPT09IGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSkgewogIGNvbnN0IGFzc2V0cyA9IGF3YWl0IGJ1bmRsZVdlYigpOwogIGF3YWl0IG1rZGlyKG5ldyBVUkwoJ2J1aWxkL3dlYi8nLCByb290KSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgZm9yIChjb25zdCBbbmFtZSwgdGV4dF0gb2YgT2JqZWN0LmVudHJpZXMoeyAnaW5kZXguaHRtbCc6IGFzc2V0cy5odG1sLCAnYXBwLmpzJzogYXNzZXRzLnNjcmlwdCwgJ3RoZW1lLmNzcyc6IGFzc2V0cy5jc3MgfSkpIHsKICAgIGF3YWl0IHdyaXRlRmlsZShuZXcgVVJMKGBidWlsZC93ZWIvJHtuYW1lfWAsIHJvb3QpLCB0ZXh0KTsKICB9CiAgY29uc29sZS5sb2coJ+W3sueUn+aIkCBXZWJWaWV3IOacrOWcsOi1hOS6p++8m+WwmuS4jeS7o+ihqCBBUEsg5oiW55yf5py66aqM6K+B6YCa6L+H44CCJyk7Cn0K
+import { build } from 'esbuild';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+const root = new URL('../', import.meta.url);
+export const policy = "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'";
+
+export async function bundleWeb() {
+  const result = await build({ entryPoints: [fileURLToPath(new URL('web/app.js', root))],
+    bundle: true, format: 'iife', target: 'chrome100', write: false, charset: 'utf8', legalComments: 'inline' });
+  const source = await readFile(new URL('web/index.html', root), 'utf8');
+  return {
+    html: source.replace('<title>', `<meta http-equiv="Content-Security-Policy" content="${policy}"><title>`)
+      .replace('<script type="module" src="app.js"></script>', '<script src="app.js"></script>'),
+    script: result.outputFiles[0].text,
+    css: await readFile(new URL('web/theme.css', root), 'utf8'),
+  };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const assets = await bundleWeb();
+  await mkdir(new URL('build/web/', root), { recursive: true });
+  for (const [name, text] of Object.entries({ 'index.html': assets.html, 'app.js': assets.script, 'theme.css': assets.css })) {
+    await writeFile(new URL(`build/web/${name}`, root), text);
+  }
+  console.log('已生成 WebView 本地资产；尚不代表 APK 或真机验证通过。');
+}

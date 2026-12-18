@@ -1,1 +1,67 @@
-aW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXJfcml2ZXJwb2QvZmx1dHRlcl9yaXZlcnBvZC5kYXJ0JzsKaW1wb3J0ICdwYWNrYWdlOmZsdXR0ZXJfdGVzdC9mbHV0dGVyX3Rlc3QuZGFydCc7CmltcG9ydCAncGFja2FnZTpzaGFyZWRfcHJlZmVyZW5jZXMvc2hhcmVkX3ByZWZlcmVuY2VzLmRhcnQnOwoKaW1wb3J0ICcuLi9saWIvc3RhdGUvdXBkYXRlX3N0YXRlLmRhcnQnOwoKdm9pZCBtYWluKCkgewogIFRlc3RXaWRnZXRzRmx1dHRlckJpbmRpbmcuZW5zdXJlSW5pdGlhbGl6ZWQoKTsKCiAgdGVzdCgnZGV2ZWxvcG1lbnQgZm9yayBleHBvc2VzIG5vIHVwc3RyZWFtIG1ldGFkYXRhIGVuZHBvaW50cycsICgpIHsKICAgIGZpbmFsIGNvbnRhaW5lciA9IFByb3ZpZGVyQ29udGFpbmVyKCk7CiAgICBhZGRUZWFyRG93bihjb250YWluZXIuZGlzcG9zZSk7CiAgICBleHBlY3QoY29udGFpbmVyLnJlYWQobWluaXNVcGRhdGVzRW5hYmxlZFByb3ZpZGVyKSwgaXNGYWxzZSk7CiAgICBmaW5hbCBzb3VyY2VzID0gY29udGFpbmVyLnJlYWQodXBkYXRlU291cmNlc1Byb3ZpZGVyKTsKICAgIGV4cGVjdChzb3VyY2VzLnVzZUdpdGh1YkFwaSwgaXNGYWxzZSk7CiAgICBleHBlY3Qoc291cmNlcy5taXJyb3JzLCBpc0VtcHR5KTsKICAgIGV4cGVjdChzb3VyY2VzLmZlZWQsIGlzTnVsbCk7CiAgICBleHBlY3Qoc291cmNlcy5tZXRhZGF0YUVuZHBvaW50cygpLCBpc0VtcHR5KTsKICB9KTsKCiAgdGVzdCgnZGlzYWJsZWQgdXBkYXRlIGVudHJ5IHBvaW50cyB0b3VjaCBubyBIVFRQLCBjYWNoZSBvciBuYXRpdmUgaW5zdGFsbGVyJywgKCkgYXN5bmMgewogICAgU2hhcmVkUHJlZmVyZW5jZXMuc2V0TW9ja0luaXRpYWxWYWx1ZXMoeyd1cGRhdGVfYXV0b19jaGVjayc6IHRydWV9KTsKICAgIGZpbmFsIHRvdWNoZWQgPSA8U3RyaW5nPltdOwogICAgTmV2ZXIgdW5leHBlY3RlZChTdHJpbmcgc2VydmljZSkgewogICAgICB0b3VjaGVkLmFkZChzZXJ2aWNlKTsKICAgICAgdGhyb3cgU3RhdGVFcnJvcignRGlzYWJsZWQgdXBkYXRlcyBtdXN0IG5vdCBhY2Nlc3MgJHNlcnZpY2UnKTsKICAgIH0KCiAgICBmaW5hbCBjb250YWluZXIgPSBQcm92aWRlckNvbnRhaW5lcihvdmVycmlkZXM6IFsKICAgICAgdXBkYXRlSHR0cFByb3ZpZGVyLm92ZXJyaWRlV2l0aCgocmVmKSA9PiB1bmV4cGVjdGVkKCdodHRwJykpLAogICAgICB1cGRhdGVJbnN0YWxsZXJQcm92aWRlci5vdmVycmlkZVdpdGgoKHJlZikgPT4gdW5leHBlY3RlZCgnaW5zdGFsbGVyJykpLAogICAgICBwcml2aWxlZ2VkSW5zdGFsbGVyUHJvdmlkZXIub3ZlcnJpZGVXaXRoKChyZWYpID0+IHVuZXhwZWN0ZWQoJ3ByaXZpbGVnZWQnKSksCiAgICAgIHVwZGF0ZURpcmVjdG9yeVByb3ZpZGVyLm92ZXJyaWRlV2l0aCgocmVmKSA9PiB1bmV4cGVjdGVkKCdjYWNoZScpKSwKICAgIF0pOwogICAgYWRkVGVhckRvd24oY29udGFpbmVyLmRpc3Bvc2UpOwogICAgZmluYWwgc3RhdGUgPSBjb250YWluZXIucmVhZChhcHBVcGRhdGVQcm92aWRlcik7CiAgICBmaW5hbCBjb250cm9sbGVyID0gY29udGFpbmVyLnJlYWQoYXBwVXBkYXRlUHJvdmlkZXIubm90aWZpZXIpOwogICAgYXdhaXQgY29udHJvbGxlci5yZWFkeTsKICAgIGV4cGVjdChzdGF0ZS5sb2FkZWQsIGlzVHJ1ZSk7CiAgICBleHBlY3Qoc3RhdGUuaW5zdGFsbGFibGUsIGlzRmFsc2UpOwogICAgZXhwZWN0KHN0YXRlLmNoZWNrYWJsZSwgaXNGYWxzZSk7CiAgICBleHBlY3Qoc3RhdGUuYXV0b0NoZWNrLCBpc0ZhbHNlKTsKICAgIGV4cGVjdChzdGF0ZS5sYXRlc3QsIGlzTnVsbCk7CgogICAgY29udHJvbGxlci5zZWxlY3RJbnN0YWxsUm91dGUoc3RhdGUuaW5zdGFsbFJvdXRlKTsKICAgIGV4cGVjdChhd2FpdCBjb250cm9sbGVyLmF1dG9DaGVja0lmRHVlKCksIGlzRmFsc2UpOwogICAgZXhwZWN0KGF3YWl0IGNvbnRyb2xsZXIuY2hlY2soKSwgVXBkYXRlQ2hlY2tQaGFzZS5pZGxlKTsKICAgIGF3YWl0IGNvbnRyb2xsZXIucmVmcmVzaEluc3RhbGxTdGF0dXMoKTsKICAgIGF3YWl0IGNvbnRyb2xsZXIucmVxdWVzdFVwZGF0ZVNoaXp1a3VQZXJtaXNzaW9uKCk7CiAgICBhd2FpdCBjb250cm9sbGVyLmFja25vd2xlZGdlVW5rbm93blNlbGZVcGRhdGUoKTsKICAgIGF3YWl0IGNvbnRyb2xsZXIucmVjb25jaWxlU2VsZlVwZGF0ZSgpOwogICAgYXdhaXQgY29udHJvbGxlci5zZXRBdXRvQ2hlY2sodHJ1ZSk7CiAgICBhd2FpdCBjb250cm9sbGVyLnNraXBMYXRlc3QoKTsKICAgIGF3YWl0IGNvbnRyb2xsZXIuc3RhcnREb3dubG9hZCgpOwogICAgYXdhaXQgY29udHJvbGxlci5yZXRyeSgpOwogICAgZXhwZWN0KGF3YWl0IGNvbnRyb2xsZXIuaW5zdGFsbFdpdGhTeXN0ZW0oKSwgaXNGYWxzZSk7CiAgICBleHBlY3QoYXdhaXQgY29udHJvbGxlci5leHBvcnRBcGsoKSwgaXNOdWxsKTsKICAgIGF3YWl0IGNvbnRyb2xsZXIuaW5zdGFsbCgpOwogICAgYXdhaXQgY29udHJvbGxlci5yZXF1ZXN0SW5zdGFsbFBlcm1pc3Npb24oKTsKICAgIGF3YWl0IGNvbnRyb2xsZXIub25BcHBSZXN1bWVkKCk7CiAgICBleHBlY3QodG91Y2hlZCwgaXNFbXB0eSk7CiAgICBleHBlY3QoY29udGFpbmVyLnJlYWQoYXBwVXBkYXRlUHJvdmlkZXIpLmF1dG9DaGVjaywgaXNGYWxzZSk7CiAgICAvLyBUaGUgZGlzYWJsZWQgZm9yayBtdXN0IG5vdCByZXdyaXRlIGV2ZW4gYSBwcmV2aW91c2x5IGVuYWJsZWQgcHJlZmVyZW5jZS4KICAgIGZpbmFsIHByZWZzID0gYXdhaXQgU2hhcmVkUHJlZmVyZW5jZXMuZ2V0SW5zdGFuY2UoKTsKICAgIGV4cGVjdChwcmVmcy5nZXRCb29sKCd1cGRhdGVfYXV0b19jaGVjaycpLCBpc1RydWUpOwogIH0pOwp9Cg==
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../lib/state/update_state.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('development fork exposes no upstream metadata endpoints', () {
+    final container = ProviderContainer();
+    addTearDown(container.dispose);
+    expect(container.read(minisUpdatesEnabledProvider), isFalse);
+    final sources = container.read(updateSourcesProvider);
+    expect(sources.useGithubApi, isFalse);
+    expect(sources.mirrors, isEmpty);
+    expect(sources.feed, isNull);
+    expect(sources.metadataEndpoints(), isEmpty);
+  });
+
+  test('disabled update entry points touch no HTTP, cache or native installer', () async {
+    SharedPreferences.setMockInitialValues({'update_auto_check': true});
+    final touched = <String>[];
+    Never unexpected(String service) {
+      touched.add(service);
+      throw StateError('Disabled updates must not access $service');
+    }
+
+    final container = ProviderContainer(overrides: [
+      updateHttpProvider.overrideWith((ref) => unexpected('http')),
+      updateInstallerProvider.overrideWith((ref) => unexpected('installer')),
+      privilegedInstallerProvider.overrideWith((ref) => unexpected('privileged')),
+      updateDirectoryProvider.overrideWith((ref) => unexpected('cache')),
+    ]);
+    addTearDown(container.dispose);
+    final state = container.read(appUpdateProvider);
+    final controller = container.read(appUpdateProvider.notifier);
+    await controller.ready;
+    expect(state.loaded, isTrue);
+    expect(state.installable, isFalse);
+    expect(state.checkable, isFalse);
+    expect(state.autoCheck, isFalse);
+    expect(state.latest, isNull);
+
+    controller.selectInstallRoute(state.installRoute);
+    expect(await controller.autoCheckIfDue(), isFalse);
+    expect(await controller.check(), UpdateCheckPhase.idle);
+    await controller.refreshInstallStatus();
+    await controller.requestUpdateShizukuPermission();
+    await controller.acknowledgeUnknownSelfUpdate();
+    await controller.reconcileSelfUpdate();
+    await controller.setAutoCheck(true);
+    await controller.skipLatest();
+    await controller.startDownload();
+    await controller.retry();
+    expect(await controller.installWithSystem(), isFalse);
+    expect(await controller.exportApk(), isNull);
+    await controller.install();
+    await controller.requestInstallPermission();
+    await controller.onAppResumed();
+    expect(touched, isEmpty);
+    expect(container.read(appUpdateProvider).autoCheck, isFalse);
+    // The disabled fork must not rewrite even a previously enabled preference.
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getBool('update_auto_check'), isTrue);
+  });
+}

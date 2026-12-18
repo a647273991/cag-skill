@@ -1,1 +1,11 @@
-bmFtZTogbWluaXNfaG9zdApkZXNjcmlwdGlvbjogUmVzdHJpY3RlZCBKU09OIGJyaWRnZSBmcm9tIGEgbG9jYWwgd29ya2JlbmNoIHRvIGEgYm9ycm93ZWQgRHNoQ2xpZW50Lgp2ZXJzaW9uOiAwLjEuMApwdWJsaXNoX3RvOiBub25lCmVudmlyb25tZW50OgogIHNkazogXjMuMTEuMApkZXBlbmRlbmNpZXM6CiAgZHNoX2NsaWVudDoKICAgIHBhdGg6IC4uLy4uL3Vwc3RyZWFtL2RzaC1nby9wYWNrYWdlcy9kc2hfY2xpZW50CmRldl9kZXBlbmRlbmNpZXM6CiAgdGVzdDogXjEuMjYuMAo=
+name: minis_host
+description: Restricted JSON bridge from a local workbench to a borrowed DshClient.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ^3.11.0
+dependencies:
+  dsh_client:
+    path: ../../upstream/dsh-go/packages/dsh_client
+dev_dependencies:
+  test: ^1.26.0
