@@ -60,7 +60,7 @@ export async function ciAndroid(stage) {
     run('bash', ['-c',
       'set -euo pipefail\n'
       + 'sudo apt-get update -q\n'
-      + 'apt-get download fonts-noto-cjk=1:20230817+repack1-3\n'
+      + 'apt-get download fonts-noto-cjk=1:20230817+repack1-3 fonts-noto-cjk-extra=1:20230817+repack1-3\n'
       + 'for deb in fonts-noto-cjk*.deb; do dpkg-deb -x "$deb" unpacked; done\n'
       + 'mkdir -p "$HOME/test-fonts"\n'
       + 'cp unpacked/usr/share/fonts/opentype/noto/NotoSansCJK-{Regular,Bold,Light}.ttc "$HOME/test-fonts/"\n',
