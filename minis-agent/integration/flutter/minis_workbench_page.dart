@@ -84,7 +84,9 @@ class _MinisWorkbenchPageState extends ConsumerState<MinisWorkbenchPage> {
         'value': {'connected': connection != null, 'generation': _generation}});
     }
     if (!_documentTrusted || _error != null ||
-        controller == null || connection == null) return;
+        controller == null || connection == null) {
+      return;
+    }
     final generation = _generation;
     _host = MinisHost(connection.client, (frame) {
       _emit(controller, generation, frame);
@@ -134,7 +136,9 @@ class _MinisWorkbenchPageState extends ConsumerState<MinisWorkbenchPage> {
         },
         onPageFinished: (url) {
           if (!mounted || !identical(controller, _controller) ||
-              url != _trustedUrl || _error != null) return;
+              url != _trustedUrl || _error != null) {
+            return;
+          }
           setState(() => _loading = false);
         },
         onWebResourceError: (error) {
@@ -285,7 +289,9 @@ class _MinisWorkbenchPageState extends ConsumerState<MinisWorkbenchPage> {
               'window.backPlus ? window.backPlus() : false')
               .timeout(const Duration(seconds: 2));
           if (!mounted || !identical(controller, _controller) ||
-              generation != _generation) return;
+              generation != _generation) {
+            return;
+          }
           if (handled == true || handled == 'true') return;
         } on Object {
           // A failed back query is not replayed; native back remains available.
