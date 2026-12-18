@@ -68,6 +68,9 @@ jobs:
       - name: 配置必要 Android SDK（不安装模拟器）
         working-directory: minis-agent
         run: node scripts/ci-android.mjs sdk
+      - name: 安装与上游一致的测试字体
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs fonts
       - name: Flutter 类型检查与桥包测试
         working-directory: minis-agent
         run: node scripts/ci-android.mjs analyze

@@ -1,0 +1,92 @@
+name: 构建个人 Agent 测试 APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: minis-android-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  FLUTTER_VERSION: 3.47.7
+  NODE_VERSION: 24.22.3
+  DSH_MAVEN_MIRRORS: '0'
+  PUB_HOSTED_URL: https://pub.dev
+  FLUTTER_STORAGE_BASE_URL: https://storage.googleapis.com
+  DART_SUPPRESS_ANALYTICS: 'true'
+  CI: 'true'
+
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: 读取本仓库（不保留登录凭据）
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: minis-agent/package-lock.json
+      - name: Java
+        uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Flutter
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          gradle-version: 9.3.1
+      - name: 安装网页测试依赖（禁用安装脚本）
+        working-directory: minis-agent
+        run: |
+          npm ci --ignore-scripts --registry=https://registry.npmjs.org || {
+            echo "npm ci failed, falling back to npm install" >&2
+            npm install --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+          }
+      - name: 网页离线测试
+        working-directory: minis-agent
+        run: npm test
+      - name: 获取固定上游源码
+        working-directory: minis-agent
+        run: npm run upstream:prepare
+      - name: 应用独立工作台改动
+        working-directory: minis-agent
+        run: npm run fork:apply
+      - name: 配置必要 Android SDK（不安装模拟器）
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs sdk
+      - name: 安装与上游一致的测试字体
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs fonts
+      - name: Flutter 类型检查与桥包测试
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs analyze
+      - name: 构建完整 ARM64 引擎运行时
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs runtime
+      - name: 构建开发 APK（不使用发布密钥或私有素材）
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs apk
+      - name: 核对包名、签名与文件哈希
+        working-directory: minis-agent
+        run: node scripts/ci-android.mjs collect
+      - name: 保存测试安装包（非正式发布）
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: minis-agent-arm64-test
+          path: minis-agent/build/android/
+          if-no-files-found: error
+          retention-days: 7

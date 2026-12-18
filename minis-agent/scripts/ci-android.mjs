@@ -55,11 +55,24 @@ export async function ciAndroid(stage) {
       `sdk.dir=${config.sdk}\nflutter.sdk=${config.flutter}\n`);
     run('flutter', ['config', '--no-analytics', '--android-sdk', config.sdk]);
     run('flutter', ['precache', '--android']);
+  } else if (stage === 'fonts') {
+    // Upstream test config requires the exact Noto CJK faces.
+    run('bash', ['-c',
+      'set -euo pipefail\n'
+      + 'sudo apt-get update -q\n'
+      + 'apt-get download fonts-noto-cjk=1:20230817+repack1-3\n'
+      + 'for deb in fonts-noto-cjk*.deb; do dpkg-deb -x "$deb" unpacked; done\n'
+      + 'mkdir -p "$HOME/test-fonts"\n'
+      + 'cp unpacked/usr/share/fonts/opentype/noto/NotoSansCJK-{Regular,Bold,Light}.ttc "$HOME/test-fonts/"\n',
+    ], { cwd: resolve(fork, 'runtime') });
   } else if (stage === 'analyze') {
     run('flutter', ['pub', 'get'], { cwd: resolve(fork, 'app') });
     // Old home-mode tests target the upstream UI intentionally replaced by this fork.
     run('flutter', ['analyze', '--no-pub', 'lib/ui/minis', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });
-    run('flutter', ['test', '--no-pub', '--reporter=github', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });
+    run('flutter', ['test', '--no-pub', '--reporter=github', 'test/minis_update_policy_test.dart'], {
+      cwd: resolve(fork, 'app'),
+      env: { DSH_TEST_FONT_DIR: resolve(process.env.HOME || '', 'test-fonts') },
+    });
     const bridge = resolve(root, 'integration/minis_host');
     run('dart', ['pub', 'get'], { cwd: bridge });
     run('dart', ['analyze'], { cwd: bridge });
