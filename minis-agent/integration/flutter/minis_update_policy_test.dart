@@ -8,8 +8,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('development fork exposes no upstream metadata endpoints', () {
-    final container = ProviderContainer();
-    addTearDown(container.dispose);
+    final container = ProviderContainer.test();
     expect(container.read(minisUpdatesEnabledProvider), isFalse);
     final sources = container.read(updateSourcesProvider);
     expect(sources.useGithubApi, isFalse);
@@ -26,13 +25,12 @@ void main() {
       throw StateError('Disabled updates must not access $service');
     }
 
-    final container = ProviderContainer(overrides: [
+    final container = ProviderContainer.test(overrides: [
       updateHttpProvider.overrideWith((ref) => unexpected('http')),
       updateInstallerProvider.overrideWith((ref) => unexpected('installer')),
       privilegedInstallerProvider.overrideWith((ref) => unexpected('privileged')),
       updateDirectoryProvider.overrideWith((ref) => unexpected('cache')),
     ]);
-    addTearDown(container.dispose);
     final state = container.read(appUpdateProvider);
     final controller = container.read(appUpdateProvider.notifier);
     await controller.ready;

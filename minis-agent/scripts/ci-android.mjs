@@ -58,8 +58,8 @@ export async function ciAndroid(stage) {
   } else if (stage === 'analyze') {
     run('flutter', ['pub', 'get'], { cwd: resolve(fork, 'app') });
     // Old home-mode tests target the upstream UI intentionally replaced by this fork.
-    run('flutter', ['analyze', '--no-pub', 'lib/ui/minis'], { cwd: resolve(fork, 'app') });
-    run('flutter', ['test', '--no-pub', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });
+    run('flutter', ['analyze', '--no-pub', 'lib/ui/minis', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });
+    run('flutter', ['test', '--no-pub', '--reporter=github', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });
     const bridge = resolve(root, 'integration/minis_host');
     run('dart', ['pub', 'get'], { cwd: bridge });
     run('dart', ['analyze'], { cwd: bridge });
