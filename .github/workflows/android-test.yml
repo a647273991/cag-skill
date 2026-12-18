@@ -23,9 +23,6 @@ jobs:
   android:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
-    defaults:
-      run:
-        working-directory: minis-agent
     steps:
       - name: 读取本仓库（不保留登录凭据）
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -53,22 +50,35 @@ jobs:
         with:
           gradle-version: 9.3.1
       - name: 安装网页测试依赖（禁用安装脚本）
-        run: npm ci --ignore-scripts
+        working-directory: minis-agent
+        run: |
+          npm ci --ignore-scripts --registry=https://registry.npmjs.org || {
+            echo "npm ci failed, falling back to npm install" >&2
+            npm install --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+          }
       - name: 网页离线测试
+        working-directory: minis-agent
         run: npm test
       - name: 获取固定上游源码
+        working-directory: minis-agent
         run: npm run upstream:prepare
       - name: 应用独立工作台改动
+        working-directory: minis-agent
         run: npm run fork:apply
       - name: 配置必要 Android SDK（不安装模拟器）
+        working-directory: minis-agent
         run: node scripts/ci-android.mjs sdk
       - name: Flutter 类型检查与桥包测试
+        working-directory: minis-agent
         run: node scripts/ci-android.mjs analyze
       - name: 构建完整 ARM64 引擎运行时
+        working-directory: minis-agent
         run: node scripts/ci-android.mjs runtime
       - name: 构建开发 APK（不使用发布密钥或私有素材）
+        working-directory: minis-agent
         run: node scripts/ci-android.mjs apk
       - name: 核对包名、签名与文件哈希
+        working-directory: minis-agent
         run: node scripts/ci-android.mjs collect
       - name: 保存测试安装包（非正式发布）
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
