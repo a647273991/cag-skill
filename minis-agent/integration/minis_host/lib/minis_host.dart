@@ -10,6 +10,8 @@ class _Rejected implements Exception {
 
 class _Watch {
   final transcript = ChatTranscript();
+  ModelSelection? selected;
+  bool credentialMissing = false;
   StreamSubscription<DshEvent>? subscription;
   SessionFollowEpoch? epoch;
   bool ready = false;
@@ -114,6 +116,21 @@ class MinisHost {
               watch.epoch = event.followEpoch;
               watch.ended = false;
               watch.ready = true;
+              watch.selected = event.projections.nextModel;
+              // A bounded history window may omit selection records. The
+              // projection covers its cut; only newer records can supersede it.
+              for (final record in event.events.whereType<ModelSelectedEvent>()) {
+                if (record.selection != null &&
+                    (event.projections.nextModel == null || record.seq > event.projections.asOfSeq)) {
+                  watch.selected = record.selection;
+                }
+              }
+              watch.credentialMissing = false;
+            } else if (event is ModelSelectedEvent && event.selection != null) {
+              watch.selected = event.selection;
+              watch.credentialMissing = false;
+            } else if (event is SessionErrorEvent) {
+              watch.credentialMissing = _missingCredential(event.message);
             } else if (event is ConnectionStateEvent &&
                 event.state != DshConnectionState.connected) {
               watch.ready = false;
@@ -228,10 +245,20 @@ class MinisHost {
           }]};
       case 'model.set':
         final sid = _string(p, 'sessionId');
-        _watched(sid, ready: true);
+        final watch = _watched(sid, ready: true);
+        final epoch = watch.epoch;
+        final previousSelection = watch.selected;
         final result = await client.setModelResult(sid,
           provider: _string(p, 'provider'), model: _string(p, 'model'),
           reasoningEffort: _optional(p, 'reasoningEffort'));
+        if (identical(_watches[sid], watch) && watch.current) {
+          // A newer event or resync is stronger evidence than a late RPC reply.
+          if (identical(watch.epoch, epoch) && identical(watch.selected, previousSelection)) {
+            watch.selected = result.selected;
+            watch.credentialMissing = false;
+          }
+          emit(_view(sid, watch));
+        }
         return {'selected': result.selected.toJson(),
           'defaultSave': result.defaultSave == null ? null :
             {'status': result.defaultSave!.status.name}};
@@ -245,6 +272,8 @@ class MinisHost {
     final inbox = t.inbox;
     return {'v': 1, 'event': 'session', 'value': {
       'sessionId': sid, 'running': t.running, 'ready': watch.current,
+      'selected': watch.selected?.toJson(),
+      'credentialMissing': watch.credentialMissing,
       'hasMoreHistory': t.hasMoreHistory,
       'queuedInputs': inbox.length,
       'queuedRequestIds': [for (final queued in inbox)
@@ -258,7 +287,9 @@ class MinisHost {
           'seq': item.seq, 'reasoning': item.reasoning, 'streaming': item.streaming},
         ToolChatItem() => {'key': item.key, 'kind': 'tool', 'text': item.resultText,
           'name': item.name, 'arguments': item.arguments, 'status': item.status.name},
-        NoticeChatItem() => {'key': item.key, 'kind': 'notice', 'text': item.text},
+        NoticeChatItem() => {'key': item.key, 'kind': 'notice', 'text': item.text,
+          'credentialMissing': item.kind == 'error' &&
+            (item.failure?.code == 'MISSING_CREDENTIAL' || _missingCredential(item.text))},
       }],
       'pendingApprovals': [for (final r in t.pendingApprovals.values)
         {'eventId': r.eventId, 'toolName': r.toolName, 'reason': r.describe('zh')}],
@@ -270,6 +301,10 @@ class MinisHost {
             'multiSelect': q.multiSelect}]}],
     }};
   }
+
+  static bool _missingCredential(String message) =>
+      RegExp(r'\bno api key\b|\bmissing api key\b|\bapi key (?:is )?not (?:set|configured)\b',
+        caseSensitive: false).hasMatch(message);
 
   Future<void> dispose() async {
     _disposed = true;

@@ -14,6 +14,12 @@ export function attachAgentWorkbench(ui) {
   const current = () => ui.location();
   const chatAt = () => db.chats[current().id];
   const viewAt = () => sessions.views.get(chatAt()?.engine?.sessionId);
+  const sessionModelLabel = () => {
+    const selected = chatAt()?.engine?.selected;
+    if (!selected) return chatAt()?.engine ? '尚未确认，请核对会话' : '创建后由引擎确认';
+    return `${selected.provider} · ${selected.model}${viewAt()?.ready ? '' : '（上次确认）'}`;
+  };
+  const credentialHint = '该错误表示当时所用渠道缺少 API Key。配置其他渠道不会自动切换旧会话；请切换本会话模型，或到模型渠道设置补充对应凭据。不会自动切换或重发。';
   const report = (error, index = current().id) => {
     const message = error instanceof HostError ? error.message : '本机保存或界面处理失败；请先核对，不会自动重发。';
     errors.set(index, message);
@@ -71,7 +77,8 @@ export function attachAgentWorkbench(ui) {
         ? c.engine.requests[item.requestId]?.displayText ?? item.text : item.text;
       if (item.kind === 'tool') return box(`<details><summary>${e(item.name)} · ${e(item.status)}</summary>`
         + `<small>调用参数</small><pre class="txt">${e(item.arguments)}</pre><small>宿主结果</small><pre class="txt">${e(text)}</pre></details>`);
-      if (item.kind === 'notice') return hint(e(text));
+      if (item.kind === 'notice') return hint(e(text))
+        + (item.credentialMissing || /\bno api key\b|\bmissing api key\b/i.test(text) ? hint(credentialHint) : '');
       return `<p class="txt ${item.kind === 'user' ? 'mine' : ''}">${e(text)}</p>`
         + (item.streaming ? hint('正在生成…') : '');
     }).join('') : c.msg.map((text, i) => `<p class="txt ${c.roles?.[i] ? '' : 'mine'}">${e(text)}</p>`).join('');
@@ -86,6 +93,7 @@ export function attachAgentWorkbench(ui) {
       box(hint(e(r.questions.map(q => q.question).join('；')))
         + b(`question:${encodeURIComponent(r.eventId)}`, '回答问题'))).join('');
     return cap(b('switch', e(a?.name || '选择 Agent') + ' ˅'), b('context', '对话管理'))
+      + ui.line('engine-model', 'bot', '切换本会话模型', sessionModelLabel())
       + (c.p >= 0 ? ui.line(`project:${c.p}`, 'folder', db.projects[c.p]?.name || '项目') : '')
       + hint(host.available ? '对话与工具结果由 DSH 引擎保存；关联资料会发给你配置的模型。' : '开发界面 · 尚未接入宿主，不可执行 Agent 任务。')
       + (c.from != null ? ui.line(`chat:${c.from}`, 'back', `续接自 ${db.chats[c.from]?.n || '原会话'}`) : '')
@@ -96,6 +104,7 @@ export function attachAgentWorkbench(ui) {
       + (c.engine && !view?.ready ? hint('当前显示本地缓存；请核对会话后再操作。') : '')
       + (c.engine?.hasMoreHistory ? hint('还有更早的引擎历史，当前只是已读取窗口；未删除原始档案。') + b('engine-history', '读取更早原文') : '')
       + (errors.has(id) ? hint(e(errors.get(id))) : '')
+      + (view?.credentialMissing ? hint(credentialHint) + b('config', '模型渠道设置') : '')
       + (c.engine ? b('engine-check', '核对会话') : '');
   }
 
@@ -103,7 +112,7 @@ export function attachAgentWorkbench(ui) {
     sheet('对话管理', hint('长期历史由引擎保留。续接只携带允许共享的项目状态和显式来源原文；尚未实现语义检索或自动压缩。')
       + ui.line('forward', 'new', '续接新对话') + ui.line('rename', 'edit', '重命名')
       + ui.line('context-preview', 'note', '查看将发送的关联资料')
-      + ui.line('engine-model', 'bot', '本会话模型', chatAt().engine?.selected?.model || '使用引擎默认')
+      + ui.line('engine-model', 'bot', '本会话模型', sessionModelLabel())
       + ui.line('engine-check', 'search', '核对会话回执') + ui.line('config', 'prefs', '模型渠道设置'));
   }
 
@@ -111,7 +120,8 @@ export function attachAgentWorkbench(ui) {
     requireHost();
     const catalog = await host.call('models.list');
     const list = catalog.models || [];
-    sheet('选择本会话模型', hint('目录来自当前引擎；此处不读取或填写密钥。')
+    sheet('选择本会话模型', hint('当前会话：' + e(sessionModelLabel()))
+      + hint('目录来自当前引擎；配置渠道不会自动切换旧会话。选择后只切换模型，不重发消息；引擎也可能将其保存为新会话默认。此处不读取或填写密钥。')
       + (list.length ? list.map((m, i) => ui.line(`pick-model:${i}`, 'bot', m.name, `${m.provider} · ${m.model}`)).join('') : hint('没有可用模型，请先配置渠道。')));
     modelChoices = list;
   }
@@ -186,8 +196,7 @@ export function attachAgentWorkbench(ui) {
       await sessions.ensure(index);
       const result = await host.call('model.set', { sessionId: db.chats[index].engine.sessionId,
         provider: choice.provider, model: choice.model, ...(choice.defaultEffort ? { reasoningEffort: choice.defaultEffort } : {}) });
-      db.chats[index].engine.selected = result.selected;
-      ui.persist();
+      // The host emits the reconciled view; a late receipt must not replace it.
       if (result.defaultSave && result.defaultSave.status !== 'saved') toast('本会话已切换；默认模型未确认保存。');
       repaint();
     });

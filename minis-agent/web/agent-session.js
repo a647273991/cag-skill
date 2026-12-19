@@ -33,6 +33,8 @@ export class AgentSessions {
     }
     if (view.ready) {
       chat.engine.creation = 'confirmed';
+      // Only a current host snapshot is authoritative, including an unknown model.
+      chat.engine.selected = view.selected ?? null;
       for (const resolve of this.waiters.get(view.sessionId) || []) resolve(view);
       this.waiters.delete(view.sessionId);
       // This is the current render window, not the complete permanent archive.

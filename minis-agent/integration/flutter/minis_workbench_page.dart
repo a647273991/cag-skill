@@ -15,6 +15,37 @@ import '../../state/hosts_state.dart';
 import '../engine/engine_screen.dart';
 import '../providers/providers_page.dart';
 
+// Keep native runtime, client connection and document readiness distinct.
+String? minisRuntimeNotice({
+  required RuntimePhase phase,
+  required bool available,
+  required bool loaded,
+  required bool connected,
+  required bool connectionLoading,
+  required bool connectionFailed,
+  required bool workbenchReady,
+}) {
+  if (!available) return '此构建不提供本机引擎。';
+  if (!loaded) return '正在读取本机引擎状态，请稍候。';
+  return switch (phase) {
+    RuntimePhase.notInstalled => '本机引擎尚未安装。请打开本机引擎完成安装。',
+    RuntimePhase.installing => '正在安装本机引擎，请等待完成；可打开本机引擎查看进度。',
+    RuntimePhase.installed => '本机引擎已停止。请打开本机引擎，手动点击“启动”。',
+    RuntimePhase.starting => '本机引擎正在启动，请稍候；无需重复启动。',
+    RuntimePhase.stopping => '本机引擎正在停止，请等待完成。',
+    RuntimePhase.error => '本机引擎发生错误。请打开本机引擎查看原因，再决定是否重试。',
+    RuntimePhase.running => connectionFailed
+        ? '本机引擎已运行，但连接失败。请打开本机引擎检查；不会自动重发操作。'
+        : connectionLoading
+            ? '本机引擎已运行，正在建立连接；不会自动重发操作。'
+            : !connected
+                ? '本机引擎已运行，但连接尚未就绪。请打开本机引擎检查；不会自动重发操作。'
+                : !workbenchReady
+                    ? '本机引擎已连接，工作台尚未就绪；无需重新启动引擎。'
+                    : null,
+  };
+}
+
 /// The fork's bundled workbench; authentication stays in the native client.
 class MinisWorkbenchPage extends ConsumerStatefulWidget {
   const MinisWorkbenchPage({super.key});
@@ -346,13 +377,18 @@ class _MinisWorkbenchPageState extends ConsumerState<MinisWorkbenchPage> {
   @override
   Widget build(BuildContext context) {
     final runtime = ref.watch(localRuntimeProvider);
+    final connection = ref.watch(localConnectionProvider);
     final activeLocal = ref.watch(activeHostProvider.select((host) => host.isLocal));
     final controller = _controller;
-    final String? disconnected = _host != null ? null
-        : !runtime.available ? '此构建不提供本机引擎。'
-        : runtime.status.phase == RuntimePhase.running
-            ? '本机引擎尚未连接。请检查引擎后手动核对会话，不会自动重发。'
-            : '本机引擎未运行。请先打开本机引擎并启动。';
+    final notice = minisRuntimeNotice(
+      phase: runtime.status.phase,
+      available: runtime.available,
+      loaded: runtime.loaded,
+      connected: _connection != null,
+      connectionLoading: connection.isLoading,
+      connectionFailed: connection.hasError,
+      workbenchReady: _host != null && _ready,
+    );
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
@@ -364,11 +400,11 @@ class _MinisWorkbenchPageState extends ConsumerState<MinisWorkbenchPage> {
           child: !_supported
               ? const Center(child: Text('工作台当前仅支持 Android。'))
               : Column(children: [
-                  if (disconnected != null)
+                  if (notice != null)
                     MaterialBanner(
-                      content: Text(disconnected),
+                      content: Text(notice),
                       actions: [TextButton(
-                          onPressed: _openEngine, child: const Text('本机引擎'))],
+                          onPressed: _openEngine, child: const Text('打开本机引擎'))],
                     ),
                   if (!activeLocal)
                     const Padding(

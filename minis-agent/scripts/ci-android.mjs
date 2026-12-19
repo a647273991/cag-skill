@@ -66,6 +66,9 @@ export async function ciAndroid(stage) {
       + 'cp unpacked/usr/share/fonts/opentype/noto/NotoSansCJK-{Regular,Bold,Light}.ttc "$HOME/test-fonts/"\n',
     ], { cwd: resolve(fork, 'runtime') });
   } else if (stage === 'analyze') {
+    // Initial npm tests run before upstream checkout; execute the native
+    // phase projection again now that the pinned enum and Dart are present.
+    run('node', ['--test', 'tests/flutter-integration.test.mjs'], { cwd: root });
     run('flutter', ['pub', 'get'], { cwd: resolve(fork, 'app') });
     // Old home-mode tests target the upstream UI intentionally replaced by this fork.
     run('flutter', ['analyze', '--no-pub', 'lib/ui/minis', 'test/minis_update_policy_test.dart'], { cwd: resolve(fork, 'app') });

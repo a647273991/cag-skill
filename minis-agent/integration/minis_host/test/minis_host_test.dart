@@ -17,6 +17,17 @@ class FakeClient extends DshClient {
   int historyCount = 0;
   ApprovalRequest? approval;
   List<QuestionAnswer>? answers;
+  Completer<ModelSelectionResult>? selectionReply;
+
+  @override
+  Future<ModelSelectionResult> setModelResult(String sessionId, {
+    required String provider, required String model, String? reasoningEffort,
+  }) async {
+    calls.add('model.set');
+    if (selectionReply != null) return selectionReply!.future;
+    return ModelSelectionResult(selected: ModelSelection(provider: provider,
+      model: model, reasoningEffort: reasoningEffort));
+  }
 
   @override
   Stream<DshEvent> watch(String sessionId, {WatchOptions options = const WatchOptions()}) {
@@ -88,15 +99,17 @@ void main() {
   Future<void> call(String method, [Map<String, Object?> params = const {}]) =>
       host.handle({'v': 1, 'id': 'call', 'method': method, 'params': params});
   Future<void> flush() => Future<void>.delayed(Duration.zero);
-  Future<SessionFollowEpoch> ready({bool hasMore = false}) async {
+  Future<SessionFollowEpoch> ready({bool hasMore = false,
+      SessionProjections projections = SessionProjections.empty,
+      List<SessionLogEvent> events = const []}) async {
     await call('session.watch', {'sessionId': 's'});
     final epoch = SessionFollowEpoch();
     client.events.add(SessionSyncEvent(epoch));
     client.events.add(SessionSnapshotEvent(
       sessionId: 's', header: SessionHeader(id: 's', version: 4,
         createdAt: DateTime.fromMillisecondsSinceEpoch(0), isSeeded: false),
-      cursor: -1, events: const [], hasMore: hasMore,
-      projections: SessionProjections.empty, assistantRevision: 0, followEpoch: epoch,
+      cursor: projections.asOfSeq, events: events, hasMore: hasMore,
+      projections: projections, assistantRevision: 0, followEpoch: epoch,
     ));
     await flush();
     return epoch;
@@ -119,6 +132,80 @@ void main() {
     await call('session.create', {'sessionId': id});
     expect(client.createdId, id);
     expect(output.last['ok'], isTrue);
+  });
+
+  test('model comes from the snapshot projection and live selection, not the catalog default', () async {
+    const old = {'provider': 'deepseek-official', 'model': 'deepseek-chat'};
+    const next = {'provider': 'AMD', 'model': 'chat-model'};
+    await ready(hasMore: true, projections: const SessionProjections(10, {
+      'modelSelection': {'next': old},
+    }), events: [SessionLogEvent.fromJson({
+      'seq': 2, 'time': 0, 'type': 'model/selection', 'data': next,
+    })]);
+    expect((output.last['value'] as Map)['selected'], old);
+    client.events.add(SessionLogEvent.fromJson({
+      'seq': 11, 'time': 0, 'type': 'model/selection', 'data': next,
+    }));
+    await flush();
+    expect((output.last['value'] as Map)['selected'], next);
+    host.refreshViews();
+    expect((output.last['value'] as Map)['selected'], next);
+    expect(client.calls, isEmpty);
+    await ready();
+    expect((output.last['value'] as Map)['selected'], isNull);
+  });
+
+  test('snapshot without projection uses latest selection and explicit set refreshes DTO', () async {
+    await ready(events: [for (var seq = 0; seq < 2; seq++)
+      SessionLogEvent.fromJson({'seq': seq, 'time': 0,
+        'type': 'model/selection', 'data': {'provider': 'old', 'model': 'm$seq'}})]);
+    expect(((output.last['value'] as Map)['selected'] as Map)['model'], 'm1');
+    await call('model.set', {'sessionId': 's', 'provider': 'AMD', 'model': 'chat'});
+    final view = output.where((frame) => frame['event'] == 'session').last['value'] as Map;
+    expect(view['selected'], {'provider': 'AMD', 'model': 'chat'});
+    expect(client.calls, ['model.set']);
+  });
+
+  test('missing-key live error is a safe hint, never a switch or resend', () async {
+    await ready();
+    client.events.add(const SessionErrorEvent('other', 'no API key'));
+    await flush();
+    expect((output.last['value'] as Map)['credentialMissing'], isFalse);
+    client.events.add(const SessionErrorEvent('s', 'no API key: secret-token-do-not-leak'));
+    await flush();
+    expect((output.last['value'] as Map)['credentialMissing'], isTrue);
+    expect(output.last.toString(), isNot(contains('secret-token')));
+    expect(client.calls, isEmpty);
+  });
+
+  test('late selection receipt cannot overwrite a newer live selection', () async {
+    await ready();
+    client.selectionReply = Completer<ModelSelectionResult>();
+    final pending = call('model.set', {'sessionId': 's', 'provider': 'AMD', 'model': 'chat'});
+    client.events.add(SessionLogEvent.fromJson({
+      'seq': 1, 'time': 0, 'type': 'model/selection',
+      'data': {'provider': 'AMD', 'model': 'newer-chat'},
+    }));
+    await flush();
+    client.selectionReply!.complete(const ModelSelectionResult(
+      selected: ModelSelection(provider: 'AMD', model: 'chat')));
+    await pending;
+    final view = output.where((frame) => frame['event'] == 'session').last['value'] as Map;
+    expect(view['selected'], {'provider': 'AMD', 'model': 'newer-chat'});
+    expect(client.calls, ['model.set']);
+  });
+
+  test('durable missing credential code survives an old-session snapshot', () async {
+    await ready(events: [SessionLogEvent.fromJson({
+      'seq': 4, 'time': 0, 'type': 'turn/end', 'data': {
+        'turn': 1, 'reason': {'kind': 'error', 'error': {
+          'code': 'MISSING_CREDENTIAL', 'message': '需要配置凭据',
+        }},
+      },
+    })]);
+    final view = output.last['value'] as Map;
+    expect((view['items'] as List).single['credentialMissing'], isTrue);
+    expect(client.calls, isEmpty);
   });
 
   test('unwatched and unsynchronized actions are rejected without execution', () async {

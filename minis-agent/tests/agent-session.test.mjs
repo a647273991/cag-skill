@@ -85,6 +85,22 @@ test('cancel does not manufacture a stopped state', async () => {
   assert.equal(f.sessions.views.get('id-1').running, true);
 });
 
+test('current host model replaces stale local selection; unknown never means default', async () => {
+  const f = fixture();
+  await f.sessions.ensure(0);
+  const old = { provider: 'deepseek-official', model: 'deepseek-chat' };
+  f.emit({ sessionId: 'id-1', ready: true, selected: old, items: [] });
+  assert.deepEqual(f.db.chats[0].engine.selected, old);
+  f.emit({ sessionId: 'id-1', ready: false, selected: null, items: [] });
+  assert.deepEqual(f.db.chats[0].engine.selected, old);
+  const amd = { provider: 'AMD', model: 'chat' };
+  f.emit({ sessionId: 'id-1', ready: true, selected: amd, items: [] });
+  assert.deepEqual(f.db.chats[0].engine.selected, amd);
+  f.emit({ sessionId: 'id-1', ready: true, selected: null, items: [] });
+  assert.equal(f.db.chats[0].engine.selected, null);
+  assert.deepEqual(f.calls.map(x => x.method), ['session.create', 'session.watch']);
+});
+
 test('admission and a stopped flag are not confused with a completed task', async () => {
   const f = fixture();
   await f.sessions.send(0, 'queued task');
